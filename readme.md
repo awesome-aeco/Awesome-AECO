@@ -983,6 +983,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Resource planning and scheduling software for construction projects.
   *GitHub: [LibrePlan/libreplan](https://github.com/LibrePlan/libreplan)*
 
+- **Vynoriq XER Viewer**
+  Free, open-source viewer for Primavera P6 .xer schedules that runs in the browser, with a Gantt chart, critical path and float, a DCMA 14-point style check and a compare of two updates. Files are not uploaded.
+  *Website: [vynoriq.com](https://vynoriq.com/tools/xer-viewer/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

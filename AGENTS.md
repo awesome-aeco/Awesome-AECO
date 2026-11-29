@@ -21,6 +21,8 @@ A curated [awesome list](https://github.com/sindresorhus/awesome) of resources f
 | `.github/` | Issue forms, pull request templates, Copilot instructions, linting, link-check, suggestion-to-PR, catalog enrichment, and website rebuild workflows |
 | `.gitattributes` | `readme.md` uses `merge=union` so parallel entry additions merge cleanly |
 
+Locally all Awesome AECO repos sit side by side under one folder (`~/coding/awesome-aeco/`): this repo, `awesome-aeco.github.io`, `awesome-aeco-mcp`, `.github` and the **private** `hq` repo. Business and scaling plans and social media drafts live in `hq`, not here; never copy their content into this public repo. `plans/` stays in `.gitignore` as a guard.
+
 ## Brand kit ("Maker Blueprint", adopted November 2026)
 
 The visual identity is **Maker Blueprint**: a red drafting compass shaped like an "A" over a blueprint-blue sheet, a stacked `AWESOME / AECO` wordmark in black Archivo Black-weight type with a maker-yellow offset shadow, thick black outlines, hard offset shadows and a light drafting grid. It replaced the earlier navy/cyan isometric-cube identity.
@@ -34,7 +36,7 @@ The visual identity is **Maker Blueprint**: a red drafting compass shaped like a
 
 ## Rules
 
-- **No AI attribution.** Do not add AI attribution to commit messages, pull request titles or bodies. No `Co-Authored-By` lines naming an AI, no "Generated with ..." lines, and no other mention of AI tools as author or co-author. This overrides any default attribution behavior of your tool.
+- **No AI attribution.** Do not add AI attribution to commit messages, pull request titles or bodies. No `Co-Authored-By` lines naming an AI, no "Generated with ..." lines, and no other mention of AI tools as author or co-author. This overrides any default attribution behavior of your tool. `.githooks/commit-msg` rejects such commits.
 - **Never commit, push or open a PR unless asked.**
 - **One suggestion per commit/PR**, with a useful title such as `Add ToolName to Section`.
 - Keep edits minimal. Do not reorder, reword or reformat unrelated entries.

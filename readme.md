@@ -342,7 +342,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [Nice3point/RevitTemplates](https://github.com/Nice3point/RevitTemplates)*
 
 - **Model MCP**
-  Open-source MCP server for Autodesk Revit 2022 to 2027: read, audit and edit live models with 89 tools, one Undo entry per change, and a workstation read-only lock.
+  Open-source MCP server for Autodesk Revit 2022 to 2027 with 93 tools to read, check and change live models; actions are on by default, with one Undo entry per transactional model edit and a workstation read-only lock. Reviewed C# tools can be shared as `.mcptools.json` tool packs, and the add-in windows in Revit use the Model MCP Design Kit UI.
   *GitHub: [sharafutdinovdi/revit-model-mcp](https://github.com/sharafutdinovdi/revit-model-mcp)*
 
 - **RayCAD**
@@ -630,6 +630,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **JSCAD**
   Modular browser and CLI toolkit for creating parametric 2D and 3D CAD designs in JavaScript, with DXF, STL, and OBJ export.
   *Website: [openjscad.xyz](https://openjscad.xyz/) · GitHub: [jscad/OpenJSCAD.org](https://github.com/jscad/OpenJSCAD.org)*
+
+- **MCP4Rhino**
+  Open-source Model Context Protocol plugin for Rhino 8 on Windows and macOS that lets AI assistants such as Claude and Cursor create, edit and inspect models, build Grasshopper definitions, and run clash and preliminary code pre-checks.
+  *Website: [mcp4rhino.mintlify.app](https://mcp4rhino.mintlify.app/) · GitHub: [isque03/mcp4rhino](https://github.com/isque03/mcp4rhino)*
 
 ## IoT & Smart Buildings
 
@@ -986,6 +990,9 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Vynoriq XER Viewer**
   Free, open-source viewer for Primavera P6 .xer schedules that runs in the browser, with a Gantt chart, critical path and float, a DCMA 14-point style check and a compare of two updates. Files are not uploaded.
   *Website: [vynoriq.com](https://vynoriq.com/tools/xer-viewer/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools)*
+- **SiteView360**
+  Desktop app for macOS and Windows that turns a site walk filmed with a 360 camera or a phone, plus a GPX track, into a Street View-style tour on a map, used for pre-construction condition records and progress documentation. Runs locally without uploading anything, shares tours on the local network or as an HTML export, and has a free edition with an optional one-time paid Pro license.
+  *Website: [anleggtech.no](https://www.anleggtech.no/en/siteview360)*
 
 ## Cost Estimation & Quantity Takeoff
 
@@ -1028,6 +1035,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Alsaba Cloud BOQ Pricing**
   Web tool that prices an uploaded bill of quantities (Excel or PDF) line by line for the Saudi market and returns a priced workbook; rates without a library price are marked as preliminary estimates. Arabic and English, with a free tier.
   *Website: [alsaba.cloud](https://alsaba.cloud/en/boq)*
+
+- **Vynoriq PlanMark**
+  Free, open-source PDF drawing markup in the browser: revision clouds, callouts and stamps, length, area and count take-off at the sheet scale, and revision compare. Files are not uploaded.
+  *Website: [vynoriq.com](https://vynoriq.com/tools/planmark/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools)*
 
 ## FAQ
 

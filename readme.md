@@ -1160,6 +1160,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source CLI for IFC quantity takeoff with pluggable cost classification mappings including UniFormat, MasterFormat, NRM, and OmniClass.
   *GitHub: [aec-platform/qto](https://github.com/aec-platform/qto)*
 
+- **Craft Quantities**
+  Free browser-based material quantity takeoffs: 1,257 calculators that cite their formulas and standards (ACI, IRC, Eurocode), whole-job takeoffs, a drawing canvas with DXF and IFC export, and a project estimator. Also available as an MCP server, REST API and npm package.
+  *Website: [craftquantities.com](https://craftquantities.com/) · GitHub: [Axelima/craftquantities-open-data](https://github.com/Axelima/craftquantities-open-data)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

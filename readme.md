@@ -1226,6 +1226,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Floor-plan geometry and simulation results for about 45,000 apartments in 3,100 Swiss buildings. Licensed CC BY 4.0.
   *Website: [zenodo.org](https://zenodo.org/records/7788422)*
 
+- **Construction Schedule Dataset (Cambridge)**
+  About 300 anonymised schedules of construction projects, with start and finish times and how, where and when each project is built, supplied as one zipped JSON file for schedule risk research. Licensed CC BY 4.0.
+  *Website: [repository.cam.ac.uk](https://www.repository.cam.ac.uk/handle/1810/307046)*
+
 ## FAQ
 
 ### What is AECO?

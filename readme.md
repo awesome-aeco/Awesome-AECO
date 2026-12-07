@@ -1171,10 +1171,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **qto**
   Open-source CLI for IFC quantity takeoff with pluggable cost classification mappings including UniFormat, MasterFormat, NRM, and OmniClass.
   *GitHub: [aec-platform/qto](https://github.com/aec-platform/qto)*
-- **Trade BOM Normalizer**
-  Free client-side tool that normalizes contractor material takeoff CSV/TSV (mixed trade units, pack sizes, waste factors, SKU aliases) into ERP-ready quote lines for electrical, low-voltage and HVAC supply houses, with exports for Epicor Eclipse/Prophet 21, Accubid and ConEst.
-  *Website: [cincinnatus-management.github.io](https://cincinnatus-management.github.io/trade-bom-normalizer/) · GitHub: [cincinnatus-management/trade-bom-normalizer](https://github.com/cincinnatus-management/trade-bom-normalizer)*
 
+- **Trade BOM Normalizer**
+  Browser-based tool that normalises contractor material takeoff spreadsheets (CSV/TSV with mixed trade units) into clean quote lines with pack rounding and waste factors for electrical, low-voltage and HVAC work, with ERP import templates. Files are not uploaded.
+  *Website: [cincinnatus-management.github.io](https://cincinnatus-management.github.io/trade-bom-normalizer/) · GitHub: [cincinnatus-management/trade-bom-normalizer](https://github.com/cincinnatus-management/trade-bom-normalizer)*
 
 ## Sample Models & Datasets
 

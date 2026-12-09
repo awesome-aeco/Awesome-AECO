@@ -448,6 +448,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source pure-C# MCP server for Autodesk Revit 2023 to 2027 with 173 tools, typed errors, session state, dynamic tool discovery, IFC reconstruction and Power BI integration.
   *GitHub: [LuDattilo/RevitCortex](https://github.com/LuDattilo/RevitCortex)*
 
+- **DynamoRevit**
+  Dynamo plugin for Autodesk Revit and its library of Revit nodes, with a separate branch for each Revit version.
+  *GitHub: [DynamoDS/DynamoRevit](https://github.com/DynamoDS/DynamoRevit)*
+
 ## Simulation & Analysis
 
 - **EnergyPlus**

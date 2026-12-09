@@ -212,6 +212,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Browser (WebAssembly) and CLI openBIM model-checking platform for IFC2x3, IFC4, and IFC4.3 covering schema validation, buildingSMART IDS checks, clash detection, model diffing, and BCF export, backed by an MIT-licensed Rust IFC parser (`plumbset-ifc`). The platform has a free tier and a paid Pro plan.
   *Website: [plumbset.app](https://plumbset.app/) · GitHub: [Huckcity/plumbset-ifc](https://github.com/Huckcity/plumbset-ifc)*
 
+- **Bldrs Share**
+  Browser-based viewer and collaboration platform for IFC 2x3 and IFC4 models, with STL and OBJ support, element search, section planes, shareable links and model versioning in Git.
+  *GitHub: [bldrs-ai/Share](https://github.com/bldrs-ai/Share)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**

@@ -216,6 +216,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Browser-based viewer and collaboration platform for IFC 2x3 and IFC4 models, with STL and OBJ support, element search, section planes, shareable links and model versioning in Git.
   *GitHub: [bldrs-ai/Share](https://github.com/bldrs-ai/Share)*
 
+- **IFC4.x-development**
+  buildingSMART International's development repository for IFC 4.3 and later, holding the specification source and post-release corrections to the ISO-published IFC4.3.2.0 text.
+  *GitHub: [buildingSMART/IFC4.x-development](https://github.com/buildingSMART/IFC4.x-development)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**

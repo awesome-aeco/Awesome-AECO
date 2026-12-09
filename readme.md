@@ -1032,6 +1032,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Desktop app for macOS and Windows that plans single and double grid photogrammetry flights for DJI Fly drones and exports them as WPML KMZ missions, used for site, excavation and stockpile surveys. Free to use; an optional paid Pro license adds terrain following and battery splitting.
   *Website: [anleggtech.no](https://www.anleggtech.no/en/mini5planner)*
 
+- **NextGIS Web**
+  Open-source (GPL-3.0) web GIS server for managing geospatial data, publishing web maps and supporting QGIS-based collaborative workflows.
+  *Website: [nextgis.com](https://nextgis.com/nextgis-web/) · GitHub: [nextgis/nextgisweb](https://github.com/nextgis/nextgisweb)*
+
 ## Project Management & Scheduling
 
 - **OpenProject**

@@ -464,6 +464,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Loads, runs and reloads .NET add-ins in Navisworks without restarting the application, for developers testing add-in code.
   *GitHub: [chuongmep/NavisAddinManager](https://github.com/chuongmep/NavisAddinManager)*
 
+- **OpenMEP**
+  Package of MEP components and Dynamo nodes for Revit covering pipes, ducts, fittings, valves and electrical equipment, aimed at automating MEP design and calculation.
+  *GitHub: [chuongmep/OpenMEP](https://github.com/chuongmep/OpenMEP)*
+
 ## Simulation & Analysis
 
 - **EnergyPlus**

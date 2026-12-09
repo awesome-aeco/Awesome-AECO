@@ -1110,6 +1110,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Local, read-only Model Context Protocol server for analyzing Primavera P6 .xer schedule files, covering critical path, earned value, resource utilization, the DCMA 14-point assessment and a comparison of two schedule updates.
   *GitHub: [awesome-aeco/p6xer-mcp-server](https://github.com/awesome-aeco/p6xer-mcp-server)*
 
+- **Construction field templates**
+  Free CC BY 4.0 templates and short guides for site work: daily reports, extra work notes, owner-architect-contractor and subcontractor coordination agendas, and toolbox talks. Published by the makers of the commercial construction.chat product.
+  *Website: [construction.chat](https://construction.chat/resources) · GitHub: [Construction-Chat/construction-field-templates](https://github.com/Construction-Chat/construction-field-templates)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

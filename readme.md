@@ -452,6 +452,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Dynamo plugin for Autodesk Revit and its library of Revit nodes, with a separate branch for each Revit version.
   *GitHub: [DynamoDS/DynamoRevit](https://github.com/DynamoDS/DynamoRevit)*
 
+- **EF-Tools**
+  Free pyRevit extension with more than 50 tools for everyday Revit workflows, mainly developed for Revit 2019 to 2023.
+  *GitHub: [ErikFrits/EF-Tools](https://github.com/ErikFrits/EF-Tools)*
+
 ## Simulation & Analysis
 
 - **EnergyPlus**

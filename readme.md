@@ -1118,6 +1118,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Commercial web app with a free 30-day trial for comment resolution sheets in engineering document review on EPC, infrastructure and AEC projects. Reviewers log comments per revision, authors reply with response codes, and an audit trail is kept across revisions.
   *Website: [contrat.io](https://contrat.io/)*
 
+- **Bidbacker Bid Deadline Calculator**
+  Free browser calculator for electrical subcontractors that counts the working days before a bid date, works back to when supplier quote requests must go out, and exports the dates to a calendar file without sign-up.
+  *Website: [bidbacker.com](https://bidbacker.com/bid-deadline-calculator)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

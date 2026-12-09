@@ -456,6 +456,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free pyRevit extension with more than 50 tools for everyday Revit workflows, mainly developed for Revit 2019 to 2023.
   *GitHub: [ErikFrits/EF-Tools](https://github.com/ErikFrits/EF-Tools)*
 
+- **Cad Add-in Manager**
+  Loads, runs and reloads .NET add-ins in AutoCAD and Civil 3D without restarting the application, for developers testing add-in code.
+  *GitHub: [chuongmep/CadAddinManager](https://github.com/chuongmep/CadAddinManager)*
+
 ## Simulation & Analysis
 
 - **EnergyPlus**

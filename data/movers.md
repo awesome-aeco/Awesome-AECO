@@ -1,6 +1,6 @@
 # Awesome AECO — Weekly Movers & Shakers
 
-*Generated: `2026-12-09T11:21:13Z` · Entries: **295** · GitHub Repos: **262** · Categories: **16***
+*Generated: `2026-12-09T11:24:04Z` · Entries: **296** · GitHub Repos: **263** · Categories: **16***
 
 ## Baseline Snapshot — Top Starred Repositories
 
@@ -16,6 +16,10 @@
 8. **[QGIS](https://github.com/qgis/QGIS)** (`14,969` stars) — *GIS & Mapping* · C++ · GPL-2.0
 9. **[OpenLayers](https://github.com/openlayers/openlayers)** (`12,702` stars) — *GIS & Mapping* · JavaScript · BSD-2-Clause
 10. **[OpenSCAD](https://github.com/openscad/openscad)** (`10,851` stars) — *CAD (Computer-Aided Design)* · C++ · —
+
+## Newly Added Entries
+
+- **[Plumbset](https://github.com/Huckcity/plumbset-ifc)** (*BIM (Building Information Modeling)*): Browser (WebAssembly) and CLI openBIM model-checking platform for IFC2x3, IFC4, and IFC4.3 covering schema validation, buildingSMART IDS checks, clash detection, model diffing, and BCF export, backed by an MIT-licensed Rust IFC parser (`plumbset-ifc`).
 
 ## Archived Repositories (Review Needed)
 

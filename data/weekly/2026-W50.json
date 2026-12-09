@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W50",
- "generated_at": "2026-12-09T11:21:13Z",
+ "generated_at": "2026-12-09T11:24:04Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -1315,6 +1315,12 @@
    "name": "PlayCanvas",
    "category": "Digital Twins",
    "stars": 17454,
+   "archived": false
+  },
+  "plumbset": {
+   "name": "Plumbset",
+   "category": "BIM (Building Information Modeling)",
+   "stars": 0,
    "archived": false
   },
   "polygonjs": {

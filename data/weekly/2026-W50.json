@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W50",
- "generated_at": "2026-12-09T11:24:04Z",
+ "generated_at": "2026-12-09T11:26:12Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -169,6 +169,12 @@
    "name": "BHoM (Buildings and Habitats object Model)",
    "category": "BIM (Building Information Modeling)",
    "stars": 250,
+   "archived": false
+  },
+  "bidbacker-bid-deadline-calculator": {
+   "name": "Bidbacker Bid Deadline Calculator",
+   "category": "Project Management & Scheduling",
+   "stars": null,
    "archived": false
   },
   "bidwright": {
@@ -393,6 +399,12 @@
    "stars": 439,
    "archived": false
   },
+  "construction-field-templates": {
+   "name": "Construction field templates",
+   "category": "Project Management & Scheduling",
+   "stars": 0,
+   "archived": false
+  },
   "construction-r-value-calculator": {
    "name": "Construction R-value Calculator",
    "category": "Energy & Sustainability",
@@ -402,6 +414,12 @@
   "construction-schedule-dataset-cambridge": {
    "name": "Construction Schedule Dataset (Cambridge)",
    "category": "Sample Models & Datasets",
+   "stars": null,
+   "archived": false
+  },
+  "contrat-io": {
+   "name": "Contrat.io",
+   "category": "Project Management & Scheduling",
    "stars": null,
    "archived": false
   },
@@ -1089,6 +1107,12 @@
    "stars": 373,
    "archived": false
   },
+  "nextgis-web": {
+   "name": "NextGIS Web",
+   "category": "GIS & Mapping",
+   "stars": 294,
+   "archived": false
+  },
   "node-modbus-serial": {
    "name": "node-modbus-serial",
    "category": "IoT & Smart Buildings",
@@ -1116,7 +1140,7 @@
   "open-cad-studio": {
    "name": "Open CAD Studio",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 4509,
+   "stars": 4511,
    "archived": false
   },
   "open-calc-studio": {
@@ -1147,6 +1171,12 @@
    "name": "open62541",
    "category": "IoT & Smart Buildings",
    "stars": 3302,
+   "archived": false
+  },
+  "opencad-sketchup-viewer": {
+   "name": "OpenCAD SketchUp Viewer",
+   "category": "CAD (Computer-Aided Design)",
+   "stars": 1,
    "archived": false
   },
   "openconstructionerp": {
@@ -1303,6 +1333,12 @@
    "name": "pgPointcloud",
    "category": "GIS & Mapping",
    "stars": 429,
+   "archived": false
+  },
+  "plandl": {
+   "name": "PlanDL",
+   "category": "CAD (Computer-Aided Design)",
+   "stars": 0,
    "archived": false
   },
   "planit": {

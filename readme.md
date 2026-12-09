@@ -563,7 +563,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [AequilibraE/aequilibrae](https://github.com/AequilibraE/aequilibrae)*
 
 - **EPA SWMM**
-  EPA's Storm Water Management Model for simulating runoff, stormwater, wastewater and combined sewer systems.
+  EPA's Storm Water Management Model for simulating runoff, stormwater, wastewater and combined sewer systems. The repository is archived but the model remains widely used.
   *GitHub: [USEPA/Stormwater-Management-Model](https://github.com/USEPA/Stormwater-Management-Model)*
 
 - **PySWMM**

@@ -1139,7 +1139,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *Website: [sitekeep.org](https://www.sitekeep.org/) · GitHub: [sitekeephq/sitekeep](https://github.com/sitekeephq/sitekeep)*
 
 - **p6xer-mcp-server**
-  Local, read-only Model Context Protocol server for analyzing Primavera P6 .xer schedule files, covering critical path, earned value, resource utilization, the DCMA 14-point assessment and a comparison of two schedule updates.
+  Local Model Context Protocol server for analyzing Primavera P6 .xer schedule files, covering critical path, earned value, resource utilization, the DCMA 14-point assessment, comparison of two schedule updates and update-integrity checks. It writes a report file only when asked.
   *GitHub: [awesome-aeco/p6xer-mcp-server](https://github.com/awesome-aeco/p6xer-mcp-server)*
 
 - **Construction field templates**

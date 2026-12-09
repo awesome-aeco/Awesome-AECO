@@ -208,6 +208,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Browser viewer for GLB meshes and Gaussian splats (PLY, SPZ) that opens local files or models passed in the URL, with no build step.
   *GitHub: [awesome-aeco/aeco-3d-viewer](https://github.com/awesome-aeco/aeco-3d-viewer)*
 
+- **Plumbset**
+  Browser (WebAssembly) and CLI openBIM model-checking platform for IFC2x3, IFC4, and IFC4.3 covering schema validation, buildingSMART IDS checks, clash detection, model diffing, and BCF export, backed by an MIT-licensed Rust IFC parser (`plumbset-ifc`).
+  *Website: [plumbset.app](https://plumbset.app/) · GitHub: [Huckcity/plumbset-ifc](https://github.com/Huckcity/plumbset-ifc)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
@@ -321,6 +325,18 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **TrueDraft CAD**
   Open-source 2D architectural floor plan editor that runs in the browser, with DXF import, automatic room detection and a live 3D cutaway view. Exports to-scale vector PDF drawings, layered DXF R12 files, OBJ meshes and material takeoff schedules.
   *Website: [truedraftcad.com](https://www.truedraftcad.com/) · GitHub: [truedraftcad/truedraft-cad](https://github.com/truedraftcad/truedraft-cad)*
+
+- **DWG Plotter**
+  Free, open-source in-browser DWG and DXF viewer that plots layouts to vector PDF at their real sheet size, using LibreDWG compiled to WebAssembly so drawings are never uploaded.
+  *Website: [dwgplotter.com](https://dwgplotter.com/) · GitHub: [Anderton722/dwgplotter](https://github.com/Anderton722/dwgplotter)*
+
+- **OpenCAD SketchUp Viewer**
+  MIT-licensed browser viewer for SketchUp (.skp) files that supports switching saved scenes, section views and measurements, with files processed locally in the browser.
+  *Website: [gyutae-kim.github.io](https://gyutae-kim.github.io/opencad-skp/en/) · GitHub: [GyuTae-Kim/opencad-skp](https://github.com/GyuTae-Kim/opencad-skp)*
+
+- **PlanDL**
+  Open-source (MIT) text language for grid-based floor plans, designed for AI agents. A CLI checks a plan for reachable rooms, door swings, windows, fixtures and furniture clearances, and renders SVG and PNG.
+  *Website: [plandl.org](https://plandl.org/) · GitHub: [plandl/plandl](https://github.com/plandl/plandl)*
 
 ## Revit Plugins & Extensions
 
@@ -547,7 +563,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [AequilibraE/aequilibrae](https://github.com/AequilibraE/aequilibrae)*
 
 - **EPA SWMM**
-  EPA's Storm Water Management Model for simulating runoff, stormwater, wastewater and combined sewer systems.
+  EPA's Storm Water Management Model for simulating runoff, stormwater, wastewater and combined sewer systems. The repository is archived but the model remains widely used.
   *GitHub: [USEPA/Stormwater-Management-Model](https://github.com/USEPA/Stormwater-Management-Model)*
 
 - **PySWMM**
@@ -1016,6 +1032,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Desktop app for macOS and Windows that plans single and double grid photogrammetry flights for DJI Fly drones and exports them as WPML KMZ missions, used for site, excavation and stockpile surveys. Free to use; an optional paid Pro license adds terrain following and battery splitting.
   *Website: [anleggtech.no](https://www.anleggtech.no/en/mini5planner)*
 
+- **NextGIS Web**
+  Open-source (GPL-3.0) web GIS server for managing geospatial data, publishing web maps and supporting QGIS-based collaborative workflows.
+  *Website: [nextgis.com](https://nextgis.com/nextgis-web/) · GitHub: [nextgis/nextgisweb](https://github.com/nextgis/nextgisweb)*
+
 ## Project Management & Scheduling
 
 - **OpenProject**
@@ -1093,6 +1113,17 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **SpecBookLog**
   Browser-local parser that turns a text-based CSI MasterFormat spec book PDF into a submittal log with page and paragraph read-back, and diffs two revisions of the same book. Exports Procore's official 21-column .xlsx, a 10-column Autodesk Build CSV prepared for import review, and a clean 8-column Excel CSV. Free tier previews any 1–2 divisions; the full export and the addendum diff are a $69 one-time purchase.
   *Website: [specbooklog.com](https://specbooklog.com)*
+- **Construction field templates**
+  Free CC BY 4.0 templates and short guides for site work: daily reports, extra work notes, owner-architect-contractor and subcontractor coordination agendas, and toolbox talks. Published by the makers of the commercial construction.chat product.
+  *Website: [construction.chat](https://construction.chat/resources) · GitHub: [Construction-Chat/construction-field-templates](https://github.com/Construction-Chat/construction-field-templates)*
+
+- **Contrat.io**
+  Commercial web app with a free 30-day trial for comment resolution sheets in engineering document review on EPC, infrastructure and AEC projects. Reviewers log comments per revision, authors reply with response codes, and an audit trail is kept across revisions.
+  *Website: [contrat.io](https://contrat.io/)*
+
+- **Bidbacker Bid Deadline Calculator**
+  Free browser calculator for electrical subcontractors that counts the working days before a bid date, works back to when supplier quote requests must go out, and exports the dates to a calendar file without sign-up.
+  *Website: [bidbacker.com](https://bidbacker.com/bid-deadline-calculator)*
 
 ## Cost Estimation & Quantity Takeoff
 
@@ -1176,6 +1207,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source CLI for IFC quantity takeoff with pluggable cost classification mappings including UniFormat, MasterFormat, NRM, and OmniClass.
   *GitHub: [aec-platform/qto](https://github.com/aec-platform/qto)*
 
+- **Trade BOM Normalizer**
+  Browser-based tool that normalises contractor material takeoff spreadsheets (CSV/TSV with mixed trade units) into clean quote lines with pack rounding and waste factors for electrical, low-voltage and HVAC work, with ERP import templates. Files are not uploaded.
+  *Website: [cincinnatus-management.github.io](https://cincinnatus-management.github.io/trade-bom-normalizer/) · GitHub: [cincinnatus-management/trade-bom-normalizer](https://github.com/cincinnatus-management/trade-bom-normalizer)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**
@@ -1237,6 +1272,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Swiss Dwellings**
   Floor-plan geometry and simulation results for about 45,000 apartments in 3,100 Swiss buildings. Licensed CC BY 4.0.
   *Website: [zenodo.org](https://zenodo.org/records/7788422)*
+
+- **Construction Schedule Dataset (Cambridge)**
+  About 300 anonymised schedules of construction projects, with start and finish times and how, where and when each project is built, supplied as one zipped JSON file for schedule risk research. Licensed CC BY 4.0.
+  *Website: [repository.cam.ac.uk](https://www.repository.cam.ac.uk/handle/1810/307046)*
+
+- **Mint Free 3D Models**
+  Open catalog of 8,500+ static textured GLB 3D models (furniture, interiors, props across 38 categories) downloadable without signup, plus a public JSON catalog feed. Licensed CC0 1.0.
+  *Website: [mint.gg/free-3d-models](https://mint.gg/free-3d-models) · GitHub: [mintdotgg/free-3d-models](https://github.com/mintdotgg/free-3d-models)*
 
 ## FAQ
 

@@ -8,7 +8,7 @@
   "schema_version": "0.1",
   "id": "p6xer-mcp-server",
   "name": "p6xer-mcp-server",
-  "summary": "Local, read-only Model Context Protocol server for analyzing Primavera P6 .xer schedule files. Provides critical path, earned value, resource utilization, the DCMA 14-point assessment and a comparison of two schedule updates to AI assistants.",
+  "summary": "Local Model Context Protocol server for analyzing Primavera P6 .xer schedule files. Provides critical path, earned value, resource utilization, the DCMA 14-point assessment, comparison of two schedule updates with slip analysis, update-integrity checks and a one-call review of a new update to AI assistants.",
   "links": {
     "homepage": "https://pypi.org/project/p6xer-mcp-server/",
     "repository": "https://github.com/awesome-aeco/p6xer-mcp-server",
@@ -37,7 +37,7 @@
     "deployment": [
       "local"
     ],
-    "architecture_notes": "Python MCP server over stdio built on PyP6XER. Reads XER files from local disk; makes no network requests and does not write files.",
+    "architecture_notes": "Python MCP server over stdio, with an optional HTTP transport and Dockerfile, built on PyP6XER. Reads XER files from local disk and makes no network requests. 18 of its 19 tools are read-only; one tool writes a report file (HTML or Markdown) next to the XER file, only on request, and never over an existing file unless told to.",
     "programming_languages": [
       "Python"
     ],
@@ -54,6 +54,7 @@
   },
   "requirements": {
     "os": [
+      "windows",
       "macos",
       "linux"
     ],
@@ -71,10 +72,11 @@
       "ai-agent-tooling"
     ],
     "highlights": [
-      "15 read-only tools: critical path, earned value, resource utilization, WBS, relationships and calendars",
+      "19 tools: critical path, earned value, resource utilization, WBS, relationships, calendars, schedule summary and activity detail",
+      "review_update: one call on a new update and the one before it returns a verdict, the finish movement and its drivers, integrity and DCMA results and a trend",
       "DCMA 14-point assessment with pass/fail per metric and offending activities (metric 12 not evaluated; metrics 11, 13 and 14 approximate)",
-      "Compare two XER files: added, removed and changed activities, relationship changes and finish shift",
-      "Synthetic sample schedules and a test suite in the repository"
+      "Compare two XER files with a ranked slip analysis, check update integrity (out-of-sequence progress, missing actuals) and trend a folder of updates",
+      "Synthetic sample schedules with expected results, and a test suite, in the repository"
     ]
   },
   "domain": {
@@ -91,7 +93,12 @@
   },
   "provenance": {
     "status": "active",
-    "last_verified": "2026-12-05",
+    "last_verified": "2026-12-10",
     "enrichment_source": "maintainer"
+  },
+  "io": {
+    "reads": [
+      "XER"
+    ]
   }
 }

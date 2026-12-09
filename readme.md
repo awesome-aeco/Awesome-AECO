@@ -1126,6 +1126,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Browser-local parser that turns a text-based CSI MasterFormat spec book PDF into a submittal log with page and paragraph read-back, and diffs two revisions of the same book. Exports Procore's official 21-column .xlsx, a 10-column Autodesk Build CSV prepared for import review, and a clean 8-column Excel CSV. Free tier previews any 1–2 divisions; the full export and the addendum diff are paid.
   *Website: [specbooklog.com](https://specbooklog.com)*
 
+- **SpecFlight P6 XER Checker**
+  Free browser-based Primavera P6 `.xer` schedule checker that validates updates against Caltrans 8-1.02, TxDOT Item 8, and USACE UFGS 01 32 01.00 10 rules locally with no file uploads.
+  *Website: [specflight.truelinekits.com](https://specflight.truelinekits.com/check/)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

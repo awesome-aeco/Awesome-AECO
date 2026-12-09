@@ -460,6 +460,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Loads, runs and reloads .NET add-ins in AutoCAD and Civil 3D without restarting the application, for developers testing add-in code.
   *GitHub: [chuongmep/CadAddinManager](https://github.com/chuongmep/CadAddinManager)*
 
+- **Navisworks Add-in Manager**
+  Loads, runs and reloads .NET add-ins in Navisworks without restarting the application, for developers testing add-in code.
+  *GitHub: [chuongmep/NavisAddinManager](https://github.com/chuongmep/NavisAddinManager)*
+
 ## Simulation & Analysis
 
 - **EnergyPlus**

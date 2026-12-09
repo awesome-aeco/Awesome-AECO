@@ -200,9 +200,6 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   buildingSMART REST API specification for server-based BIM Collaboration Format issue management and OpenCDE workflows.
   *GitHub: [buildingSMART/BCF-API](https://github.com/buildingSMART/BCF-API)*
 
-- **Plumbset**
-  Browser (WebAssembly) and CLI openBIM model-checking platform for IFC2x3, IFC4, and IFC4.3 covering schema validation, buildingSMART IDS checks, clash detection, model diffing, and BCF export, backed by an MIT-licensed Rust IFC parser (`plumbset-ifc`).
-  *Website: [plumbset.app](https://plumbset.app/) · GitHub: [Huckcity/plumbset-ifc](https://github.com/Huckcity/plumbset-ifc)*
 - **ifc-neo4j-quality-checks**
   Imports an IFC model into Neo4j, runs eight Cypher data-quality checks, exports CSV evidence and presents the results in a Streamlit app.
   *GitHub: [awesome-aeco/ifc-neo4j-quality-checks](https://github.com/awesome-aeco/ifc-neo4j-quality-checks)*
@@ -210,6 +207,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **aeco-3d-viewer**
   Browser viewer for GLB meshes and Gaussian splats (PLY, SPZ) that opens local files or models passed in the URL, with no build step.
   *GitHub: [awesome-aeco/aeco-3d-viewer](https://github.com/awesome-aeco/aeco-3d-viewer)*
+
+- **Plumbset**
+  Browser (WebAssembly) and CLI openBIM model-checking platform for IFC2x3, IFC4, and IFC4.3 covering schema validation, buildingSMART IDS checks, clash detection, model diffing, and BCF export, backed by an MIT-licensed Rust IFC parser (`plumbset-ifc`).
+  *Website: [plumbset.app](https://plumbset.app/) · GitHub: [Huckcity/plumbset-ifc](https://github.com/Huckcity/plumbset-ifc)*
 
 ## CAD (Computer-Aided Design)
 

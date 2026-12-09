@@ -1110,9 +1110,6 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Local, read-only Model Context Protocol server for analyzing Primavera P6 .xer schedule files, covering critical path, earned value, resource utilization, the DCMA 14-point assessment and a comparison of two schedule updates.
   *GitHub: [awesome-aeco/p6xer-mcp-server](https://github.com/awesome-aeco/p6xer-mcp-server)*
 
-- **SpecBookLog**
-  Browser-local parser that turns a text-based CSI MasterFormat spec book PDF into a submittal log with page and paragraph read-back, and diffs two revisions of the same book. Exports Procore's official 21-column .xlsx, a 10-column Autodesk Build CSV prepared for import review, and a clean 8-column Excel CSV. Free tier previews any 1–2 divisions; the full export and the addendum diff are a $69 one-time purchase.
-  *Website: [specbooklog.com](https://specbooklog.com)*
 - **Construction field templates**
   Free CC BY 4.0 templates and short guides for site work: daily reports, extra work notes, owner-architect-contractor and subcontractor coordination agendas, and toolbox talks. Published by the makers of the commercial construction.chat product.
   *Website: [construction.chat](https://construction.chat/resources) · GitHub: [Construction-Chat/construction-field-templates](https://github.com/Construction-Chat/construction-field-templates)*
@@ -1124,6 +1121,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Bidbacker Bid Deadline Calculator**
   Free browser calculator for electrical subcontractors that counts the working days before a bid date, works back to when supplier quote requests must go out, and exports the dates to a calendar file without sign-up.
   *Website: [bidbacker.com](https://bidbacker.com/bid-deadline-calculator)*
+
+- **SpecBookLog**
+  Browser-local parser that turns a text-based CSI MasterFormat spec book PDF into a submittal log with page and paragraph read-back, and diffs two revisions of the same book. Exports Procore's official 21-column .xlsx, a 10-column Autodesk Build CSV prepared for import review, and a clean 8-column Excel CSV. Free tier previews any 1–2 divisions; the full export and the addendum diff are paid.
+  *Website: [specbooklog.com](https://specbooklog.com)*
 
 ## Cost Estimation & Quantity Takeoff
 

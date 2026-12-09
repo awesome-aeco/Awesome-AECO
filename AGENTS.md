@@ -42,6 +42,7 @@ The visual identity is **Maker Blueprint**: a red drafting compass shaped like a
 - **Never commit, push or open a PR unless asked.**
 - **One suggestion per commit/PR**, with a useful title such as `Add ToolName to Section`.
 - Keep edits minimal. Do not reorder, reword or reformat unrelated entries.
+- **Fix contributor PRs directly when allowed.** When reviewing a pull request whose `maintainerCanModify` is `true` (`gh pr view <n> --json maintainerCanModify`), make requested fixes yourself (merge conflicts, entry format, spacing, placement at the bottom of the section) by pushing to the contributor's branch, instead of asking the contributor to change them. Merge `main` into the branch (never rebase or force-push), run `python3 scripts/lint_readme.py readme.md`, and push only the fixes needed. Still ask the contributor for anything that needs their input, such as a missing licence, disclosure, data source or project facts, and when `maintainerCanModify` is `false`. This does not override the rule above: only push when asked to review or fix the PR.
 
 ## Entry format
 

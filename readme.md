@@ -908,6 +908,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Local Model Context Protocol server for IFC and BIM workflows, running generated IfcOpenShell Python code in Pyodide alongside an integrated IFC viewer.
   *GitHub: [flinker-app/ifc-mcp](https://github.com/flinker-app/ifc-mcp)*
 
+- **Notice Day Count**
+  Open-source (MIT-0) AI agent skill and deterministic Python script that counts construction contract notice periods and flags knife-edge verdicts sensitive to a single rule.
+  *GitHub: [truelinekits/notice-day-count](https://github.com/truelinekits/notice-day-count)*
+
 ## Digital Twins
 
 - **iTwin.js**

@@ -1090,6 +1090,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Local, read-only Model Context Protocol server for analyzing Primavera P6 .xer schedule files, covering critical path, earned value, resource utilization, the DCMA 14-point assessment and a comparison of two schedule updates.
   *GitHub: [awesome-aeco/p6xer-mcp-server](https://github.com/awesome-aeco/p6xer-mcp-server)*
 
+- **SpecBookLog**
+  Browser-local parser that turns a text-based CSI MasterFormat spec book PDF into a submittal log with page and paragraph read-back, and diffs two revisions of the same book. Exports Procore's official 21-column .xlsx, a 10-column Autodesk Build CSV prepared for import review, and a clean 8-column Excel CSV. Free tier previews any 1–2 divisions; the full export and the addendum diff are a $69 one-time purchase.
+  *Website: [specbooklog.com](https://specbooklog.com)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

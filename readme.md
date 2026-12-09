@@ -334,6 +334,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   MIT-licensed browser viewer for SketchUp (.skp) files that supports switching saved scenes, section views and measurements, with files processed locally in the browser.
   *Website: [gyutae-kim.github.io](https://gyutae-kim.github.io/opencad-skp/en/) · GitHub: [GyuTae-Kim/opencad-skp](https://github.com/GyuTae-Kim/opencad-skp)*
 
+- **PlanDL**
+  Open-source (MIT) text language for grid-based floor plans, designed for AI agents. A CLI checks a plan for reachable rooms, door swings, windows, fixtures and furniture clearances, and renders SVG and PNG.
+  *Website: [plandl.org](https://plandl.org/) · GitHub: [plandl/plandl](https://github.com/plandl/plandl)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

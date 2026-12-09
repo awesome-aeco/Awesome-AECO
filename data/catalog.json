@@ -1,17 +1,17 @@
 {
   "schema_version": 3,
   "tool_schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
-  "generated_at": "2026-12-05T09:05:16Z",
+  "generated_at": "2026-12-07T20:38:00Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 289,
+    "total_entries": 291,
     "categories": 16,
     "github_repos": 259,
-    "enriched_repos": 257,
+    "enriched_repos": 259,
     "archived_repos": 0,
     "profiled_entries": 9,
-    "fetch_errors": 2
+    "fetch_errors": 0
   },
   "categories": [
     "BIM (Building Information Modeling)",
@@ -46,20 +46,20 @@
       ],
       "github": {
         "full_name": "IfcOpenShell/IfcOpenShell",
-        "stars": 3022,
-        "forks": 1025,
-        "open_issues": 2194,
+        "stars": 3030,
+        "forks": 1030,
+        "open_issues": 2217,
         "language": "C++",
         "license": "LGPL-3.0",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-04T22:44:26Z",
+        "pushed_at": "2026-12-07T13:20:36Z",
         "default_branch": "v0.9.0",
         "homepage": null,
         "license_url": "https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.9.0/COPYING",
         "error": null,
-        "stars_prev": 3013,
-        "stars_delta": 9
+        "stars_prev": 3025,
+        "stars_delta": 5
       },
       "license": "LGPL-3.0",
       "license_spdx": "LGPL-3.0",
@@ -195,7 +195,7 @@
       ],
       "github": {
         "full_name": "xBimTeam/XbimEssentials",
-        "stars": 586,
+        "stars": 587,
         "forks": 187,
         "open_issues": 128,
         "language": "C#",
@@ -212,13 +212,13 @@
           "step21"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T10:25:58Z",
+        "pushed_at": "2026-12-07T15:13:20Z",
         "default_branch": "master",
         "homepage": "https://xbimteam.github.io/",
         "license_url": "https://github.com/xBimTeam/XbimEssentials/blob/master/LICENCE.md",
         "error": null,
         "stars_prev": 586,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "CDDL",
       "license_spdx": null,
@@ -265,8 +265,8 @@
         "homepage": null,
         "license_url": "https://github.com/opensourceBIM/BIMserver/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 1781,
-        "stars_delta": 2
+        "stars_prev": 1783,
+        "stars_delta": 0
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -291,9 +291,9 @@
       ],
       "github": {
         "full_name": "ThatOpen/engine_web-ifc",
-        "stars": 1114,
-        "forks": 301,
-        "open_issues": 73,
+        "stars": 1115,
+        "forks": 302,
+        "open_issues": 75,
         "language": "TypeScript",
         "license": "MPL-2.0",
         "topics": [
@@ -305,13 +305,13 @@
           "webassembly"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T09:15:15Z",
+        "pushed_at": "2026-12-07T09:02:08Z",
         "default_branch": "main",
         "homepage": "https://thatopen.github.io/engine_web-ifc/demo",
         "license_url": "https://github.com/ThatOpen/engine_web-ifc/blob/main/LICENSE.md",
         "error": null,
-        "stars_prev": 1110,
-        "stars_delta": 4
+        "stars_prev": 1114,
+        "stars_delta": 1
       },
       "license": "MPL-2.0",
       "license_spdx": "MPL-2.0",
@@ -345,8 +345,8 @@
         "homepage": "https://docs.thatopen.com/",
         "license_url": "https://github.com/ThatOpen/engine_fragment/blob/main/LICENSE.md",
         "error": null,
-        "stars_prev": 235,
-        "stars_delta": 1
+        "stars_prev": 236,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -369,7 +369,7 @@
       "github": {
         "full_name": "ThatOpen/engine_ui-components",
         "stars": 61,
-        "forks": 39,
+        "forks": 40,
         "open_issues": 6,
         "language": "TypeScript",
         "license": "MIT",
@@ -427,8 +427,8 @@
         "homepage": "https://speckle.systems",
         "license_url": "https://github.com/specklesystems/speckle-server/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 865,
-        "stars_delta": 1
+        "stars_prev": 866,
+        "stars_delta": 0
       },
       "license": "Apache-2.0 (open core)",
       "license_spdx": "Apache-2.0",
@@ -452,7 +452,7 @@
         "full_name": "BHoM/BHoM",
         "stars": 250,
         "forks": 47,
-        "open_issues": 160,
+        "open_issues": 161,
         "language": "C#",
         "license": "LGPL-3.0",
         "topics": [
@@ -502,8 +502,8 @@
         "homepage": "https://www.autodesk.com/developer-network/platform-technologies/revit",
         "license_url": "https://github.com/jeremytammik/RevitSdkSamples/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 178,
-        "stars_delta": -1
+        "stars_prev": 177,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -578,7 +578,7 @@
       ],
       "github": {
         "full_name": "salpbes/GomeraX",
-        "stars": 28,
+        "stars": 29,
         "forks": 11,
         "open_issues": 0,
         "language": "TypeScript",
@@ -596,7 +596,7 @@
         "license_url": "https://github.com/salpbes/GomeraX/blob/main/LICENSE",
         "error": null,
         "stars_prev": 28,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -784,9 +784,9 @@
       ],
       "github": {
         "full_name": "xeokit/xeokit-sdk",
-        "stars": 971,
+        "stars": 972,
         "forks": 336,
-        "open_issues": 192,
+        "open_issues": 185,
         "language": "HTML",
         "license": "AGPL-3.0",
         "topics": [
@@ -812,12 +812,12 @@
           "webgl-viewer"
         ],
         "archived": false,
-        "pushed_at": "2026-12-02T14:17:23Z",
+        "pushed_at": "2026-12-07T11:56:24Z",
         "default_branch": "master",
         "homepage": "https://xeokit.io",
         "license_url": "https://github.com/xeokit/xeokit-sdk/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 970,
+        "stars_prev": 971,
         "stars_delta": 1
       },
       "license": "AGPL-3.0",
@@ -845,9 +845,9 @@
       ],
       "github": {
         "full_name": "LTplus-AG/ifc-lite",
-        "stars": 506,
-        "forks": 135,
-        "open_issues": 152,
+        "stars": 508,
+        "forks": 136,
+        "open_issues": 193,
         "language": "TypeScript",
         "license": "MPL-2.0",
         "topics": [
@@ -866,13 +866,13 @@
           "webgpu"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T09:04:58Z",
+        "pushed_at": "2026-12-07T20:32:21Z",
         "default_branch": "main",
         "homepage": "https://ifclite.dev",
         "license_url": "https://github.com/LTplus-AG/ifc-lite/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 497,
-        "stars_delta": 9
+        "stars_prev": 506,
+        "stars_delta": 2
       },
       "license": "MPL-2.0",
       "license_spdx": "MPL-2.0",
@@ -952,7 +952,7 @@
       ],
       "github": {
         "full_name": "ibuilder/massing",
-        "stars": 141,
+        "stars": 143,
         "forks": 54,
         "open_issues": 36,
         "language": "Python",
@@ -985,8 +985,8 @@
         "homepage": "https://massing.build",
         "license_url": "https://github.com/ibuilder/massing/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 140,
-        "stars_delta": 1
+        "stars_prev": 141,
+        "stars_delta": 2
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -1060,9 +1060,9 @@
       ],
       "github": {
         "full_name": "iamahsanmehmood/openskp",
-        "stars": 219,
-        "forks": 78,
-        "open_issues": 23,
+        "stars": 221,
+        "forks": 79,
+        "open_issues": 34,
         "language": "Python",
         "license": "MIT",
         "topics": [
@@ -1088,13 +1088,13 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T07:34:17Z",
+        "pushed_at": "2026-12-07T16:59:34Z",
         "default_branch": "main",
         "homepage": "https://openskp.com",
         "license_url": "https://github.com/iamahsanmehmood/openskp/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 215,
-        "stars_delta": 4
+        "stars_prev": 219,
+        "stars_delta": 2
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -1128,7 +1128,7 @@
           "opensource"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T06:36:20Z",
+        "pushed_at": "2026-12-07T06:51:42Z",
         "default_branch": "main",
         "homepage": null,
         "license_url": "https://github.com/opensource-construction/osc-directory/blob/main/LICENSE",
@@ -1165,7 +1165,7 @@
         "license": "MIT",
         "topics": [],
         "archived": false,
-        "pushed_at": "2025-04-02T08:24:03Z",
+        "pushed_at": "2026-12-07T08:30:02Z",
         "default_branch": "master",
         "homepage": null,
         "license_url": "https://github.com/IfcOpenShell/voxelization_toolkit/blob/master/LICENSE",
@@ -1419,8 +1419,8 @@
       ],
       "github": {
         "full_name": "ThatOpen/engine_components",
-        "stars": 771,
-        "forks": 229,
+        "stars": 774,
+        "forks": 230,
         "open_issues": 71,
         "language": "TypeScript",
         "license": "MIT",
@@ -1431,8 +1431,8 @@
         "homepage": null,
         "license_url": "https://github.com/ThatOpen/engine_components/blob/main/LICENSE.md",
         "error": null,
-        "stars_prev": 770,
-        "stars_delta": 1
+        "stars_prev": 771,
+        "stars_delta": 3
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -1494,7 +1494,7 @@
       ],
       "github": {
         "full_name": "GeometryGym/GeometryGymIFC",
-        "stars": 314,
+        "stars": 315,
         "forks": 102,
         "open_issues": 37,
         "language": "C#",
@@ -1506,7 +1506,7 @@
         "homepage": null,
         "license_url": "https://github.com/GeometryGym/GeometryGymIFC/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 314,
+        "stars_prev": 315,
         "stars_delta": 0
       },
       "license": "MIT",
@@ -1552,8 +1552,8 @@
         "homepage": "https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/",
         "license_url": "https://github.com/buildingSMART/IDS/blob/development/LICENSE",
         "error": null,
-        "stars_prev": 335,
-        "stars_delta": 1
+        "stars_prev": 336,
+        "stars_delta": 0
       },
       "license": "CC BY-ND 4.0",
       "license_spdx": "CC-BY-ND-4.0",
@@ -1625,7 +1625,7 @@
       ],
       "github": {
         "full_name": "hypar-io/Elements",
-        "stars": 422,
+        "stars": 421,
         "forks": 81,
         "open_issues": 92,
         "language": "C#",
@@ -1642,13 +1642,13 @@
           "ifc"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T02:21:46Z",
+        "pushed_at": "2026-12-06T19:08:27Z",
         "default_branch": "master",
         "homepage": "https://www.hypar.io",
         "license_url": "https://github.com/hypar-io/Elements/blob/master/LICENSE.md",
         "error": null,
-        "stars_prev": 423,
-        "stars_delta": -1
+        "stars_prev": 421,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -1822,8 +1822,8 @@
         "homepage": null,
         "license_url": "https://github.com/phi-ag/rvt/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 25,
-        "stars_delta": 1
+        "stars_prev": 26,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -1960,6 +1960,86 @@
       "is_new": false
     },
     {
+      "id": "ifc-neo4j-quality-checks",
+      "name": "ifc-neo4j-quality-checks",
+      "category": "BIM (Building Information Modeling)",
+      "description": "Imports an IFC model into Neo4j, runs eight Cypher data-quality checks, exports CSV evidence and presents the results in a Streamlit app.",
+      "website": null,
+      "github_url": "https://github.com/awesome-aeco/ifc-neo4j-quality-checks",
+      "github_repo": "awesome-aeco/ifc-neo4j-quality-checks",
+      "github_subpath": null,
+      "tags": [
+        "IFC"
+      ],
+      "github": {
+        "full_name": "awesome-aeco/ifc-neo4j-quality-checks",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "MIT",
+        "topics": [],
+        "archived": false,
+        "pushed_at": "2026-12-06T11:35:21Z",
+        "default_branch": "main",
+        "homepage": null,
+        "license_url": "https://github.com/awesome-aeco/ifc-neo4j-quality-checks/blob/main/LICENSE",
+        "error": null,
+        "stars_prev": 1,
+        "stars_delta": 0
+      },
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_url": "https://github.com/awesome-aeco/ifc-neo4j-quality-checks/blob/main/LICENSE",
+      "license_note": null,
+      "license_source": "github",
+      "profile": null,
+      "is_new": false
+    },
+    {
+      "id": "aeco-3d-viewer",
+      "name": "aeco-3d-viewer",
+      "category": "BIM (Building Information Modeling)",
+      "description": "Browser viewer for GLB meshes and Gaussian splats (PLY, SPZ) that opens local files or models passed in the URL, with no build step.",
+      "website": null,
+      "github_url": "https://github.com/awesome-aeco/aeco-3d-viewer",
+      "github_repo": "awesome-aeco/aeco-3d-viewer",
+      "github_subpath": null,
+      "tags": [
+        "BIM"
+      ],
+      "github": {
+        "full_name": "awesome-aeco/aeco-3d-viewer",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "JavaScript",
+        "license": "MIT",
+        "topics": [
+          "aeco",
+          "bim",
+          "gaussian-splatting",
+          "glb",
+          "three-js"
+        ],
+        "archived": false,
+        "pushed_at": "2026-12-06T11:32:21Z",
+        "default_branch": "main",
+        "homepage": null,
+        "license_url": "https://github.com/awesome-aeco/aeco-3d-viewer/blob/main/LICENSE",
+        "error": null,
+        "stars_prev": 0,
+        "stars_delta": 0
+      },
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_url": "https://github.com/awesome-aeco/aeco-3d-viewer/blob/main/LICENSE",
+      "license_note": null,
+      "license_source": "github",
+      "profile": null,
+      "is_new": false
+    },
+    {
       "id": "freecad",
       "name": "FreeCAD",
       "category": "CAD (Computer-Aided Design)",
@@ -1977,9 +2057,9 @@
       ],
       "github": {
         "full_name": "FreeCAD/FreeCAD",
-        "stars": 36099,
-        "forks": 6520,
-        "open_issues": 4125,
+        "stars": 36277,
+        "forks": 6529,
+        "open_issues": 4142,
         "language": "C++",
         "license": "LGPL-2.1",
         "topics": [
@@ -2001,13 +2081,13 @@
           "windows"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T17:13:22Z",
+        "pushed_at": "2026-12-07T20:12:54Z",
         "default_branch": "main",
         "homepage": "https://www.freecad.org",
         "license_url": "https://github.com/FreeCAD/FreeCAD/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 35946,
-        "stars_delta": 153
+        "stars_prev": 36146,
+        "stars_delta": 131
       },
       "license": "LGPL-2.1",
       "license_spdx": "LGPL-2.1",
@@ -2088,9 +2168,9 @@
       ],
       "github": {
         "full_name": "LibreCAD/LibreCAD",
-        "stars": 6664,
-        "forks": 1418,
-        "open_issues": 564,
+        "stars": 6678,
+        "forks": 1419,
+        "open_issues": 563,
         "language": "C++",
         "license": null,
         "topics": [
@@ -2102,13 +2182,13 @@
           "qt"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T23:59:04Z",
+        "pushed_at": "2026-12-07T20:20:38Z",
         "default_branch": "master",
         "homepage": "http://librecad.org/",
         "license_url": "https://github.com/LibreCAD/LibreCAD/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 6650,
-        "stars_delta": 14
+        "stars_prev": 6670,
+        "stars_delta": 8
       },
       "license": "GPL-2.0",
       "license_spdx": "GPL-2.0-only",
@@ -2133,15 +2213,15 @@
       "github": {
         "full_name": "BRL-CAD/brlcad",
         "stars": 1048,
-        "forks": 246,
-        "open_issues": 84,
+        "forks": 248,
+        "open_issues": 86,
         "language": "Tcl",
         "license": null,
         "topics": [
           "cad"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T03:26:08Z",
+        "pushed_at": "2026-12-07T15:16:33Z",
         "default_branch": "main",
         "homepage": "https://brlcad.org",
         "license_url": "https://github.com/BRL-CAD/brlcad/blob/main/COPYING",
@@ -2169,9 +2249,9 @@
       "tags": [],
       "github": {
         "full_name": "openscad/openscad",
-        "stars": 10805,
-        "forks": 1805,
-        "open_issues": 825,
+        "stars": 10829,
+        "forks": 1813,
+        "open_issues": 835,
         "language": "C++",
         "license": null,
         "topics": [
@@ -2192,13 +2272,13 @@
           "windows"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T03:09:25Z",
+        "pushed_at": "2026-12-07T03:55:01Z",
         "default_branch": "master",
         "homepage": "https://www.openscad.org",
         "license_url": "https://github.com/openscad/openscad/blob/master/COPYING",
         "error": null,
-        "stars_prev": 10785,
-        "stars_delta": 20
+        "stars_prev": 10813,
+        "stars_delta": 16
       },
       "license": "GPL-2.0 (with linking exception)",
       "license_spdx": null,
@@ -2223,9 +2303,9 @@
       ],
       "github": {
         "full_name": "solvespace/solvespace",
-        "stars": 4280,
-        "forks": 613,
-        "open_issues": 282,
+        "stars": 4284,
+        "forks": 615,
+        "open_issues": 284,
         "language": "C++",
         "license": "GPL-3.0",
         "topics": [
@@ -2238,8 +2318,8 @@
         "homepage": "http://solvespace.com/",
         "license_url": "https://github.com/solvespace/solvespace/blob/master/COPYING.txt",
         "error": null,
-        "stars_prev": 4277,
-        "stars_delta": 3
+        "stars_prev": 4280,
+        "stars_delta": 4
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -2263,9 +2343,9 @@
       ],
       "github": {
         "full_name": "CadQuery/cadquery",
-        "stars": 6215,
-        "forks": 574,
-        "open_issues": 485,
+        "stars": 6233,
+        "forks": 579,
+        "open_issues": 488,
         "language": "Python",
         "license": null,
         "topics": [
@@ -2288,7 +2368,7 @@
         "homepage": "https://cadquery.org",
         "license_url": "https://github.com/CadQuery/cadquery/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 6200,
+        "stars_prev": 6218,
         "stars_delta": 15
       },
       "license": "Apache-2.0",
@@ -2314,9 +2394,9 @@
       ],
       "github": {
         "full_name": "ChanMeng666/archlang",
-        "stars": 298,
-        "forks": 28,
-        "open_issues": 15,
+        "stars": 322,
+        "forks": 31,
+        "open_issues": 12,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -2342,13 +2422,13 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T09:00:29Z",
+        "pushed_at": "2026-12-07T14:24:09Z",
         "default_branch": "main",
         "homepage": "https://archlang.uk/",
         "license_url": "https://github.com/ChanMeng666/archlang/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 113,
-        "stars_delta": 185
+        "stars_prev": 307,
+        "stars_delta": 15
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -2439,9 +2519,9 @@
       ],
       "github": {
         "full_name": "Open-Cascade-SAS/OCCT",
-        "stars": 3244,
-        "forks": 789,
-        "open_issues": 418,
+        "stars": 3257,
+        "forks": 795,
+        "open_issues": 387,
         "language": "C++",
         "license": "LGPL-2.1",
         "topics": [
@@ -2455,13 +2535,13 @@
           "opencascade"
         ],
         "archived": false,
-        "pushed_at": "2026-11-23T17:51:27Z",
+        "pushed_at": "2026-12-07T18:02:21Z",
         "default_branch": "master",
         "homepage": "https://occt3d.com",
         "license_url": "https://github.com/Open-Cascade-SAS/OCCT/blob/master/LICENSE_LGPL_21.txt",
         "error": null,
-        "stars_prev": 3232,
-        "stars_delta": 12
+        "stars_prev": 3252,
+        "stars_delta": 5
       },
       "license": "LGPL-2.1",
       "license_spdx": "LGPL-2.1",
@@ -2485,8 +2565,8 @@
       ],
       "github": {
         "full_name": "mcneel/rhino3dm",
-        "stars": 779,
-        "forks": 157,
+        "stars": 780,
+        "forks": 158,
         "open_issues": 9,
         "language": "C#",
         "license": "MIT",
@@ -2506,7 +2586,7 @@
         "homepage": null,
         "license_url": "https://github.com/mcneel/rhino3dm/blob/9.x/LICENSE",
         "error": null,
-        "stars_prev": 778,
+        "stars_prev": 779,
         "stars_delta": 1
       },
       "license": "MIT",
@@ -2534,9 +2614,9 @@
       ],
       "github": {
         "full_name": "pascalorg/editor",
-        "stars": 26006,
-        "forks": 3250,
-        "open_issues": 51,
+        "stars": 26056,
+        "forks": 3253,
+        "open_issues": 49,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -2562,13 +2642,13 @@
           "webgpu"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T07:59:37Z",
+        "pushed_at": "2026-12-07T20:22:08Z",
         "default_branch": "main",
         "homepage": "https://editor.pascal.app",
         "license_url": "https://github.com/pascalorg/editor/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 25929,
-        "stars_delta": 77
+        "stars_prev": 26023,
+        "stars_delta": 33
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -2593,9 +2673,9 @@
       ],
       "github": {
         "full_name": "HakanSeven12/OpenCADStudio",
-        "stars": 4429,
-        "forks": 559,
-        "open_issues": 74,
+        "stars": 4477,
+        "forks": 574,
+        "open_issues": 34,
         "language": "Rust",
         "license": "GPL-3.0",
         "topics": [
@@ -2621,13 +2701,13 @@
           "rust"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T23:27:51Z",
+        "pushed_at": "2026-12-07T20:14:33Z",
         "default_branch": "main",
         "homepage": null,
         "license_url": "https://github.com/HakanSeven12/OpenCADStudio/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 4372,
-        "stars_delta": 57
+        "stars_prev": 4447,
+        "stars_delta": 30
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -2652,9 +2732,9 @@
       ],
       "github": {
         "full_name": "LibreDWG/libredwg",
-        "stars": 1699,
-        "forks": 394,
-        "open_issues": 53,
+        "stars": 1707,
+        "forks": 395,
+        "open_issues": 61,
         "language": "C",
         "license": "GPL-3.0",
         "topics": [
@@ -2662,13 +2742,13 @@
           "dwg"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T09:00:41Z",
+        "pushed_at": "2026-12-07T16:50:22Z",
         "default_branch": "master",
         "homepage": "https://savannah.gnu.org/projects/libredwg/",
         "license_url": "https://github.com/LibreDWG/libredwg/blob/master/COPYING",
         "error": null,
-        "stars_prev": 1692,
-        "stars_delta": 7
+        "stars_prev": 1705,
+        "stars_delta": 2
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -2694,8 +2774,8 @@
       "github": {
         "full_name": "DomCR/ACadSharp",
         "stars": 951,
-        "forks": 261,
-        "open_issues": 183,
+        "forks": 262,
+        "open_issues": 180,
         "language": "C#",
         "license": "MIT",
         "topics": [
@@ -2710,13 +2790,13 @@
           "dxf-writer"
         ],
         "archived": false,
-        "pushed_at": "2026-12-03T18:33:01Z",
+        "pushed_at": "2026-12-07T15:14:51Z",
         "default_branch": "master",
         "homepage": null,
         "license_url": "https://github.com/DomCR/ACadSharp/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 947,
-        "stars_delta": 4
+        "stars_prev": 951,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -2757,13 +2837,13 @@
           "windows"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T16:28:27Z",
+        "pushed_at": "2026-12-06T15:17:35Z",
         "default_branch": "master",
         "homepage": "https://qcad.org",
         "license_url": "https://github.com/qcad/qcad/blob/master/LICENSE.txt",
         "error": null,
-        "stars_prev": 1946,
-        "stars_delta": 2
+        "stars_prev": 1948,
+        "stars_delta": 0
       },
       "license": "GPL-3.0 (with exceptions)",
       "license_spdx": null,
@@ -2787,7 +2867,7 @@
       ],
       "github": {
         "full_name": "egmalt/house-planner",
-        "stars": 427,
+        "stars": 428,
         "forks": 46,
         "open_issues": 1,
         "language": "TypeScript",
@@ -2820,8 +2900,8 @@
         "homepage": "https://app.homedesignsai.pro",
         "license_url": "https://github.com/egmalt/house-planner/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 425,
-        "stars_delta": 2
+        "stars_prev": 427,
+        "stars_delta": 1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -2866,7 +2946,7 @@
       ],
       "github": {
         "full_name": "kovacsv/Online3DViewer",
-        "stars": 3785,
+        "stars": 3788,
         "forks": 790,
         "open_issues": 180,
         "language": "JavaScript",
@@ -2887,8 +2967,8 @@
         "homepage": "https://3dviewer.net",
         "license_url": "https://github.com/kovacsv/Online3DViewer/blob/master/LICENSE.md",
         "error": null,
-        "stars_prev": 3781,
-        "stars_delta": 4
+        "stars_prev": 3786,
+        "stars_delta": 2
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -2917,7 +2997,7 @@
       ],
       "github": {
         "full_name": "rodeobuild/rodeo",
-        "stars": 48,
+        "stars": 49,
         "forks": 10,
         "open_issues": 1,
         "language": "TypeScript",
@@ -2933,13 +3013,13 @@
           "vectorworks"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T17:12:14Z",
+        "pushed_at": "2026-12-07T09:45:35Z",
         "default_branch": "main",
         "homepage": "https://rodeo.build",
         "license_url": "https://github.com/rodeobuild/rodeo/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 41,
-        "stars_delta": 7
+        "stars_prev": 49,
+        "stars_delta": 0
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -2994,7 +3074,7 @@
       "name": "mlightcad CAD Viewer",
       "category": "CAD (Computer-Aided Design)",
       "description": "Browser-based DXF and DWG viewer and editor that runs entirely client-side with no backend server required.",
-      "website": "https://mlightcad.com/cad-viewer/",
+      "website": "https://mlightcad.com/cad-viewer.html",
       "github_url": "https://github.com/mlightcad/cad-viewer",
       "github_repo": "mlightcad/cad-viewer",
       "github_subpath": null,
@@ -3004,9 +3084,9 @@
       ],
       "github": {
         "full_name": "mlightcad/mlightcad",
-        "stars": 1309,
-        "forks": 264,
-        "open_issues": 9,
+        "stars": 1329,
+        "forks": 267,
+        "open_issues": 12,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -3032,13 +3112,13 @@
           "webgl"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T08:19:07Z",
+        "pushed_at": "2026-12-07T15:50:15Z",
         "default_branch": "main",
         "homepage": "https://mlightcad.com/mlightcad/",
         "license_url": "https://github.com/mlightcad/mlightcad/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 1301,
-        "stars_delta": 8
+        "stars_prev": 1312,
+        "stars_delta": 17
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -3062,9 +3142,9 @@
       ],
       "github": {
         "full_name": "Fluid-CAD/FluidCAD",
-        "stars": 806,
-        "forks": 48,
-        "open_issues": 18,
+        "stars": 810,
+        "forks": 49,
+        "open_issues": 31,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -3075,13 +3155,13 @@
           "parametric-modelling"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T17:49:36Z",
+        "pushed_at": "2026-12-05T10:53:18Z",
         "default_branch": "main",
         "homepage": "https://fluidcad.io",
         "license_url": "https://github.com/Fluid-CAD/FluidCAD/blob/main/LICENSE.txt",
         "error": null,
-        "stars_prev": 798,
-        "stars_delta": 8
+        "stars_prev": 805,
+        "stars_delta": 5
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -3106,8 +3186,8 @@
       ],
       "github": {
         "full_name": "OpenGeometry-io/OpenGeometry",
-        "stars": 567,
-        "forks": 64,
+        "stars": 577,
+        "forks": 67,
         "open_issues": 16,
         "language": "Rust",
         "license": "MPL-2.0",
@@ -3131,8 +3211,8 @@
         "homepage": "https://opengeometry.io",
         "license_url": "https://github.com/OpenGeometry-io/OpenGeometry/blob/main/LICENSE.md",
         "error": null,
-        "stars_prev": 562,
-        "stars_delta": 5
+        "stars_prev": 567,
+        "stars_delta": 10
       },
       "license": "MPL-2.0",
       "license_spdx": "MPL-2.0",
@@ -3158,18 +3238,18 @@
         "full_name": "vagran/dxf-viewer",
         "stars": 595,
         "forks": 168,
-        "open_issues": 29,
+        "open_issues": 27,
         "language": "JavaScript",
         "license": "MPL-2.0",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-11-11T14:37:24Z",
+        "pushed_at": "2026-12-06T20:19:40Z",
         "default_branch": "master",
         "homepage": null,
         "license_url": "https://github.com/vagran/dxf-viewer/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 594,
-        "stars_delta": 1
+        "stars_prev": 595,
+        "stars_delta": 0
       },
       "license": "MPL-2.0",
       "license_spdx": "MPL-2.0",
@@ -3230,7 +3310,7 @@
       ],
       "github": {
         "full_name": "awv-informatik/smlibpy",
-        "stars": 258,
+        "stars": 261,
         "forks": 34,
         "open_issues": 5,
         "language": "TypeScript",
@@ -3242,8 +3322,8 @@
         "homepage": "https://smlibpy.classcad.ch",
         "license_url": "https://github.com/awv-informatik/smlibpy/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 256,
-        "stars_delta": 2
+        "stars_prev": 261,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -3268,7 +3348,7 @@
       ],
       "github": {
         "full_name": "truedraftcad/truedraft-cad",
-        "stars": 5,
+        "stars": 6,
         "forks": 4,
         "open_issues": 0,
         "language": "Svelte",
@@ -3296,13 +3376,13 @@
           "webgl"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T19:52:02Z",
+        "pushed_at": "2026-12-07T15:25:16Z",
         "default_branch": "main",
         "homepage": "https://www.truedraftcad.com",
         "license_url": "https://github.com/truedraftcad/truedraft-cad/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 3,
-        "stars_delta": 2
+        "stars_prev": 6,
+        "stars_delta": 0
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -3326,9 +3406,9 @@
       ],
       "github": {
         "full_name": "pyrevitlabs/pyRevit",
-        "stars": 2107,
-        "forks": 519,
-        "open_issues": 94,
+        "stars": 2113,
+        "forks": 521,
+        "open_issues": 107,
         "language": "Python",
         "license": "GPL-3.0",
         "topics": [
@@ -3342,13 +3422,13 @@
           "vbnet"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T08:59:52Z",
+        "pushed_at": "2026-12-07T16:44:21Z",
         "default_branch": "develop",
         "homepage": "https://www.pyrevitlabs.io",
         "license_url": "https://github.com/pyrevitlabs/pyRevit/blob/develop/LICENSE.txt",
         "error": null,
-        "stars_prev": 2094,
-        "stars_delta": 13
+        "stars_prev": 2110,
+        "stars_delta": 3
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -3458,7 +3538,7 @@
       ],
       "github": {
         "full_name": "lookup-foundation/RevitLookup",
-        "stars": 1489,
+        "stars": 1491,
         "forks": 365,
         "open_issues": 11,
         "language": "C#",
@@ -3478,8 +3558,8 @@
         "homepage": null,
         "license_url": "https://github.com/lookup-foundation/RevitLookup/blob/develop/LICENSE.md",
         "error": null,
-        "stars_prev": 1487,
-        "stars_delta": 2
+        "stars_prev": 1490,
+        "stars_delta": 1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -3607,9 +3687,9 @@
       ],
       "github": {
         "full_name": "Autodesk/revit-ifc",
-        "stars": 660,
+        "stars": 661,
         "forks": 233,
-        "open_issues": 347,
+        "open_issues": 349,
         "language": "C#",
         "license": null,
         "topics": [],
@@ -3619,8 +3699,8 @@
         "homepage": null,
         "license_url": null,
         "error": null,
-        "stars_prev": 661,
-        "stars_delta": -1
+        "stars_prev": 660,
+        "stars_delta": 1
       },
       "license": "LGPL-2.0 (with a proprietary Autodesk DLL)",
       "license_spdx": null,
@@ -3644,7 +3724,7 @@
       ],
       "github": {
         "full_name": "chuongmep/RevitAddInManager",
-        "stars": 517,
+        "stars": 518,
         "forks": 86,
         "open_issues": 4,
         "language": "C#",
@@ -3668,8 +3748,8 @@
         "homepage": null,
         "license_url": "https://github.com/chuongmep/RevitAddInManager/blob/dev/License.md",
         "error": null,
-        "stars_prev": 515,
-        "stars_delta": 2
+        "stars_prev": 517,
+        "stars_delta": 1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -3712,8 +3792,8 @@
         "homepage": null,
         "license_url": "https://github.com/ara3d/bowerbird/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 68,
-        "stars_delta": -1
+        "stars_prev": 67,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -3774,7 +3854,7 @@
       ],
       "github": {
         "full_name": "NeVeSpl/RevitDBExplorer",
-        "stars": 284,
+        "stars": 285,
         "forks": 61,
         "open_issues": 7,
         "language": "C#",
@@ -3792,7 +3872,7 @@
         "license_url": "https://github.com/NeVeSpl/RevitDBExplorer/blob/main/license.md",
         "error": null,
         "stars_prev": 284,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -3816,7 +3896,7 @@
       ],
       "github": {
         "full_name": "Nice3point/RevitToolkit",
-        "stars": 186,
+        "stars": 187,
         "forks": 30,
         "open_issues": 2,
         "language": "C#",
@@ -3835,7 +3915,7 @@
         "license_url": "https://github.com/Nice3point/RevitToolkit/blob/main/LICENSE.md",
         "error": null,
         "stars_prev": 186,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -3905,9 +3985,9 @@
       ],
       "github": {
         "full_name": "sharafutdinovdi/revit-model-mcp",
-        "stars": 33,
-        "forks": 4,
-        "open_issues": 17,
+        "stars": 34,
+        "forks": 5,
+        "open_issues": 6,
         "language": "C#",
         "license": "MIT",
         "topics": [
@@ -3933,13 +4013,13 @@
           "revit-mcp"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T08:49:59Z",
+        "pushed_at": "2026-12-07T20:37:10Z",
         "default_branch": "main",
         "homepage": "https://sharafutdinovdi.github.io/revit-model-mcp/",
         "license_url": "https://github.com/sharafutdinovdi/revit-model-mcp/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 29,
-        "stars_delta": 4
+        "stars_prev": 33,
+        "stars_delta": 1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -4217,8 +4297,8 @@
       ],
       "github": {
         "full_name": "mcp-servers-for-revit/mcp-servers-for-revit",
-        "stars": 484,
-        "forks": 186,
+        "stars": 491,
+        "forks": 188,
         "open_issues": 33,
         "language": "C#",
         "license": "MIT",
@@ -4233,8 +4313,8 @@
         "homepage": "https://sparx-fire.com",
         "license_url": "https://github.com/mcp-servers-for-revit/mcp-servers-for-revit/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 477,
-        "stars_delta": 7
+        "stars_prev": 487,
+        "stars_delta": 4
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -4261,9 +4341,9 @@
       ],
       "github": {
         "full_name": "bimwright/rvt-mcp",
-        "stars": 185,
-        "forks": 59,
-        "open_issues": 23,
+        "stars": 192,
+        "forks": 61,
+        "open_issues": 22,
         "language": "C#",
         "license": "Apache-2.0",
         "topics": [
@@ -4283,13 +4363,13 @@
           "revit-api"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T07:38:15Z",
+        "pushed_at": "2026-12-07T15:06:05Z",
         "default_branch": "master",
-        "homepage": "https://github.com/bimwright/rvt-mcp",
+        "homepage": "https://bimwright.dev",
         "license_url": "https://github.com/bimwright/rvt-mcp/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 174,
-        "stars_delta": 11
+        "stars_prev": 189,
+        "stars_delta": 3
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -4327,8 +4407,8 @@
         "homepage": null,
         "license_url": "https://github.com/LuDattilo/revit-mcp-server/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 97,
-        "stars_delta": 1
+        "stars_prev": 98,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -4355,8 +4435,8 @@
       ],
       "github": {
         "full_name": "HorizunGroup/horizun-revit-mcp",
-        "stars": 107,
-        "forks": 17,
+        "stars": 111,
+        "forks": 20,
         "open_issues": 7,
         "language": "C#",
         "license": "Apache-2.0",
@@ -4388,7 +4468,7 @@
         "homepage": "https://horizunhub.com",
         "license_url": "https://github.com/HorizunGroup/horizun-revit-mcp/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 105,
+        "stars_prev": 109,
         "stars_delta": 2
       },
       "license": "Apache-2.0",
@@ -4416,9 +4496,9 @@
       ],
       "github": {
         "full_name": "Sam-AEC/aec-model-bridge",
-        "stars": 132,
-        "forks": 32,
-        "open_issues": 24,
+        "stars": 134,
+        "forks": 33,
+        "open_issues": 19,
         "language": "Python",
         "license": "GPL-3.0",
         "topics": [
@@ -4439,12 +4519,12 @@
           "rhino"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T08:49:03Z",
+        "pushed_at": "2026-12-05T20:00:19Z",
         "default_branch": "main",
         "homepage": "https://sam-aec.github.io/aec-model-bridge/",
         "license_url": "https://github.com/Sam-AEC/aec-model-bridge/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 130,
+        "stars_prev": 132,
         "stars_delta": 2
       },
       "license": "GPL-3.0",
@@ -4483,8 +4563,8 @@
         "homepage": null,
         "license_url": "https://github.com/oakplank/RevitMCP/blob/main/LICENSE.md",
         "error": null,
-        "stars_prev": 72,
-        "stars_delta": 1
+        "stars_prev": 73,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -4512,7 +4592,7 @@
         "full_name": "LuDattilo/RevitCortex",
         "stars": 30,
         "forks": 15,
-        "open_issues": 6,
+        "open_issues": 7,
         "language": "C#",
         "license": "MIT",
         "topics": [],
@@ -4522,8 +4602,8 @@
         "homepage": "https://github.com/LuDattilo/revitcortex-releases/releases/latest",
         "license_url": "https://github.com/LuDattilo/RevitCortex/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 29,
-        "stars_delta": 1
+        "stars_prev": 30,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -4547,20 +4627,20 @@
       ],
       "github": {
         "full_name": "NatLabRockies/EnergyPlus",
-        "stars": 1639,
+        "stars": 1642,
         "forks": 510,
-        "open_issues": 873,
+        "open_issues": 875,
         "language": "C++",
         "license": null,
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-04T22:56:39Z",
+        "pushed_at": "2026-12-07T19:53:23Z",
         "default_branch": "develop",
         "homepage": "https://energyplus.net",
         "license_url": "https://github.com/NatLabRockies/EnergyPlus/blob/develop/LICENSE.txt",
         "error": null,
-        "stars_prev": 1636,
-        "stars_delta": 3
+        "stars_prev": 1640,
+        "stars_delta": 2
       },
       "license": "BSD-style (EnergyPlus licence)",
       "license_spdx": null,
@@ -4633,7 +4713,7 @@
       ],
       "github": {
         "full_name": "NatLabRockies/OpenStudio",
-        "stars": 667,
+        "stars": 668,
         "forks": 243,
         "open_issues": 283,
         "language": "C++",
@@ -4649,8 +4729,8 @@
         "homepage": "https://www.openstudio.net/",
         "license_url": "https://github.com/NatLabRockies/OpenStudio/blob/develop/LICENSE.md",
         "error": null,
-        "stars_prev": 664,
-        "stars_delta": 3
+        "stars_prev": 667,
+        "stars_delta": 1
       },
       "license": "BSD-style (OpenStudio licence)",
       "license_spdx": null,
@@ -4674,7 +4754,7 @@
       ],
       "github": {
         "full_name": "ladybug-tools/ladybug",
-        "stars": 241,
+        "stars": 242,
         "forks": 67,
         "open_issues": 8,
         "language": "Python",
@@ -4686,8 +4766,8 @@
         "homepage": "https://www.ladybug.tools/ladybug/docs/",
         "license_url": "https://github.com/ladybug-tools/ladybug/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 237,
-        "stars_delta": 4
+        "stars_prev": 241,
+        "stars_delta": 1
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -4711,7 +4791,7 @@
       ],
       "github": {
         "full_name": "LBNL-ETA/Radiance",
-        "stars": 202,
+        "stars": 203,
         "forks": 39,
         "open_issues": 5,
         "language": "Shell",
@@ -4723,8 +4803,8 @@
         "homepage": "https://www.radiance-online.org",
         "license_url": null,
         "error": null,
-        "stars_prev": 201,
-        "stars_delta": 1
+        "stars_prev": 203,
+        "stars_delta": 0
       },
       "license": "Radiance Software License 2.0 (BSD-style)",
       "license_spdx": null,
@@ -4748,19 +4828,19 @@
       ],
       "github": {
         "full_name": "OpenFOAM/OpenFOAM-dev",
-        "stars": 2341,
-        "forks": 751,
+        "stars": 2348,
+        "forks": 752,
         "open_issues": 8,
         "language": "C++",
         "license": null,
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-04T12:33:09Z",
+        "pushed_at": "2026-12-07T15:08:14Z",
         "default_branch": "master",
         "homepage": "https://openfoam.org",
         "license_url": "https://github.com/OpenFOAM/OpenFOAM-dev/blob/master/COPYING",
         "error": null,
-        "stars_prev": 2336,
+        "stars_prev": 2343,
         "stars_delta": 5
       },
       "license": "GPL-3.0",
@@ -4785,20 +4865,20 @@
       ],
       "github": {
         "full_name": "OpenSees/OpenSees",
-        "stars": 868,
-        "forks": 860,
-        "open_issues": 68,
+        "stars": 869,
+        "forks": 862,
+        "open_issues": 73,
         "language": "C++",
         "license": null,
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-04T17:00:57Z",
+        "pushed_at": "2026-12-06T17:04:05Z",
         "default_branch": "master",
         "homepage": null,
         "license_url": "https://github.com/OpenSees/OpenSees/blob/master/COPYRIGHT",
         "error": null,
         "stars_prev": 868,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "Non-commercial (UC Regents)",
       "license_spdx": null,
@@ -4889,8 +4969,8 @@
         "homepage": "https://bim2sim.github.io/bim2sim/",
         "license_url": "https://github.com/BIM2SIM/bim2sim/blob/development/LICENSE",
         "error": null,
-        "stars_prev": 102,
-        "stars_delta": 1
+        "stars_prev": 103,
+        "stars_delta": 0
       },
       "license": "LGPL-3.0",
       "license_spdx": "LGPL-3.0",
@@ -4926,8 +5006,8 @@
         "homepage": "https://www.ladybug.tools/honeybee-energy/docs/",
         "license_url": "https://github.com/ladybug-tools/honeybee-energy/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 37,
-        "stars_delta": 1
+        "stars_prev": 38,
+        "stars_delta": 0
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -5048,8 +5128,8 @@
         "homepage": "https://awatif.co",
         "license_url": "https://github.com/madil4/awatif/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 194,
-        "stars_delta": 2
+        "stars_prev": 196,
+        "stars_delta": 0
       },
       "license": null,
       "license_spdx": null,
@@ -5073,9 +5153,9 @@
       ],
       "github": {
         "full_name": "JWock82/Pynite",
-        "stars": 800,
-        "forks": 168,
-        "open_issues": 31,
+        "stars": 803,
+        "forks": 169,
+        "open_issues": 24,
         "language": "Python",
         "license": "MIT",
         "topics": [
@@ -5088,13 +5168,13 @@
           "structural-engineering"
         ],
         "archived": false,
-        "pushed_at": "2026-12-03T15:33:47Z",
+        "pushed_at": "2026-12-05T23:49:47Z",
         "default_branch": "main",
         "homepage": null,
         "license_url": "https://github.com/JWock82/Pynite/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 797,
-        "stars_delta": 3
+        "stars_prev": 803,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -5117,8 +5197,8 @@
       "github": {
         "full_name": "anastruct/anaStruct",
         "stars": 478,
-        "forks": 123,
-        "open_issues": 35,
+        "forks": 122,
+        "open_issues": 36,
         "language": "Python",
         "license": "LGPL-3.0",
         "topics": [
@@ -5189,13 +5269,13 @@
           "xcfea-package"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T14:54:35Z",
+        "pushed_at": "2026-12-07T17:26:26Z",
         "default_branch": "master",
         "homepage": "http://www.xcengineering.xyz/html_files/software.html",
         "license_url": "https://github.com/xcfem/xc/blob/master/license.txt",
         "error": null,
-        "stars_prev": 396,
-        "stars_delta": 1
+        "stars_prev": 397,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -5219,7 +5299,7 @@
       ],
       "github": {
         "full_name": "ugr-sail/sinergym",
-        "stars": 242,
+        "stars": 244,
         "forks": 57,
         "open_issues": 3,
         "language": "Python",
@@ -5241,8 +5321,8 @@
         "homepage": "https://ugr-sail.github.io/sinergym/",
         "license_url": "https://github.com/ugr-sail/sinergym/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 242,
-        "stars_delta": 0
+        "stars_prev": 243,
+        "stars_delta": 1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -5265,7 +5345,7 @@
       "github": {
         "full_name": "opendsm/opendsm",
         "stars": 245,
-        "forks": 77,
+        "forks": 78,
         "open_issues": 35,
         "language": "Python",
         "license": "Apache-2.0",
@@ -5282,8 +5362,8 @@
         "homepage": "https://opendsm.energy",
         "license_url": "https://github.com/opendsm/opendsm/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 244,
-        "stars_delta": 1
+        "stars_prev": 245,
+        "stars_delta": 0
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -5322,13 +5402,13 @@
           "unit-conversion"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T04:44:20Z",
+        "pushed_at": "2026-12-07T03:01:10Z",
         "default_branch": "main",
         "homepage": "https://EngineeringPaper.xyz",
         "license_url": "https://github.com/mgreminger/EngineeringPaper.xyz/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 256,
-        "stars_delta": 1
+        "stars_prev": 257,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -5394,7 +5474,7 @@
       "github": {
         "full_name": "ufz/ogs",
         "stars": 127,
-        "forks": 240,
+        "forks": 241,
         "open_issues": 1,
         "language": "C++",
         "license": "BSD-3-Clause",
@@ -5406,7 +5486,7 @@
           "thmc"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T09:07:26Z",
+        "pushed_at": "2026-12-07T11:12:35Z",
         "default_branch": "master",
         "homepage": "https://www.opengeosys.org",
         "license_url": "https://github.com/ufz/ogs/blob/master/LICENSE.txt",
@@ -5437,7 +5517,7 @@
       "github": {
         "full_name": "zhuminjie/OpenSeesPy",
         "stars": 299,
-        "forks": 99,
+        "forks": 98,
         "open_issues": 42,
         "language": "C++",
         "license": null,
@@ -5453,8 +5533,8 @@
         "homepage": null,
         "license_url": "https://github.com/zhuminjie/OpenSeesPy/blob/openseespy/COPYRIGHT",
         "error": null,
-        "stars_prev": 298,
-        "stars_delta": 1
+        "stars_prev": 299,
+        "stars_delta": 0
       },
       "license": "Non-commercial (UC Regents)",
       "license_spdx": null,
@@ -5498,8 +5578,8 @@
         "homepage": "https://sectionproperties.rtfd.io",
         "license_url": "https://github.com/robbievanleeuwen/section-properties/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 576,
-        "stars_delta": 2
+        "stars_prev": 578,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -5524,8 +5604,8 @@
       "github": {
         "full_name": "gem/oq-engine",
         "stars": 474,
-        "forks": 332,
-        "open_issues": 47,
+        "forks": 333,
+        "open_issues": 48,
         "language": "Python",
         "license": "AGPL-3.0",
         "topics": [
@@ -5546,7 +5626,7 @@
           "seismic"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T08:33:00Z",
+        "pushed_at": "2026-12-07T17:00:31Z",
         "default_branch": "master",
         "homepage": "https://github.com/gem/oq-engine",
         "license_url": "https://github.com/gem/oq-engine/blob/master/LICENSE",
@@ -5715,7 +5795,7 @@
           "python"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T01:51:45Z",
+        "pushed_at": "2026-12-07T19:56:52Z",
         "default_branch": "master",
         "homepage": "https://cemsbv.github.io/pygef",
         "license_url": "https://github.com/cemsbv/pygef/blob/master/LICENSE.txt",
@@ -5743,9 +5823,9 @@
       "tags": [],
       "github": {
         "full_name": "eclipse-sumo/sumo",
-        "stars": 4310,
-        "forks": 1833,
-        "open_issues": 4359,
+        "stars": 4314,
+        "forks": 1828,
+        "open_issues": 4458,
         "language": "Python",
         "license": "EPL-2.0",
         "topics": [
@@ -5754,13 +5834,13 @@
           "transport"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T19:37:20Z",
+        "pushed_at": "2026-12-07T17:41:03Z",
         "default_branch": "main",
         "homepage": "https://eclipse.dev/sumo",
         "license_url": "https://github.com/eclipse-sumo/sumo/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 4300,
-        "stars_delta": 10
+        "stars_prev": 4311,
+        "stars_delta": 3
       },
       "license": "EPL-2.0",
       "license_spdx": "EPL-2.0",
@@ -5798,7 +5878,7 @@
           "transportation-planning"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T15:01:20Z",
+        "pushed_at": "2026-12-07T20:07:18Z",
         "default_branch": "main",
         "homepage": "www.matsim.org",
         "license_url": null,
@@ -5830,18 +5910,18 @@
         "full_name": "AequilibraE/aequilibrae",
         "stars": 233,
         "forks": 64,
-        "open_issues": 49,
+        "open_issues": 51,
         "language": "Python",
         "license": null,
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-05T03:21:40Z",
+        "pushed_at": "2026-12-07T06:29:12Z",
         "default_branch": "develop",
         "homepage": "https://www.aequilibrae.com",
         "license_url": "https://github.com/AequilibraE/aequilibrae/blob/develop/LICENSE.TXT",
         "error": null,
-        "stars_prev": 232,
-        "stars_delta": 1
+        "stars_prev": 233,
+        "stars_delta": 0
       },
       "license": "MIT (with added clause)",
       "license_spdx": null,
@@ -5864,8 +5944,8 @@
       "github": {
         "full_name": "USEPA/Stormwater-Management-Model",
         "stars": 389,
-        "forks": 255,
-        "open_issues": 71,
+        "forks": 257,
+        "open_issues": 75,
         "language": "C",
         "license": null,
         "topics": [
@@ -5905,8 +5985,8 @@
       "github": {
         "full_name": "pyswmm/pyswmm",
         "stars": 386,
-        "forks": 160,
-        "open_issues": 14,
+        "forks": 161,
+        "open_issues": 16,
         "language": "Python",
         "license": null,
         "topics": [
@@ -5947,8 +6027,8 @@
       "github": {
         "full_name": "OpenWaterAnalytics/EPANET",
         "stars": 437,
-        "forks": 255,
-        "open_issues": 55,
+        "forks": 256,
+        "open_issues": 56,
         "language": "C",
         "license": "MIT",
         "topics": [
@@ -5962,8 +6042,8 @@
         "homepage": null,
         "license_url": "https://github.com/OpenWaterAnalytics/EPANET/blob/dev/LICENSE",
         "error": null,
-        "stars_prev": 436,
-        "stars_delta": 1
+        "stars_prev": 437,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -5985,7 +6065,7 @@
       "tags": [],
       "github": {
         "full_name": "USEPA/WNTR",
-        "stars": 482,
+        "stars": 483,
         "forks": 245,
         "open_issues": 32,
         "language": "Python",
@@ -6005,7 +6085,7 @@
         "license_url": "https://github.com/USEPA/WNTR/blob/main/LICENSE.md",
         "error": null,
         "stars_prev": 482,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "BSD-3-Clause",
       "license_spdx": "BSD-3-Clause",
@@ -6027,9 +6107,9 @@
       "tags": [],
       "github": {
         "full_name": "MODFLOW-ORG/modflow6",
-        "stars": 393,
+        "stars": 394,
         "forks": 176,
-        "open_issues": 135,
+        "open_issues": 132,
         "language": "Fortran",
         "license": null,
         "topics": [
@@ -6038,12 +6118,12 @@
           "modflow"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T22:34:47Z",
+        "pushed_at": "2026-12-07T19:56:09Z",
         "default_branch": "develop",
         "homepage": "https://modflow6.readthedocs.io/",
         "license_url": "https://github.com/MODFLOW-ORG/modflow6/blob/develop/LICENSE.md",
         "error": null,
-        "stars_prev": 392,
+        "stars_prev": 393,
         "stars_delta": 1
       },
       "license": "CC0-1.0 (public domain)",
@@ -6066,9 +6146,9 @@
       "tags": [],
       "github": {
         "full_name": "modflowpy/flopy",
-        "stars": 647,
+        "stars": 649,
         "forks": 364,
-        "open_issues": 75,
+        "open_issues": 70,
         "language": "Python",
         "license": null,
         "topics": [
@@ -6077,12 +6157,12 @@
           "python"
         ],
         "archived": false,
-        "pushed_at": "2026-12-02T12:34:15Z",
+        "pushed_at": "2026-12-07T13:22:36Z",
         "default_branch": "develop",
         "homepage": "https://flopy.readthedocs.io",
         "license_url": "https://github.com/modflowpy/flopy/blob/develop/LICENSE.md",
         "error": null,
-        "stars_prev": 646,
+        "stars_prev": 648,
         "stars_delta": 1
       },
       "license": "CC0-1.0 (public domain)",
@@ -6214,9 +6294,9 @@
       ],
       "github": {
         "full_name": "haoming-luo/agentfem",
-        "stars": 41,
+        "stars": 43,
         "forks": 4,
-        "open_issues": 4,
+        "open_issues": 2,
         "language": "Python",
         "license": "Apache-2.0",
         "topics": [
@@ -6241,13 +6321,13 @@
           "surrogate-models"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T00:10:21Z",
+        "pushed_at": "2026-12-07T17:52:57Z",
         "default_branch": "main",
         "homepage": "https://haoming-luo.github.io/agentfem/",
         "license_url": "https://github.com/haoming-luo/agentfem/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 42,
-        "stars_delta": -1
+        "stars_prev": 41,
+        "stars_delta": 2
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -6293,7 +6373,7 @@
           "weather-data"
         ],
         "archived": false,
-        "pushed_at": "2026-11-08T15:44:30Z",
+        "pushed_at": "2026-12-07T15:19:58Z",
         "default_branch": "main",
         "homepage": "https://epw.tools",
         "license_url": "https://github.com/carlobianchi89/epwtools-python/blob/main/LICENSE",
@@ -6489,7 +6569,7 @@
         "full_name": "GreenDelta/olca-app",
         "stars": 273,
         "forks": 70,
-        "open_issues": 32,
+        "open_issues": 33,
         "language": "Java",
         "license": "MPL-2.0",
         "topics": [
@@ -6498,7 +6578,7 @@
           "openlca"
         ],
         "archived": false,
-        "pushed_at": "2026-12-03T17:02:21Z",
+        "pushed_at": "2026-12-06T11:19:44Z",
         "default_branch": "master",
         "homepage": "openlca.org",
         "license_url": "https://github.com/GreenDelta/olca-app/blob/master/LICENSE.txt",
@@ -6539,45 +6619,18 @@
       "category": "Energy & Sustainability",
       "description": "Browser-based calculator for construction R-values of walls, roofs and floors to New Zealand's H1/AS1 6th edition, using the NZS 4214 isothermal planes method and the Appendix E slab-on-ground tables. Shows every calculation step and a section drawing, and exports a PDF report.",
       "website": "https://rvalue.ezbuild.co.nz/",
-      "github_url": "https://github.com/qq624444359/NZ-Construction-R-Value",
-      "github_repo": "qq624444359/NZ-Construction-R-Value",
+      "github_url": null,
+      "github_repo": null,
       "github_subpath": null,
       "tags": [
         "Energy"
       ],
-      "github": {
-        "full_name": "qq624444359/NZ-Construction-R-Value",
-        "stars": 1,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "MIT",
-        "topics": [
-          "aec",
-          "building-codes",
-          "building-design",
-          "calculator",
-          "construction",
-          "energy-efficiency",
-          "h1",
-          "new-zealand",
-          "nzbc",
-          "r-value"
-        ],
-        "archived": false,
-        "pushed_at": "2026-12-01T09:44:09Z",
-        "default_branch": "main",
-        "homepage": "https://rvalue.ezbuild.co.nz/",
-        "license_url": "https://github.com/qq624444359/NZ-Construction-R-Value/blob/main/LICENSE",
-        "error": "HTTP 404",
-        "stars_prev": 1,
-        "stars_delta": 0
-      },
-      "license": "MIT",
-      "license_spdx": "MIT",
-      "license_url": "https://github.com/qq624444359/NZ-Construction-R-Value/blob/main/LICENSE",
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
       "license_note": null,
-      "license_source": "github",
+      "license_source": null,
       "profile": null,
       "is_new": false
     },
@@ -6598,7 +6651,7 @@
         "full_name": "DynamoDS/Dynamo",
         "stars": 2064,
         "forks": 684,
-        "open_issues": 211,
+        "open_issues": 213,
         "language": "HTML",
         "license": "Apache-2.0",
         "topics": [
@@ -6639,9 +6692,9 @@
       "tags": [],
       "github": {
         "full_name": "compas-dev/compas",
-        "stars": 394,
+        "stars": 395,
         "forks": 126,
-        "open_issues": 119,
+        "open_issues": 124,
         "language": "Python",
         "license": "MIT",
         "topics": [
@@ -6655,12 +6708,12 @@
           "rpc"
         ],
         "archived": false,
-        "pushed_at": "2026-12-03T21:34:35Z",
+        "pushed_at": "2026-12-07T20:32:28Z",
         "default_branch": "main",
         "homepage": "https://compas.dev/compas/",
         "license_url": "https://github.com/compas-dev/compas/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 393,
+        "stars_prev": 394,
         "stars_delta": 1
       },
       "license": "MIT",
@@ -6727,22 +6780,22 @@
       ],
       "github": {
         "full_name": "mcneel/compute.rhino3d",
-        "stars": 410,
+        "stars": 411,
         "forks": 224,
-        "open_issues": 94,
+        "open_issues": 95,
         "language": "C#",
         "license": null,
         "topics": [
           "hacktoberfest"
         ],
         "archived": false,
-        "pushed_at": "2026-12-02T18:00:01Z",
+        "pushed_at": "2026-12-07T17:54:44Z",
         "default_branch": "9.x",
         "homepage": null,
         "license_url": "https://github.com/mcneel/compute.rhino3d/blob/9.x/LICENSE.md",
         "error": null,
-        "stars_prev": 408,
-        "stars_delta": 2
+        "stars_prev": 410,
+        "stars_delta": 1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -6767,20 +6820,20 @@
       ],
       "github": {
         "full_name": "IfcOpenShell/IfcOpenShell",
-        "stars": 3022,
-        "forks": 1025,
-        "open_issues": 2194,
+        "stars": 3030,
+        "forks": 1030,
+        "open_issues": 2217,
         "language": "C++",
         "license": "LGPL-3.0",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-04T22:44:26Z",
+        "pushed_at": "2026-12-07T13:20:36Z",
         "default_branch": "v0.9.0",
         "homepage": null,
         "license_url": "https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.9.0/COPYING",
         "error": null,
-        "stars_prev": 3013,
-        "stars_delta": 9
+        "stars_prev": 3025,
+        "stars_delta": 5
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0-or-later",
@@ -6833,8 +6886,8 @@
         "homepage": "https://polygonjs.com",
         "license_url": "https://github.com/polygonjs/polygonjs/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 832,
-        "stars_delta": 1
+        "stars_prev": 833,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -7017,13 +7070,13 @@
           "webgpu"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T09:04:28Z",
+        "pushed_at": "2026-12-07T17:24:14Z",
         "default_branch": "main",
         "homepage": "https://hywe.in/",
         "license_url": "https://github.com/vykrum/Hywe/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 12,
-        "stars_delta": 1
+        "stars_prev": 13,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -7050,7 +7103,7 @@
       ],
       "github": {
         "full_name": "brookstalley/cordyceps",
-        "stars": 116,
+        "stars": 117,
         "forks": 9,
         "open_issues": 41,
         "language": "C#",
@@ -7066,8 +7119,8 @@
         "homepage": null,
         "license_url": "https://github.com/brookstalley/cordyceps/blob/develop/LICENSE",
         "error": null,
-        "stars_prev": 115,
-        "stars_delta": 1
+        "stars_prev": 117,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -7093,9 +7146,9 @@
       ],
       "github": {
         "full_name": "andymai/brepjs",
-        "stars": 153,
+        "stars": 154,
         "forks": 13,
-        "open_issues": 0,
+        "open_issues": 1,
         "language": "TypeScript",
         "license": "Apache-2.0",
         "topics": [
@@ -7121,12 +7174,12 @@
           "wasm"
         ],
         "archived": false,
-        "pushed_at": "2026-12-03T21:33:37Z",
+        "pushed_at": "2026-12-07T18:55:03Z",
         "default_branch": "main",
         "homepage": "https://brepjs.dev",
         "license_url": "https://github.com/andymai/brepjs/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 151,
+        "stars_prev": 152,
         "stars_delta": 2
       },
       "license": "Apache-2.0",
@@ -7151,9 +7204,9 @@
       ],
       "github": {
         "full_name": "jscad/OpenJSCAD.org",
-        "stars": 3287,
-        "forks": 571,
-        "open_issues": 146,
+        "stars": 3288,
+        "forks": 572,
+        "open_issues": 147,
         "language": "JavaScript",
         "license": "MIT",
         "topics": [
@@ -7175,13 +7228,13 @@
           "x3d"
         ],
         "archived": false,
-        "pushed_at": "2026-11-29T05:31:44Z",
+        "pushed_at": "2026-12-06T08:52:36Z",
         "default_branch": "master",
         "homepage": "https://openjscad.xyz/",
         "license_url": "https://github.com/jscad/OpenJSCAD.org/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 3288,
-        "stars_delta": -1
+        "stars_prev": 3287,
+        "stars_delta": 1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -7258,9 +7311,9 @@
       "tags": [],
       "github": {
         "full_name": "home-assistant/core",
-        "stars": 92722,
-        "forks": 39466,
-        "open_issues": 3899,
+        "stars": 92777,
+        "forks": 39501,
+        "open_issues": 4011,
         "language": "Python",
         "license": "Apache-2.0",
         "topics": [
@@ -7274,13 +7327,13 @@
           "raspberry-pi"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T08:57:13Z",
+        "pushed_at": "2026-12-07T20:34:05Z",
         "default_branch": "dev",
         "homepage": "https://www.home-assistant.io",
         "license_url": "https://github.com/home-assistant/core/blob/dev/LICENSE.md",
         "error": null,
-        "stars_prev": 92630,
-        "stars_delta": 92
+        "stars_prev": 92763,
+        "stars_delta": 14
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -7304,7 +7357,7 @@
         "full_name": "openhab/openhab-addons",
         "stars": 2065,
         "forks": 3736,
-        "open_issues": 727,
+        "open_issues": 723,
         "language": "Java",
         "license": "EPL-2.0",
         "topics": [
@@ -7313,13 +7366,13 @@
           "openhab"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T08:23:09Z",
+        "pushed_at": "2026-12-07T18:06:07Z",
         "default_branch": "main",
         "homepage": "https://www.openhab.org/",
         "license_url": "https://github.com/openhab/openhab-addons/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 2063,
-        "stars_delta": 2
+        "stars_prev": 2065,
+        "stars_delta": 0
       },
       "license": "EPL-2.0",
       "license_spdx": "EPL-2.0",
@@ -7386,7 +7439,7 @@
       "tags": [],
       "github": {
         "full_name": "edgexfoundry/edgex-go",
-        "stars": 1557,
+        "stars": 1559,
         "forks": 521,
         "open_issues": 74,
         "language": "Go",
@@ -7401,7 +7454,7 @@
         "license_url": "https://github.com/edgexfoundry/edgex-go/blob/main/LICENSE",
         "error": null,
         "stars_prev": 1557,
-        "stars_delta": 0
+        "stars_delta": 2
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -7423,9 +7476,9 @@
       "tags": [],
       "github": {
         "full_name": "thingsboard/thingsboard",
-        "stars": 22753,
-        "forks": 6582,
-        "open_issues": 387,
+        "stars": 22759,
+        "forks": 6584,
+        "open_issues": 394,
         "language": "Java",
         "license": null,
         "topics": [
@@ -7449,13 +7502,13 @@
           "visualization"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T16:21:01Z",
+        "pushed_at": "2026-12-07T15:37:57Z",
         "default_branch": "master",
         "homepage": "https://thingsboard.io",
         "license_url": "https://github.com/thingsboard/thingsboard/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 22745,
-        "stars_delta": 8
+        "stars_prev": 22754,
+        "stars_delta": 5
       },
       "license": "BSL 1.1 (from v4.4.0)",
       "license_spdx": null,
@@ -7478,7 +7531,7 @@
       "github": {
         "full_name": "google/digitalbuildings",
         "stars": 472,
-        "forks": 179,
+        "forks": 180,
         "open_issues": 49,
         "language": "Python",
         "license": "Apache-2.0",
@@ -7495,8 +7548,8 @@
         "homepage": null,
         "license_url": "https://github.com/google/digitalbuildings/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 471,
-        "stars_delta": 1
+        "stars_prev": 472,
+        "stars_delta": 0
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -7519,19 +7572,19 @@
       "github": {
         "full_name": "BrickSchema/Brick",
         "stars": 417,
-        "forks": 96,
-        "open_issues": 106,
+        "forks": 97,
+        "open_issues": 107,
         "language": "Python",
         "license": "BSD-3-Clause",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-04T22:32:30Z",
+        "pushed_at": "2026-12-07T11:04:09Z",
         "default_branch": "master",
         "homepage": "http://brickschema.org/",
         "license_url": "https://github.com/BrickSchema/Brick/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 413,
-        "stars_delta": 4
+        "stars_prev": 417,
+        "stars_delta": 0
       },
       "license": "BSD-3-Clause",
       "license_spdx": "BSD-3-Clause",
@@ -7555,8 +7608,8 @@
       ],
       "github": {
         "full_name": "bacnet-stack/bacnet-stack",
-        "stars": 612,
-        "forks": 322,
+        "stars": 611,
+        "forks": 323,
         "open_issues": 94,
         "language": "C",
         "license": null,
@@ -7583,13 +7636,13 @@
           "windows"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T06:12:44Z",
+        "pushed_at": "2026-12-07T04:55:05Z",
         "default_branch": "master",
         "homepage": "http://bacnet.sourceforge.net/",
         "license_url": null,
         "error": null,
-        "stars_prev": 611,
-        "stars_delta": 1
+        "stars_prev": 612,
+        "stars_delta": -1
       },
       "license": "GPL-2.0 with linking exception",
       "license_spdx": null,
@@ -7656,9 +7709,9 @@
       "tags": [],
       "github": {
         "full_name": "open62541/open62541",
-        "stars": 3298,
-        "forks": 1491,
-        "open_issues": 565,
+        "stars": 3302,
+        "forks": 1493,
+        "open_issues": 561,
         "language": "C",
         "license": "MPL-2.0",
         "topics": [
@@ -7676,13 +7729,13 @@
           "tsn"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T07:07:33Z",
+        "pushed_at": "2026-12-07T16:05:23Z",
         "default_branch": "master",
         "homepage": "https://open62541.org",
         "license_url": "https://github.com/open62541/open62541/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 3293,
-        "stars_delta": 5
+        "stars_prev": 3300,
+        "stars_delta": 2
       },
       "license": "MPL-2.0",
       "license_spdx": "MPL-2.0",
@@ -7704,9 +7757,9 @@
       "tags": [],
       "github": {
         "full_name": "project-chip/connectedhomeip",
-        "stars": 9012,
+        "stars": 9015,
         "forks": 2510,
-        "open_issues": 2939,
+        "open_issues": 2941,
         "language": "C++",
         "license": "Apache-2.0",
         "topics": [
@@ -7723,13 +7776,13 @@
           "standard"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T07:23:46Z",
+        "pushed_at": "2026-12-07T20:31:08Z",
         "default_branch": "master",
         "homepage": "https://buildwithmatter.com",
         "license_url": "https://github.com/project-chip/connectedhomeip/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 9009,
-        "stars_delta": 3
+        "stars_prev": 9013,
+        "stars_delta": 2
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -7751,9 +7804,9 @@
       "tags": [],
       "github": {
         "full_name": "ioBroker/ioBroker",
-        "stars": 1391,
-        "forks": 161,
-        "open_issues": 44,
+        "stars": 1393,
+        "forks": 160,
+        "open_issues": 41,
         "language": "Shell",
         "license": "MIT",
         "topics": [
@@ -7763,13 +7816,13 @@
           "smarthome"
         ],
         "archived": false,
-        "pushed_at": "2026-12-01T03:10:50Z",
+        "pushed_at": "2026-12-06T12:54:19Z",
         "default_branch": "master",
         "homepage": "http://iobroker.net",
         "license_url": "https://github.com/ioBroker/ioBroker/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 1391,
-        "stars_delta": 0
+        "stars_prev": 1392,
+        "stars_delta": 1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -7791,9 +7844,9 @@
       "tags": [],
       "github": {
         "full_name": "frangoteam/FUXA",
-        "stars": 5359,
-        "forks": 1447,
-        "open_issues": 417,
+        "stars": 5366,
+        "forks": 1448,
+        "open_issues": 424,
         "language": "JavaScript",
         "license": "MIT",
         "topics": [
@@ -7817,13 +7870,13 @@
           "web-scada"
         ],
         "archived": false,
-        "pushed_at": "2026-12-03T22:35:27Z",
+        "pushed_at": "2026-12-06T17:51:43Z",
         "default_branch": "master",
         "homepage": "https://frangoteam.org",
         "license_url": "https://github.com/frangoteam/FUXA/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 5337,
-        "stars_delta": 22
+        "stars_prev": 5359,
+        "stars_delta": 7
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -7845,8 +7898,8 @@
       "tags": [],
       "github": {
         "full_name": "node-opcua/node-opcua",
-        "stars": 1678,
-        "forks": 518,
+        "stars": 1681,
+        "forks": 517,
         "open_issues": 22,
         "language": "TypeScript",
         "license": "MIT",
@@ -7871,13 +7924,13 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T08:13:30Z",
+        "pushed_at": "2026-12-06T20:14:56Z",
         "default_branch": "master",
         "homepage": null,
         "license_url": "https://github.com/node-opcua/node-opcua/blob/master/LICENSE",
         "error": null,
         "stars_prev": 1678,
-        "stars_delta": 0
+        "stars_delta": 3
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -7902,7 +7955,7 @@
       "github": {
         "full_name": "yaacov/node-modbus-serial",
         "stars": 731,
-        "forks": 271,
+        "forks": 272,
         "open_issues": 126,
         "language": "JavaScript",
         "license": "ISC",
@@ -7943,7 +7996,7 @@
         "full_name": "open-condo-software/condo",
         "stars": 439,
         "forks": 165,
-        "open_issues": 117,
+        "open_issues": 121,
         "language": "JavaScript",
         "license": "MIT",
         "topics": [
@@ -7967,7 +8020,7 @@
           "zendesk"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T17:42:00Z",
+        "pushed_at": "2026-12-07T16:46:29Z",
         "default_branch": "main",
         "homepage": null,
         "license_url": "https://github.com/open-condo-software/condo/blob/main/LICENSE",
@@ -7995,9 +8048,9 @@
       "tags": [],
       "github": {
         "full_name": "Grashjs/cmms",
-        "stars": 885,
-        "forks": 259,
-        "open_issues": 121,
+        "stars": 888,
+        "forks": 258,
+        "open_issues": 87,
         "language": "TypeScript",
         "license": "AGPL-3.0",
         "topics": [
@@ -8023,13 +8076,13 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2026-11-30T22:19:37Z",
+        "pushed_at": "2026-12-06T17:00:24Z",
         "default_branch": "main",
         "homepage": "https://atlas-cmms.com",
         "license_url": "https://github.com/Grashjs/cmms/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 881,
-        "stars_delta": 4
+        "stars_prev": 885,
+        "stars_delta": 3
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -8094,8 +8147,8 @@
         "homepage": "https://anton.readthedocs.io/en/latest/",
         "license_url": "https://github.com/senthurayyappan/anton/blob/master/LICENSE.md",
         "error": null,
-        "stars_prev": 212,
-        "stars_delta": 2
+        "stars_prev": 214,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -8193,8 +8246,8 @@
       "tags": [],
       "github": {
         "full_name": "ros2/ros2",
-        "stars": 6383,
-        "forks": 986,
+        "stars": 6400,
+        "forks": 987,
         "open_issues": 144,
         "language": null,
         "license": null,
@@ -8205,8 +8258,8 @@
         "homepage": "https://docs.ros.org",
         "license_url": null,
         "error": null,
-        "stars_prev": 6367,
-        "stars_delta": 16
+        "stars_prev": 6387,
+        "stars_delta": 13
       },
       "license": "Apache-2.0 (core packages)",
       "license_spdx": null,
@@ -8228,9 +8281,9 @@
       "tags": [],
       "github": {
         "full_name": "gazebosim/gz-sim",
-        "stars": 1606,
-        "forks": 536,
-        "open_issues": 707,
+        "stars": 1610,
+        "forks": 537,
+        "open_issues": 699,
         "language": "C++",
         "license": "Apache-2.0",
         "topics": [
@@ -8254,13 +8307,13 @@
           "simulation"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T11:31:58Z",
+        "pushed_at": "2026-12-07T19:19:45Z",
         "default_branch": "main",
         "homepage": "https://gazebosim.org",
         "license_url": "https://github.com/gazebosim/gz-sim/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 1599,
-        "stars_delta": 7
+        "stars_prev": 1608,
+        "stars_delta": 2
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -8282,8 +8335,8 @@
       "tags": [],
       "github": {
         "full_name": "open-rmf/rmf",
-        "stars": 470,
-        "forks": 94,
+        "stars": 471,
+        "forks": 95,
         "open_issues": 63,
         "language": "Python",
         "license": "Apache-2.0",
@@ -8295,7 +8348,7 @@
         "license_url": "https://github.com/open-rmf/rmf/blob/main/LICENSE",
         "error": null,
         "stars_prev": 470,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -8317,9 +8370,9 @@
       "tags": [],
       "github": {
         "full_name": "ros-controls/ros2_control",
-        "stars": 1078,
+        "stars": 1080,
         "forks": 519,
-        "open_issues": 163,
+        "open_issues": 165,
         "language": "C++",
         "license": "Apache-2.0",
         "topics": [
@@ -8336,13 +8389,13 @@
           "ros2-rolling"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T07:52:03Z",
+        "pushed_at": "2026-12-06T22:13:09Z",
         "default_branch": "master",
         "homepage": "https://control.ros.org",
         "license_url": "https://github.com/ros-controls/ros2_control/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 1075,
-        "stars_delta": 3
+        "stars_prev": 1079,
+        "stars_delta": 1
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -8368,8 +8421,8 @@
       ],
       "github": {
         "full_name": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
-        "stars": 466,
-        "forks": 107,
+        "stars": 476,
+        "forks": 108,
         "open_issues": 1,
         "language": "Python",
         "license": "MIT",
@@ -8393,7 +8446,7 @@
         "homepage": "https://datadrivenconstruction.io/",
         "license_url": "https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 461,
+        "stars_prev": 471,
         "stars_delta": 5
       },
       "license": "MIT",
@@ -8432,8 +8485,8 @@
         "homepage": null,
         "license_url": "https://github.com/vinnividivicci/ifc-ids-mcp/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 28,
-        "stars_delta": 1
+        "stars_prev": 29,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -8540,8 +8593,8 @@
       ],
       "github": {
         "full_name": "ScottDuncanAI/PID-to-Knowledge-Graph",
-        "stars": 528,
-        "forks": 126,
+        "stars": 543,
+        "forks": 130,
         "open_issues": 4,
         "language": "Python",
         "license": "MIT",
@@ -8559,8 +8612,8 @@
         "homepage": null,
         "license_url": "https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 504,
-        "stars_delta": 24
+        "stars_prev": 534,
+        "stars_delta": 9
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -8596,8 +8649,8 @@
         "homepage": null,
         "license_url": "https://github.com/ScottDuncanAI/public-chemical-manufacturing-datasets/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 155,
-        "stars_delta": 6
+        "stars_prev": 161,
+        "stars_delta": 0
       },
       "license": "CC-BY-4.0",
       "license_spdx": "CC-BY-4.0",
@@ -8621,20 +8674,20 @@
       ],
       "github": {
         "full_name": "ScottDuncanAI/claude-manufacturing-skills",
-        "stars": 107,
+        "stars": 108,
         "forks": 28,
-        "open_issues": 0,
+        "open_issues": 1,
         "language": "Python",
         "license": "MIT",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-11-11T17:20:52Z",
+        "pushed_at": "2026-12-07T13:24:45Z",
         "default_branch": "main",
         "homepage": null,
         "license_url": "https://github.com/ScottDuncanAI/claude-manufacturing-skills/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 102,
-        "stars_delta": 5
+        "stars_prev": 107,
+        "stars_delta": 1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -8766,7 +8819,7 @@
           "site-selection"
         ],
         "archived": false,
-        "pushed_at": "2026-12-03T00:45:14Z",
+        "pushed_at": "2026-12-06T03:39:32Z",
         "default_branch": "main",
         "homepage": "https://dchub.cloud/mcp",
         "license_url": "https://github.com/azmartone67/dchub-mcp-server/blob/main/LICENSE",
@@ -8802,7 +8855,7 @@
       ],
       "github": {
         "full_name": "datadrivenconstruction/cad2data-Revit-IFC-DWG",
-        "stars": 573,
+        "stars": 576,
         "forks": 120,
         "open_issues": 4,
         "language": "Python",
@@ -8833,7 +8886,7 @@
         "homepage": "https://datadrivenconstruction.io/",
         "license_url": "https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 570,
+        "stars_prev": 573,
         "stars_delta": 3
       },
       "license": "MIT (partial)",
@@ -8860,7 +8913,7 @@
       ],
       "github": {
         "full_name": "jjsantos01/qgis_mcp",
-        "stars": 1176,
+        "stars": 1178,
         "forks": 192,
         "open_issues": 20,
         "language": "Python",
@@ -8872,8 +8925,8 @@
         "homepage": null,
         "license_url": null,
         "error": null,
-        "stars_prev": 1167,
-        "stars_delta": 9
+        "stars_prev": 1178,
+        "stars_delta": 0
       },
       "license": null,
       "license_spdx": null,
@@ -8900,9 +8953,9 @@
       ],
       "github": {
         "full_name": "ghbalf/freecad-ai",
-        "stars": 651,
-        "forks": 112,
-        "open_issues": 11,
+        "stars": 652,
+        "forks": 113,
+        "open_issues": 10,
         "language": "Python",
         "license": "LGPL-2.1",
         "topics": [
@@ -8920,13 +8973,13 @@
           "python"
         ],
         "archived": false,
-        "pushed_at": "2026-11-27T22:51:03Z",
+        "pushed_at": "2026-12-06T01:04:34Z",
         "default_branch": "master",
         "homepage": null,
         "license_url": "https://github.com/ghbalf/freecad-ai/blob/master/LICENSE-CODE",
         "error": null,
-        "stars_prev": 644,
-        "stars_delta": 7
+        "stars_prev": 651,
+        "stars_delta": 1
       },
       "license": "LGPL-2.1",
       "license_spdx": "LGPL-2.1",
@@ -9004,8 +9057,8 @@
         "homepage": null,
         "license_url": "https://github.com/NatLabRockies/openstudio-mcp/blob/develop/LICENSE.txt",
         "error": null,
-        "stars_prev": 59,
-        "stars_delta": 1
+        "stars_prev": 60,
+        "stars_delta": 0
       },
       "license": "BSD-style (OpenStudio licence)",
       "license_spdx": null,
@@ -9042,8 +9095,8 @@
         "homepage": null,
         "license_url": "https://github.com/structureclaw/structureclaw/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 199,
-        "stars_delta": 1
+        "stars_prev": 200,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -9245,8 +9298,8 @@
         "homepage": null,
         "license_url": "https://github.com/bonninr/freecad_mcp/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 229,
-        "stars_delta": 1
+        "stars_prev": 230,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -9492,7 +9545,7 @@
         "full_name": "iTwin/itwinjs-core",
         "stars": 744,
         "forks": 253,
-        "open_issues": 441,
+        "open_issues": 445,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -9510,7 +9563,7 @@
           "webgl"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T22:39:55Z",
+        "pushed_at": "2026-12-07T20:37:32Z",
         "default_branch": "master",
         "homepage": "https://www.itwinjs.org",
         "license_url": "https://github.com/iTwin/itwinjs-core/blob/master/LICENSE.md",
@@ -9538,9 +9591,9 @@
       "tags": [],
       "github": {
         "full_name": "playcanvas/engine",
-        "stars": 17430,
-        "forks": 2081,
-        "open_issues": 525,
+        "stars": 17444,
+        "forks": 2084,
+        "open_issues": 534,
         "language": "JavaScript",
         "license": "MIT",
         "topics": [
@@ -9563,13 +9616,13 @@
           "webxr"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T02:14:42Z",
+        "pushed_at": "2026-12-07T19:47:50Z",
         "default_branch": "main",
         "homepage": "https://playcanvas.com",
         "license_url": "https://github.com/playcanvas/engine/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 17412,
-        "stars_delta": 18
+        "stars_prev": 17439,
+        "stars_delta": 5
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -9591,9 +9644,9 @@
       "tags": [],
       "github": {
         "full_name": "NASA-AMMOS/3DTilesRendererJS",
-        "stars": 2552,
-        "forks": 437,
-        "open_issues": 106,
+        "stars": 2553,
+        "forks": 439,
+        "open_issues": 108,
         "language": "JavaScript",
         "license": "Apache-2.0",
         "topics": [
@@ -9616,13 +9669,13 @@
           "visualization"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T07:22:16Z",
+        "pushed_at": "2026-12-07T19:35:50Z",
         "default_branch": "master",
         "homepage": "https://nasa-ammos.github.io/3DTilesRendererJS/three/mars.html",
         "license_url": "https://github.com/NASA-AMMOS/3DTilesRendererJS/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 2550,
-        "stars_delta": 2
+        "stars_prev": 2553,
+        "stars_delta": 0
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -9646,20 +9699,20 @@
       ],
       "github": {
         "full_name": "qgis/QGIS",
-        "stars": 14946,
-        "forks": 3615,
-        "open_issues": 5519,
+        "stars": 14958,
+        "forks": 3616,
+        "open_issues": 5529,
         "language": "C++",
         "license": "GPL-2.0",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-04T21:02:21Z",
+        "pushed_at": "2026-12-07T06:24:15Z",
         "default_branch": "master",
         "homepage": "https://qgis.org",
         "license_url": "https://github.com/qgis/QGIS/blob/master/COPYING",
         "error": null,
-        "stars_prev": 14926,
-        "stars_delta": 20
+        "stars_prev": 14949,
+        "stars_delta": 9
       },
       "license": "GPL-2.0",
       "license_spdx": "GPL-2.0",
@@ -9683,9 +9736,9 @@
       ],
       "github": {
         "full_name": "CesiumGS/cesium",
-        "stars": 16016,
+        "stars": 16025,
         "forks": 3910,
-        "open_issues": 1709,
+        "open_issues": 1708,
         "language": "JavaScript",
         "license": "Apache-2.0",
         "topics": [
@@ -9700,13 +9753,13 @@
           "webgl"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T21:27:12Z",
+        "pushed_at": "2026-12-07T20:31:06Z",
         "default_branch": "main",
         "homepage": "https://cesium.com/cesiumjs/",
         "license_url": "https://github.com/CesiumGS/cesium/blob/main/LICENSE.md",
         "error": null,
-        "stars_prev": 16003,
-        "stars_delta": 13
+        "stars_prev": 16020,
+        "stars_delta": 5
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -9730,9 +9783,9 @@
       ],
       "github": {
         "full_name": "openlayers/openlayers",
-        "stars": 12699,
-        "forks": 3223,
-        "open_issues": 893,
+        "stars": 12700,
+        "forks": 3225,
+        "open_issues": 887,
         "language": "JavaScript",
         "license": "BSD-2-Clause",
         "topics": [
@@ -9741,13 +9794,13 @@
           "openlayers"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T08:01:10Z",
+        "pushed_at": "2026-12-07T18:57:58Z",
         "default_branch": "main",
         "homepage": "https://openlayers.org",
         "license_url": "https://github.com/openlayers/openlayers/blob/main/LICENSE.md",
         "error": null,
-        "stars_prev": 12693,
-        "stars_delta": 6
+        "stars_prev": 12699,
+        "stars_delta": 1
       },
       "license": "BSD-2-Clause",
       "license_spdx": "BSD-2-Clause",
@@ -9772,8 +9825,8 @@
       ],
       "github": {
         "full_name": "domlysz/BlenderGIS",
-        "stars": 9759,
-        "forks": 1554,
+        "stars": 9814,
+        "forks": 1559,
         "open_issues": 323,
         "language": "Python",
         "license": "GPL-3.0",
@@ -9804,8 +9857,8 @@
         "homepage": null,
         "license_url": "https://github.com/domlysz/BlenderGIS/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 9721,
-        "stars_delta": 38
+        "stars_prev": 9789,
+        "stars_delta": 25
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -9829,9 +9882,9 @@
       ],
       "github": {
         "full_name": "sshuair/awesome-gis",
-        "stars": 5653,
-        "forks": 949,
-        "open_issues": 165,
+        "stars": 5657,
+        "forks": 954,
+        "open_issues": 168,
         "language": null,
         "license": "MIT",
         "topics": [
@@ -9850,8 +9903,8 @@
         "homepage": null,
         "license_url": "https://github.com/sshuair/awesome-gis/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 5648,
-        "stars_delta": 5
+        "stars_prev": 5655,
+        "stars_delta": 2
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -9875,7 +9928,7 @@
       ],
       "github": {
         "full_name": "3dcitydb/3dcitydb",
-        "stars": 491,
+        "stars": 492,
         "forks": 86,
         "open_issues": 9,
         "language": "PLpgSQL",
@@ -9890,12 +9943,12 @@
           "postgresql"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T10:15:45Z",
+        "pushed_at": "2026-12-07T14:18:56Z",
         "default_branch": "master",
         "homepage": "http://www.3dcitydb.org/",
         "license_url": "https://github.com/3dcitydb/3dcitydb/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 490,
+        "stars_prev": 491,
         "stars_delta": 1
       },
       "license": "Apache-2.0",
@@ -9939,8 +9992,8 @@
         "homepage": "https://cityjson.org",
         "license_url": "https://github.com/cityjson/specs/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 127,
-        "stars_delta": 1
+        "stars_prev": 128,
+        "stars_delta": 0
       },
       "license": "CC0-1.0",
       "license_spdx": "CC0-1.0",
@@ -10013,7 +10066,7 @@
       ],
       "github": {
         "full_name": "Gaia3D/mago-3d-tiler",
-        "stars": 385,
+        "stars": 386,
         "forks": 56,
         "open_issues": 40,
         "language": "Java",
@@ -10046,7 +10099,7 @@
         "homepage": "https://gaia3d.com/",
         "license_url": "https://github.com/Gaia3D/mago-3d-tiler/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 384,
+        "stars_prev": 385,
         "stars_delta": 1
       },
       "license": "MPL-2.0",
@@ -10071,9 +10124,9 @@
       ],
       "github": {
         "full_name": "OSGeo/grass",
-        "stars": 1202,
-        "forks": 478,
-        "open_issues": 737,
+        "stars": 1204,
+        "forks": 479,
+        "open_issues": 720,
         "language": "C",
         "license": null,
         "topics": [
@@ -10099,13 +10152,13 @@
           "vector"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T08:07:02Z",
+        "pushed_at": "2026-12-07T19:43:09Z",
         "default_branch": "main",
         "homepage": "https://grass.osgeo.org",
         "license_url": "https://github.com/OSGeo/grass/blob/main/COPYING",
         "error": null,
-        "stars_prev": 1199,
-        "stars_delta": 3
+        "stars_prev": 1202,
+        "stars_delta": 2
       },
       "license": "GPL-2.0-or-later",
       "license_spdx": "GPL-2.0-or-later",
@@ -10129,9 +10182,9 @@
       ],
       "github": {
         "full_name": "geoserver/geoserver",
-        "stars": 4511,
+        "stars": 4512,
         "forks": 2349,
-        "open_issues": 30,
+        "open_issues": 17,
         "language": "Java",
         "license": null,
         "topics": [
@@ -10147,12 +10200,12 @@
           "wps"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T20:32:31Z",
+        "pushed_at": "2026-12-07T15:21:31Z",
         "default_branch": "main",
         "homepage": "http://geoserver.org/",
         "license_url": "https://github.com/geoserver/geoserver/blob/main/LICENSE.md",
         "error": null,
-        "stars_prev": 4510,
+        "stars_prev": 4511,
         "stars_delta": 1
       },
       "license": "GPL-2.0",
@@ -10177,9 +10230,9 @@
       ],
       "github": {
         "full_name": "postgis/postgis",
-        "stars": 2278,
+        "stars": 2279,
         "forks": 449,
-        "open_issues": 44,
+        "open_issues": 18,
         "language": "PLpgSQL",
         "license": "GPL-2.0",
         "topics": [
@@ -10191,13 +10244,13 @@
           "postgresql"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T07:13:35Z",
+        "pushed_at": "2026-12-07T19:24:43Z",
         "default_branch": "master",
         "homepage": "https://postgis.net",
         "license_url": "https://github.com/postgis/postgis/blob/master/COPYING",
         "error": null,
-        "stars_prev": 2276,
-        "stars_delta": 2
+        "stars_prev": 2278,
+        "stars_delta": 1
       },
       "license": "GPL-2.0",
       "license_spdx": "GPL-2.0",
@@ -10221,9 +10274,9 @@
       ],
       "github": {
         "full_name": "OSGeo/gdal",
-        "stars": 6194,
-        "forks": 3011,
-        "open_issues": 590,
+        "stars": 6198,
+        "forks": 3010,
+        "open_issues": 594,
         "language": "C++",
         "license": null,
         "topics": [
@@ -10233,13 +10286,13 @@
           "vector"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T04:07:04Z",
+        "pushed_at": "2026-12-07T17:22:05Z",
         "default_branch": "master",
         "homepage": "https://gdal.org",
         "license_url": "https://github.com/OSGeo/gdal/blob/master/LICENSE.TXT",
         "error": null,
-        "stars_prev": 6192,
-        "stars_delta": 2
+        "stars_prev": 6195,
+        "stars_delta": 3
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -10263,9 +10316,9 @@
       ],
       "github": {
         "full_name": "geopandas/geopandas",
-        "stars": 5325,
-        "forks": 1092,
-        "open_issues": 436,
+        "stars": 5327,
+        "forks": 1094,
+        "open_issues": 440,
         "language": "Python",
         "license": "BSD-3-Clause",
         "topics": [
@@ -10281,8 +10334,8 @@
         "homepage": "http://geopandas.org/",
         "license_url": "https://github.com/geopandas/geopandas/blob/main/LICENSE.txt",
         "error": null,
-        "stars_prev": 5318,
-        "stars_delta": 7
+        "stars_prev": 5325,
+        "stars_delta": 2
       },
       "license": "BSD-3-Clause",
       "license_spdx": "BSD-3-Clause",
@@ -10306,9 +10359,9 @@
       ],
       "github": {
         "full_name": "opengeos/GeoLibre",
-        "stars": 9218,
-        "forks": 1054,
-        "open_issues": 12,
+        "stars": 9271,
+        "forks": 1069,
+        "open_issues": 6,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -10324,13 +10377,13 @@
           "tauri-app"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T04:58:02Z",
+        "pushed_at": "2026-12-07T20:07:32Z",
         "default_branch": "main",
         "homepage": "https://geolibre.app",
         "license_url": "https://github.com/opengeos/GeoLibre/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 9189,
-        "stars_delta": 29
+        "stars_prev": 9236,
+        "stars_delta": 35
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -10355,9 +10408,9 @@
       ],
       "github": {
         "full_name": "CloudCompare/CloudCompare",
-        "stars": 4917,
-        "forks": 1246,
-        "open_issues": 270,
+        "stars": 4919,
+        "forks": 1241,
+        "open_issues": 272,
         "language": "C++",
         "license": null,
         "topics": [
@@ -10365,13 +10418,13 @@
           "point-cloud"
         ],
         "archived": false,
-        "pushed_at": "2026-12-02T11:25:49Z",
+        "pushed_at": "2026-12-07T16:54:36Z",
         "default_branch": "master",
         "homepage": "https://cloudcompare.org",
         "license_url": "https://github.com/CloudCompare/CloudCompare/blob/master/license.txt",
         "error": null,
-        "stars_prev": 4905,
-        "stars_delta": 12
+        "stars_prev": 4918,
+        "stars_delta": 1
       },
       "license": "GPL-2.0-or-later",
       "license_spdx": "GPL-2.0-or-later",
@@ -10396,20 +10449,20 @@
       ],
       "github": {
         "full_name": "PDAL/PDAL",
-        "stars": 1449,
-        "forks": 525,
-        "open_issues": 130,
+        "stars": 1450,
+        "forks": 526,
+        "open_issues": 127,
         "language": "C++",
         "license": null,
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-04T16:51:41Z",
+        "pushed_at": "2026-12-05T17:57:44Z",
         "default_branch": "master",
         "homepage": "https://pdal.io",
         "license_url": "https://github.com/PDAL/PDAL/blob/master/LICENSE.txt",
         "error": null,
-        "stars_prev": 1444,
-        "stars_delta": 5
+        "stars_prev": 1449,
+        "stars_delta": 1
       },
       "license": "BSD-3-Clause",
       "license_spdx": "BSD-3-Clause",
@@ -10434,8 +10487,8 @@
       ],
       "github": {
         "full_name": "potree/potree",
-        "stars": 5695,
-        "forks": 1372,
+        "stars": 5696,
+        "forks": 1373,
         "open_issues": 827,
         "language": "JavaScript",
         "license": null,
@@ -10446,8 +10499,8 @@
         "homepage": "http://potree.org",
         "license_url": "https://github.com/potree/potree/blob/develop/LICENSE",
         "error": null,
-        "stars_prev": 5689,
-        "stars_delta": 6
+        "stars_prev": 5695,
+        "stars_delta": 1
       },
       "license": "BSD-2-Clause",
       "license_spdx": "BSD-2-Clause",
@@ -10472,8 +10525,8 @@
       ],
       "github": {
         "full_name": "OpenDroneMap/ODM",
-        "stars": 6668,
-        "forks": 1338,
+        "stars": 6674,
+        "forks": 1339,
         "open_issues": 126,
         "language": "Python",
         "license": "AGPL-3.0",
@@ -10491,8 +10544,8 @@
         "homepage": "https://opendronemap.org",
         "license_url": "https://github.com/OpenDroneMap/ODM/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 6661,
-        "stars_delta": 7
+        "stars_prev": 6670,
+        "stars_delta": 4
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -10517,7 +10570,7 @@
       ],
       "github": {
         "full_name": "tudelft3d/3dfier",
-        "stars": 646,
+        "stars": 649,
         "forks": 117,
         "open_issues": 30,
         "language": "C++",
@@ -10538,8 +10591,8 @@
         "homepage": "http://tudelft3d.github.io/3dfier",
         "license_url": "https://github.com/tudelft3d/3dfier/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 645,
-        "stars_delta": 1
+        "stars_prev": 647,
+        "stars_delta": 2
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -10563,8 +10616,8 @@
       ],
       "github": {
         "full_name": "pelicanmapping/osgearth",
-        "stars": 1834,
-        "forks": 851,
+        "stars": 1835,
+        "forks": 853,
         "open_issues": 56,
         "language": "C",
         "license": "MIT",
@@ -10585,7 +10638,7 @@
         "homepage": "https://www.pelicanmapping.com/home-1/opensource",
         "license_url": "https://github.com/pelicanmapping/osgearth/blob/master/LICENSE.txt",
         "error": null,
-        "stars_prev": 1833,
+        "stars_prev": 1834,
         "stars_delta": 1
       },
       "license": "MIT",
@@ -10610,7 +10663,7 @@
       ],
       "github": {
         "full_name": "TerriaJS/terriajs",
-        "stars": 1415,
+        "stars": 1416,
         "forks": 406,
         "open_issues": 887,
         "language": "TypeScript",
@@ -10632,13 +10685,13 @@
           "wps"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T23:04:30Z",
+        "pushed_at": "2026-12-07T08:59:11Z",
         "default_branch": "main",
         "homepage": "https://terria.io",
         "license_url": "https://github.com/TerriaJS/terriajs/blob/main/LICENSE.md",
         "error": null,
-        "stars_prev": 1412,
-        "stars_delta": 3
+        "stars_prev": 1416,
+        "stars_delta": 0
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -10662,7 +10715,7 @@
       ],
       "github": {
         "full_name": "gboeing/osmnx",
-        "stars": 5919,
+        "stars": 5924,
         "forks": 900,
         "open_issues": 1,
         "language": "Python",
@@ -10690,12 +10743,12 @@
           "urban-planning"
         ],
         "archived": false,
-        "pushed_at": "2026-11-18T21:40:03Z",
+        "pushed_at": "2026-12-07T16:29:18Z",
         "default_branch": "main",
         "homepage": "https://osmnx.readthedocs.io",
         "license_url": "https://github.com/gboeing/osmnx/blob/main/LICENSE.txt",
         "error": null,
-        "stars_prev": 5914,
+        "stars_prev": 5919,
         "stars_delta": 5
       },
       "license": "MIT",
@@ -10720,7 +10773,7 @@
       ],
       "github": {
         "full_name": "UDST/urbansim",
-        "stars": 560,
+        "stars": 561,
         "forks": 145,
         "open_issues": 18,
         "language": "Python",
@@ -10732,8 +10785,8 @@
         "homepage": "https://udst.github.io/urbansim/",
         "license_url": "https://github.com/UDST/urbansim/blob/main/LICENSE.txt",
         "error": null,
-        "stars_prev": 559,
-        "stars_delta": 1
+        "stars_prev": 561,
+        "stars_delta": 0
       },
       "license": "BSD-3-Clause",
       "license_spdx": "BSD-3-Clause",
@@ -10808,8 +10861,8 @@
         "homepage": "https://pgpointcloud.github.io/pointcloud/",
         "license_url": "https://github.com/pgpointcloud/pointcloud/blob/master/COPYRIGHT",
         "error": null,
-        "stars_prev": 430,
-        "stars_delta": -1
+        "stars_prev": 429,
+        "stars_delta": 0
       },
       "license": "BSD-3-Clause",
       "license_spdx": "BSD-3-Clause",
@@ -10853,9 +10906,9 @@
       "tags": [],
       "github": {
         "full_name": "opf/openproject",
-        "stars": 17996,
-        "forks": 3889,
-        "open_issues": 342,
+        "stars": 18070,
+        "forks": 3897,
+        "open_issues": 347,
         "language": "Ruby",
         "license": "GPL-3.0",
         "topics": [
@@ -10881,13 +10934,13 @@
           "workflows"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T04:50:39Z",
+        "pushed_at": "2026-12-07T20:14:38Z",
         "default_branch": "dev",
         "homepage": "https://www.openproject.org",
         "license_url": "https://github.com/opf/openproject/blob/dev/LICENSE",
         "error": null,
-        "stars_prev": 17907,
-        "stars_delta": 89
+        "stars_prev": 18029,
+        "stars_delta": 41
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -11008,20 +11061,20 @@
       ],
       "github": {
         "full_name": "joniles/mpxj",
-        "stars": 372,
+        "stars": 373,
         "forks": 121,
         "open_issues": 15,
         "language": "Java",
         "license": "LGPL-2.1",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-04T08:57:12Z",
+        "pushed_at": "2026-12-05T09:28:19Z",
         "default_branch": "master",
         "homepage": "http://www.mpxj.org/",
         "license_url": "https://github.com/joniles/mpxj/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 368,
-        "stars_delta": 4
+        "stars_prev": 373,
+        "stars_delta": 0
       },
       "license": "LGPL-2.1",
       "license_spdx": "LGPL-2.1",
@@ -11045,7 +11098,7 @@
         "full_name": "bardsoftware/ganttproject",
         "stars": 1132,
         "forks": 359,
-        "open_issues": 515,
+        "open_issues": 492,
         "language": "Java",
         "license": "GPL-3.0",
         "topics": [
@@ -11057,13 +11110,13 @@
           "project-planning"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T23:28:26Z",
+        "pushed_at": "2026-12-07T13:56:39Z",
         "default_branch": "master",
         "homepage": "http://ganttproject.biz",
         "license_url": "https://github.com/bardsoftware/ganttproject/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 1131,
-        "stars_delta": 1
+        "stars_prev": 1132,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -11106,7 +11159,7 @@
           "webgl"
         ],
         "archived": false,
-        "pushed_at": "2026-11-29T20:10:34Z",
+        "pushed_at": "2026-12-07T15:44:14Z",
         "default_branch": "develop",
         "homepage": "https://bimrocket.org",
         "license_url": "https://github.com/bimrocket/bimrocket/blob/develop/LICENSE.txt",
@@ -11135,13 +11188,13 @@
       "github": {
         "full_name": "HassanEmam/PyP6Xer",
         "stars": 76,
-        "forks": 34,
+        "forks": 35,
         "open_issues": 2,
         "language": "Python",
         "license": "LGPL-2.1",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-10-30T11:30:11Z",
+        "pushed_at": "2026-12-05T21:11:18Z",
         "default_branch": "master",
         "homepage": "http://www.emam.me",
         "license_url": "https://github.com/HassanEmam/PyP6Xer/blob/master/LICENSE",
@@ -11214,9 +11267,9 @@
       ],
       "github": {
         "full_name": "OpenAEC-Foundation/open-pdf-studio",
-        "stars": 1436,
-        "forks": 143,
-        "open_issues": 82,
+        "stars": 1475,
+        "forks": 151,
+        "open_issues": 109,
         "language": "JavaScript",
         "license": "LGPL-3.0",
         "topics": [
@@ -11238,13 +11291,13 @@
           "windows"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T07:46:53Z",
+        "pushed_at": "2026-12-07T20:10:18Z",
         "default_branch": "main",
         "homepage": "open-aec.com/open-pdf-studio",
         "license_url": "https://github.com/OpenAEC-Foundation/open-pdf-studio/blob/main/LICENSE.md",
         "error": null,
-        "stars_prev": 1414,
-        "stars_delta": 22
+        "stars_prev": 1447,
+        "stars_delta": 28
       },
       "license": "LGPL-3.0",
       "license_spdx": "LGPL-3.0",
@@ -11266,7 +11319,7 @@
       "tags": [],
       "github": {
         "full_name": "safetibase/safetibase",
-        "stars": 19,
+        "stars": 20,
         "forks": 13,
         "open_issues": 1,
         "language": "JavaScript",
@@ -11279,7 +11332,7 @@
         "license_url": "https://github.com/safetibase/safetibase/blob/master/LICENSE.md",
         "error": null,
         "stars_prev": 19,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -11428,7 +11481,7 @@
           "xer"
         ],
         "archived": false,
-        "pushed_at": "2026-12-04T11:43:04Z",
+        "pushed_at": "2026-12-07T09:01:38Z",
         "default_branch": "main",
         "homepage": "https://mcp-for-primavera-p6.pages.dev/",
         "license_url": "https://github.com/nizarhamza/p6-mcp/blob/main/LICENSE",
@@ -11459,7 +11512,7 @@
       ],
       "github": {
         "full_name": "HorizunGroup/horizun-msproject-mcp",
-        "stars": 9,
+        "stars": 10,
         "forks": 1,
         "open_issues": 6,
         "language": "C#",
@@ -11489,7 +11542,7 @@
         "homepage": "https://horizunhub.com/ia/",
         "license_url": "https://github.com/HorizunGroup/horizun-msproject-mcp/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 9,
+        "stars_prev": 10,
         "stars_delta": 0
       },
       "license": "MIT",
@@ -11560,7 +11613,7 @@
         "full_name": "sitekeephq/sitekeep",
         "stars": 3,
         "forks": 0,
-        "open_issues": 1,
+        "open_issues": 2,
         "language": "TypeScript",
         "license": "AGPL-3.0",
         "topics": [
@@ -11576,13 +11629,13 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2026-12-01T20:31:26Z",
+        "pushed_at": "2026-12-06T23:18:02Z",
         "default_branch": "main",
         "homepage": "https://sitekeep.org",
         "license_url": "https://github.com/sitekeephq/sitekeep/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 2,
-        "stars_delta": 1
+        "stars_prev": 3,
+        "stars_delta": 0
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -11606,7 +11659,7 @@
       ],
       "github": {
         "full_name": "awesome-aeco/p6xer-mcp-server",
-        "stars": 13,
+        "stars": 12,
         "forks": 6,
         "open_issues": 0,
         "language": "Python",
@@ -11631,13 +11684,13 @@
           "xer"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T09:05:02Z",
+        "pushed_at": "2026-12-07T15:45:20Z",
         "default_branch": "main",
         "homepage": "https://pypi.org/project/p6xer-mcp-server/",
         "license_url": "https://github.com/awesome-aeco/p6xer-mcp-server/blob/main/LICENSE",
         "error": null,
-        "stars_prev": null,
-        "stars_delta": null
+        "stars_prev": 13,
+        "stars_delta": -1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -11712,7 +11765,7 @@
           "enrichment_source": "maintainer"
         }
       },
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bidwright",
@@ -11729,7 +11782,7 @@
       ],
       "github": {
         "full_name": "braedonsaunders/bidwright",
-        "stars": 84,
+        "stars": 86,
         "forks": 24,
         "open_issues": 2,
         "language": "TypeScript",
@@ -11757,7 +11810,7 @@
         "license_url": "https://github.com/braedonsaunders/bidwright/blob/main/LICENSE",
         "error": null,
         "stars_prev": 84,
-        "stars_delta": 0
+        "stars_delta": 2
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -11795,36 +11848,13 @@
       "category": "Cost Estimation & Quantity Takeoff",
       "description": "Browser-based and WordPress-embeddable concrete planning calculators for slabs, bags, ready-mix comparison, and job worksheets.",
       "website": "https://concreteestimatorhub.com/",
-      "github_url": "https://github.com/xuhp630-bot/concrete-estimator-hub-calculators",
-      "github_repo": "xuhp630-bot/concrete-estimator-hub-calculators",
+      "github_url": null,
+      "github_repo": null,
       "github_subpath": null,
       "tags": [
         "Cost/BOQ"
       ],
-      "github": {
-        "full_name": "xuhp630-bot/concrete-estimator-hub-calculators",
-        "stars": 0,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "PHP",
-        "license": null,
-        "topics": [
-          "calculator-widget",
-          "concrete-calculator",
-          "construction",
-          "embed",
-          "shortcode",
-          "wordpress-plugin"
-        ],
-        "archived": false,
-        "pushed_at": "2026-08-02T06:19:11Z",
-        "default_branch": "main",
-        "homepage": "https://concreteestimatorhub.com/resources/calculators-for-your-site",
-        "license_url": null,
-        "error": "HTTP 404",
-        "stars_prev": 0,
-        "stars_delta": 0
-      },
+      "github": null,
       "license": null,
       "license_spdx": null,
       "license_url": null,
@@ -11849,9 +11879,9 @@
       ],
       "github": {
         "full_name": "datadrivenconstruction/OpenConstructionERP",
-        "stars": 1572,
-        "forks": 469,
-        "open_issues": 31,
+        "stars": 1597,
+        "forks": 474,
+        "open_issues": 28,
         "language": "TypeScript",
         "license": "AGPL-3.0",
         "topics": [
@@ -11877,13 +11907,13 @@
           "takeoff"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T08:45:56Z",
+        "pushed_at": "2026-12-07T20:32:23Z",
         "default_branch": "main",
         "homepage": "https://openconstructionerp.com",
         "license_url": "https://github.com/datadrivenconstruction/OpenConstructionERP/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 1533,
-        "stars_delta": 39
+        "stars_prev": 1578,
+        "stars_delta": 19
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -11909,9 +11939,9 @@
       ],
       "github": {
         "full_name": "Kentucky-ai/opentakeoff",
-        "stars": 1004,
-        "forks": 216,
-        "open_issues": 59,
+        "stars": 1064,
+        "forks": 226,
+        "open_issues": 57,
         "language": "Python",
         "license": null,
         "topics": [
@@ -11937,13 +11967,13 @@
           "takeoff"
         ],
         "archived": false,
-        "pushed_at": "2026-12-05T08:27:06Z",
+        "pushed_at": "2026-12-06T15:26:03Z",
         "default_branch": "main",
         "homepage": "https://kentucky-ai.com",
         "license_url": "https://github.com/Kentucky-ai/opentakeoff/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 966,
-        "stars_delta": 38
+        "stars_prev": 1027,
+        "stars_delta": 37
       },
       "license": null,
       "license_spdx": null,
@@ -11968,20 +11998,20 @@
       ],
       "github": {
         "full_name": "PRIDA-TAKON/debim",
-        "stars": 25,
+        "stars": 26,
         "forks": 1,
         "open_issues": 0,
         "language": "Python",
         "license": "MIT",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-05T04:51:06Z",
+        "pushed_at": "2026-12-07T14:21:55Z",
         "default_branch": "main",
         "homepage": null,
         "license_url": "https://github.com/PRIDA-TAKON/debim/blob/main/LICENSE",
         "error": null,
         "stars_prev": 25,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -12215,7 +12245,7 @@
       ],
       "github": {
         "full_name": "datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR",
-        "stars": 295,
+        "stars": 299,
         "forks": 70,
         "open_issues": 7,
         "language": "HTML",
@@ -12247,8 +12277,8 @@
         "homepage": "https://datadrivenconstruction.io/",
         "license_url": "https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 294,
-        "stars_delta": 1
+        "stars_prev": 296,
+        "stars_delta": 3
       },
       "license": "CC BY-NC 4.0 (data; dual-licensed)",
       "license_spdx": null,
@@ -12284,7 +12314,7 @@
           "estimation"
         ],
         "archived": false,
-        "pushed_at": "2026-12-02T19:18:48Z",
+        "pushed_at": "2026-12-05T13:03:10Z",
         "default_branch": "master",
         "homepage": "https://manuvarkey.github.io/GEstimator/",
         "license_url": "https://github.com/manuvarkey/GEstimator/blob/master/LICENSE",
@@ -12314,7 +12344,7 @@
       ],
       "github": {
         "full_name": "ingelibre/ingepresupuestos",
-        "stars": 70,
+        "stars": 71,
         "forks": 24,
         "open_issues": 42,
         "language": "Python",
@@ -12339,7 +12369,7 @@
         "homepage": "https://ingepresupuestos.com",
         "license_url": "https://github.com/ingelibre/ingepresupuestos/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 69,
+        "stars_prev": 70,
         "stars_delta": 1
       },
       "license": "GPL-3.0",
@@ -12364,20 +12394,20 @@
       ],
       "github": {
         "full_name": "OpenAEC-Foundation/open-calc-studio",
-        "stars": 32,
+        "stars": 35,
         "forks": 13,
-        "open_issues": 15,
+        "open_issues": 20,
         "language": "TypeScript",
         "license": "LGPL-3.0",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-04T19:38:08Z",
+        "pushed_at": "2026-12-07T20:32:46Z",
         "default_branch": "main",
         "homepage": "https://open-calc-studio.open-aec.com/",
         "license_url": "https://github.com/OpenAEC-Foundation/open-calc-studio/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 30,
-        "stars_delta": 2
+        "stars_prev": 32,
+        "stars_delta": 3
       },
       "license": "LGPL-3.0",
       "license_spdx": "LGPL-3.0",
@@ -12408,7 +12438,7 @@
         "license": "Apache-2.0",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-11-30T22:54:57Z",
+        "pushed_at": "2026-12-07T07:29:05Z",
         "default_branch": "main",
         "homepage": "https://getcadcraft.com/apps/takeoffcraft",
         "license_url": "https://github.com/getcadcraft/takeoffcraft/blob/main/LICENSE",
@@ -12441,7 +12471,7 @@
       ],
       "github": {
         "full_name": "ajflow/pdf2takeoff",
-        "stars": 14,
+        "stars": 15,
         "forks": 7,
         "open_issues": 3,
         "language": "TypeScript",
@@ -12474,7 +12504,7 @@
         "homepage": "https://pdf2takeoff.com",
         "license_url": "https://github.com/ajflow/pdf2takeoff/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 13,
+        "stars_prev": 14,
         "stars_delta": 1
       },
       "license": "Apache-2.0",
@@ -12501,7 +12531,7 @@
       "github": {
         "full_name": "SwanaWJ/pyrevit-CostEstimates.extension",
         "stars": 11,
-        "forks": 6,
+        "forks": 7,
         "open_issues": 0,
         "language": "Python",
         "license": "MIT",
@@ -12604,8 +12634,8 @@
         "homepage": null,
         "license_url": "https://github.com/buildingSMART/Certification-datasets/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 376,
-        "stars_delta": 1
+        "stars_prev": 377,
+        "stars_delta": 0
       },
       "license": null,
       "license_spdx": null,
@@ -12691,12 +12721,12 @@
         "full_name": "buildingSMART/ifc-gherkin-rules",
         "stars": 25,
         "forks": 27,
-        "open_issues": 57,
+        "open_issues": 59,
         "language": "Python",
         "license": "MIT",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-11-17T19:22:41Z",
+        "pushed_at": "2026-12-06T20:55:31Z",
         "default_branch": "main",
         "homepage": null,
         "license_url": "https://github.com/buildingSMART/ifc-gherkin-rules/blob/main/LICENSE",
@@ -12766,12 +12796,12 @@
         "full_name": "3DBAG/3dbag-pipeline",
         "stars": 14,
         "forks": 0,
-        "open_issues": 55,
+        "open_issues": 57,
         "language": "Python",
         "license": "Apache-2.0",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-04T22:33:09Z",
+        "pushed_at": "2026-12-07T20:15:30Z",
         "default_branch": "develop",
         "homepage": "https://innovation.3dbag.nl/3dbag-pipeline",
         "license_url": "https://github.com/3DBAG/3dbag-pipeline/blob/develop/LICENSE-APACHE",
@@ -12834,8 +12864,8 @@
         "homepage": null,
         "license_url": "https://github.com/ZijianWang-ZW/GNI-BIM-Dataset/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 45,
-        "stars_delta": 1
+        "stars_prev": 46,
+        "stars_delta": 0
       },
       "license": null,
       "license_spdx": null,

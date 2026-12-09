@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W49",
- "generated_at": "2026-12-05T09:05:16Z",
+ "generated_at": "2026-12-06T11:38:03Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -24,13 +24,13 @@
   "3dfier": {
    "name": "3dfier",
    "category": "GIS & Mapping",
-   "stars": 646,
+   "stars": 647,
    "archived": false
   },
   "3dtilesrendererjs": {
    "name": "3DTilesRendererJS",
    "category": "Digital Twins",
-   "stars": 2552,
+   "stars": 2553,
    "archived": false
   },
   "acadsharp": {
@@ -55,6 +55,12 @@
    "name": "AEC Pilot",
    "category": "AI & Automation for AECO",
    "stars": 3,
+   "archived": false
+  },
+  "aeco-3d-viewer": {
+   "name": "aeco-3d-viewer",
+   "category": "BIM (Building Information Modeling)",
+   "stars": 0,
    "archived": false
   },
   "aequilibrae": {
@@ -114,7 +120,7 @@
   "archlang": {
    "name": "ArchLang",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 298,
+   "stars": 307,
    "archived": false
   },
   "atlas-cmms": {
@@ -132,7 +138,7 @@
   "awesome-gis": {
    "name": "Awesome GIS",
    "category": "GIS & Mapping",
-   "stars": 5653,
+   "stars": 5655,
    "archived": false
   },
   "bac0": {
@@ -234,19 +240,19 @@
   "bimwright": {
    "name": "BIMwright",
    "category": "Revit Plugins & Extensions",
-   "stars": 185,
+   "stars": 189,
    "archived": false
   },
   "blendergis": {
    "name": "BlenderGIS",
    "category": "GIS & Mapping",
-   "stars": 9759,
+   "stars": 9789,
    "archived": false
   },
   "bonsai-formerly-blenderbim": {
    "name": "Bonsai (formerly BlenderBIM)",
    "category": "Parametric & Computational Design",
-   "stars": 3022,
+   "stars": 3025,
    "archived": false
   },
   "bowerbird": {
@@ -258,7 +264,7 @@
   "brepjs": {
    "name": "brepjs",
    "category": "Parametric & Computational Design",
-   "stars": 153,
+   "stars": 152,
    "archived": false
   },
   "brick-schema": {
@@ -300,7 +306,7 @@
   "cadquery": {
    "name": "CadQuery",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 6215,
+   "stars": 6218,
    "archived": false
   },
   "calc": {
@@ -318,7 +324,7 @@
   "cesiumjs": {
    "name": "CesiumJS",
    "category": "GIS & Mapping",
-   "stars": 16016,
+   "stars": 16020,
    "archived": false
   },
   "cityjson": {
@@ -342,7 +348,7 @@
   "cloudcompare": {
    "name": "CloudCompare",
    "category": "GIS & Mapping",
-   "stars": 4917,
+   "stars": 4918,
    "archived": false
   },
   "code-aster": {
@@ -372,7 +378,7 @@
   "concrete-estimator-hub-calculators": {
    "name": "Concrete Estimator Hub Calculators",
    "category": "Cost Estimation & Quantity Takeoff",
-   "stars": 0,
+   "stars": null,
    "archived": false
   },
   "concrete-mix-ai": {
@@ -390,7 +396,7 @@
   "construction-r-value-calculator": {
    "name": "Construction R-value Calculator",
    "category": "Energy & Sustainability",
-   "stars": 1,
+   "stars": null,
    "archived": false
   },
   "conversion-tables": {
@@ -402,7 +408,7 @@
   "cordyceps": {
    "name": "Cordyceps",
    "category": "Parametric & Computational Design",
-   "stars": 116,
+   "stars": 117,
    "archived": false
   },
   "cpp-lens-viewer": {
@@ -426,13 +432,13 @@
   "ddc-cwicr": {
    "name": "DDC CWICR",
    "category": "Cost Estimation & Quantity Takeoff",
-   "stars": 295,
+   "stars": 296,
    "archived": false
   },
   "ddc-skills-collection-for-ai-coding-assistants": {
    "name": "DDC Skills Collection for AI Coding Assistants",
    "category": "AI & Automation for AECO",
-   "stars": 466,
+   "stars": 471,
    "archived": false
   },
   "debim": {
@@ -504,13 +510,13 @@
   "elements": {
    "name": "Elements",
    "category": "BIM (Building Information Modeling)",
-   "stars": 422,
+   "stars": 421,
    "archived": false
   },
   "energyplus": {
    "name": "EnergyPlus",
    "category": "Simulation & Analysis",
-   "stars": 1639,
+   "stars": 1640,
    "archived": false
   },
   "engineering-on-web-fea": {
@@ -576,19 +582,19 @@
   "flopy": {
    "name": "FloPy",
    "category": "Simulation & Analysis",
-   "stars": 647,
+   "stars": 648,
    "archived": false
   },
   "fluidcad": {
    "name": "FluidCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 806,
+   "stars": 805,
    "archived": false
   },
   "freecad": {
    "name": "FreeCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 36099,
+   "stars": 36146,
    "archived": false
   },
   "freecad-ai": {
@@ -624,13 +630,13 @@
   "gazebo-simulator": {
    "name": "Gazebo Simulator",
    "category": "Construction Automation & Robotics",
-   "stars": 1606,
+   "stars": 1608,
    "archived": false
   },
   "gdal": {
    "name": "GDAL",
    "category": "GIS & Mapping",
-   "stars": 6194,
+   "stars": 6195,
    "archived": false
   },
   "geoeq": {
@@ -642,7 +648,7 @@
   "geolibre": {
    "name": "GeoLibre",
    "category": "GIS & Mapping",
-   "stars": 9218,
+   "stars": 9236,
    "archived": false
   },
   "geolysis": {
@@ -654,7 +660,7 @@
   "geometrygymifc": {
    "name": "GeometryGymIFC",
    "category": "BIM (Building Information Modeling)",
-   "stars": 314,
+   "stars": 315,
    "archived": false
   },
   "geopandas": {
@@ -738,7 +744,7 @@
   "home-assistant": {
    "name": "Home Assistant",
    "category": "IoT & Smart Buildings",
-   "stars": 92722,
+   "stars": 92763,
    "archived": false
   },
   "honeybee-energy": {
@@ -762,13 +768,13 @@
   "horizun-project-mcp": {
    "name": "Horizun Project MCP",
    "category": "Project Management & Scheduling",
-   "stars": 9,
+   "stars": 10,
    "archived": false
   },
   "horizun-revit-mcp": {
    "name": "Horizun Revit MCP",
    "category": "Revit Plugins & Extensions",
-   "stars": 107,
+   "stars": 109,
    "archived": false
   },
   "house-planner": {
@@ -861,6 +867,12 @@
    "stars": 14,
    "archived": false
   },
+  "ifc-neo4j-quality-checks": {
+   "name": "ifc-neo4j-quality-checks",
+   "category": "BIM (Building Information Modeling)",
+   "stars": 1,
+   "archived": false
+  },
   "ifceditbench": {
    "name": "IfcEditBench",
    "category": "Sample Models & Datasets",
@@ -888,7 +900,7 @@
   "ifcopenshell": {
    "name": "IfcOpenShell",
    "category": "BIM (Building Information Modeling)",
-   "stars": 3022,
+   "stars": 3025,
    "archived": false
   },
   "ifcopenshell-mcp": {
@@ -912,7 +924,7 @@
   "iobroker": {
    "name": "ioBroker",
    "category": "IoT & Smart Buildings",
-   "stars": 1391,
+   "stars": 1392,
    "archived": false
   },
   "itwin-js": {
@@ -954,13 +966,13 @@
   "librecad": {
    "name": "LibreCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 6664,
+   "stars": 6670,
    "archived": false
   },
   "libredwg": {
    "name": "LibreDWG",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 1699,
+   "stars": 1705,
    "archived": false
   },
   "libreplan": {
@@ -996,7 +1008,7 @@
   "matter": {
    "name": "Matter",
    "category": "IoT & Smart Buildings",
-   "stars": 9012,
+   "stars": 9013,
    "archived": false
   },
   "mcp-for-primavera-p6": {
@@ -1008,7 +1020,7 @@
   "mcp-server-for-revit": {
    "name": "MCP Server for Revit",
    "category": "Revit Plugins & Extensions",
-   "stars": 484,
+   "stars": 487,
    "archived": false
   },
   "mcp4ifc": {
@@ -1038,7 +1050,7 @@
   "mlightcad-cad-viewer": {
    "name": "mlightcad CAD Viewer",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 1309,
+   "stars": 1312,
    "archived": false
   },
   "model-mcp": {
@@ -1056,7 +1068,7 @@
   "mpxj": {
    "name": "MPXJ",
    "category": "Project Management & Scheduling",
-   "stars": 372,
+   "stars": 373,
    "archived": false
   },
   "node-modbus-serial": {
@@ -1074,7 +1086,7 @@
   "online-3d-viewer": {
    "name": "Online 3D Viewer",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 3785,
+   "stars": 3786,
    "archived": false
   },
   "open-bim-components": {
@@ -1086,7 +1098,7 @@
   "open-cad-studio": {
    "name": "Open CAD Studio",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 4429,
+   "stars": 4447,
    "archived": false
   },
   "open-calc-studio": {
@@ -1098,13 +1110,13 @@
   "open-cascade-technology": {
    "name": "Open CASCADE Technology",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 3244,
+   "stars": 3252,
    "archived": false
   },
   "open-pdf-studio": {
    "name": "Open PDF Studio",
    "category": "Project Management & Scheduling",
-   "stars": 1436,
+   "stars": 1447,
    "archived": false
   },
   "open-rmf-robotics-middleware-framework": {
@@ -1116,19 +1128,19 @@
   "open62541": {
    "name": "open62541",
    "category": "IoT & Smart Buildings",
-   "stars": 3298,
+   "stars": 3300,
    "archived": false
   },
   "openconstructionerp": {
    "name": "OpenConstructionERP",
    "category": "Cost Estimation & Quantity Takeoff",
-   "stars": 1572,
+   "stars": 1578,
    "archived": false
   },
   "opendronemap": {
    "name": "OpenDroneMap",
    "category": "GIS & Mapping",
-   "stars": 6668,
+   "stars": 6670,
    "archived": false
   },
   "opendsm": {
@@ -1140,7 +1152,7 @@
   "openfoam": {
    "name": "OpenFOAM",
    "category": "Simulation & Analysis",
-   "stars": 2341,
+   "stars": 2343,
    "archived": false
   },
   "opengeometry": {
@@ -1176,7 +1188,7 @@
   "openproject": {
    "name": "OpenProject",
    "category": "Project Management & Scheduling",
-   "stars": 17996,
+   "stars": 18029,
    "archived": false
   },
   "openquake-engine": {
@@ -1188,7 +1200,7 @@
   "openscad": {
    "name": "OpenSCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 10805,
+   "stars": 10813,
    "archived": false
   },
   "opensees": {
@@ -1224,7 +1236,7 @@
   "opentakeoff": {
    "name": "OpenTakeoff",
    "category": "Cost Estimation & Quantity Takeoff",
-   "stars": 1004,
+   "stars": 1027,
    "archived": false
   },
   "osgearth": {
@@ -1242,7 +1254,7 @@
   "p-id-to-knowledge-graph": {
    "name": "P&ID to Knowledge Graph",
    "category": "AI & Automation for AECO",
-   "stars": 528,
+   "stars": 534,
    "archived": false
   },
   "p6xer-mcp-server": {
@@ -1254,7 +1266,7 @@
   "pascal-editor": {
    "name": "Pascal Editor",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 26006,
+   "stars": 26023,
    "archived": false
   },
   "pdal": {
@@ -1284,7 +1296,7 @@
   "playcanvas": {
    "name": "PlayCanvas",
    "category": "Digital Twins",
-   "stars": 17430,
+   "stars": 17439,
    "archived": false
   },
   "polygonjs": {
@@ -1332,7 +1344,7 @@
   "pynite": {
    "name": "Pynite",
    "category": "Simulation & Analysis",
-   "stars": 800,
+   "stars": 803,
    "archived": false
   },
   "pyp6xer": {
@@ -1350,7 +1362,7 @@
   "pyrevit": {
    "name": "pyRevit",
    "category": "Revit Plugins & Extensions",
-   "stars": 2107,
+   "stars": 2110,
    "archived": false
   },
   "pyswmm": {
@@ -1368,13 +1380,13 @@
   "qgis": {
    "name": "QGIS",
    "category": "GIS & Mapping",
-   "stars": 14946,
+   "stars": 14949,
    "archived": false
   },
   "qgis-mcp": {
    "name": "QGIS MCP",
    "category": "AI & Automation for AECO",
-   "stars": 1176,
+   "stars": 1178,
    "archived": false
   },
   "qsdsan": {
@@ -1392,7 +1404,7 @@
   "radiance": {
    "name": "Radiance",
    "category": "Simulation & Analysis",
-   "stars": 202,
+   "stars": 203,
    "archived": false
   },
   "raycad": {
@@ -1446,7 +1458,7 @@
   "revitlookup": {
    "name": "RevitLookup",
    "category": "Revit Plugins & Extensions",
-   "stars": 1489,
+   "stars": 1490,
    "archived": false
   },
   "revitmcp": {
@@ -1464,7 +1476,7 @@
   "rhino-inside-revit": {
    "name": "Rhino.Inside Revit",
    "category": "Revit Plugins & Extensions",
-   "stars": 348,
+   "stars": 347,
    "archived": false
   },
   "rhino3dm": {
@@ -1482,7 +1494,7 @@
   "rodeo": {
    "name": "Rodeo",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 48,
+   "stars": 49,
    "archived": false
   },
   "room-meadow": {
@@ -1494,13 +1506,13 @@
   "ros-2-robot-operating-system": {
    "name": "ROS 2 (Robot Operating System)",
    "category": "Construction Automation & Robotics",
-   "stars": 6383,
+   "stars": 6387,
    "archived": false
   },
   "ros2-control": {
    "name": "ros2_control",
    "category": "Construction Automation & Robotics",
-   "stars": 1078,
+   "stars": 1079,
    "archived": false
   },
   "rst": {
@@ -1542,7 +1554,7 @@
   "sinergym": {
    "name": "Sinergym",
    "category": "Simulation & Analysis",
-   "stars": 242,
+   "stars": 243,
    "archived": false
   },
   "sitekeep": {
@@ -1560,7 +1572,7 @@
   "smlibpy": {
    "name": "smlibpy",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 258,
+   "stars": 261,
    "archived": false
   },
   "solvespace": {
@@ -1608,7 +1620,7 @@
   "sumo": {
    "name": "SUMO",
    "category": "Simulation & Analysis",
-   "stars": 4310,
+   "stars": 4311,
    "archived": false
   },
   "swiss-dwellings": {
@@ -1626,7 +1638,7 @@
   "terriajs": {
    "name": "TerriaJS",
    "category": "GIS & Mapping",
-   "stars": 1415,
+   "stars": 1416,
    "archived": false
   },
   "that-open-engine-fragments": {
@@ -1644,13 +1656,13 @@
   "thingsboard": {
    "name": "ThingsBoard",
    "category": "IoT & Smart Buildings",
-   "stars": 22753,
+   "stars": 22754,
    "archived": false
   },
   "truedraft-cad": {
    "name": "TrueDraft CAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 5,
+   "stars": 6,
    "archived": false
   },
   "union-mcp-bim-server": {
@@ -1662,7 +1674,7 @@
   "urbansim": {
    "name": "UrbanSim",
    "category": "GIS & Mapping",
-   "stars": 560,
+   "stars": 561,
    "archived": false
   },
   "val3dity": {

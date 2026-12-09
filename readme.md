@@ -1122,6 +1122,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser calculator for electrical subcontractors that counts the working days before a bid date, works back to when supplier quote requests must go out, and exports the dates to a calendar file without sign-up.
   *Website: [bidbacker.com](https://bidbacker.com/bid-deadline-calculator)*
 
+- **SpecBookLog**
+  Browser-local parser that turns a text-based CSI MasterFormat spec book PDF into a submittal log with page and paragraph read-back, and diffs two revisions of the same book. Exports Procore's official 21-column .xlsx, a 10-column Autodesk Build CSV prepared for import review, and a clean 8-column Excel CSV. Free tier previews any 1–2 divisions; the full export and the addendum diff are paid.
+  *Website: [specbooklog.com](https://specbooklog.com)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

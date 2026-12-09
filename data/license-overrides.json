@@ -253,5 +253,11 @@
     "license": "CC BY-NC 4.0 (data; dual-licensed)",
     "note": "Cost datasets are licensed CC BY-NC 4.0 (non-commercial use only; commercial use requires a separate licence from DataDrivenConstruction).",
     "checked": "2026-12-01"
+  },
+  "construction-field-templates": {
+    "license": "CC BY 4.0",
+    "url": "https://github.com/Construction-Chat/construction-field-templates/blob/main/LICENSE",
+    "note": "The LICENSE file is a short notice pointing to the CC BY 4.0 legal code, with attribution to construction.chat; it is not the full licence text.",
+    "checked": "2026-12-09"
   }
 }

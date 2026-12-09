@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W50",
- "generated_at": "2026-12-09T11:26:12Z",
+ "generated_at": "2026-12-09T12:11:31Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -120,7 +120,7 @@
   "archlang": {
    "name": "ArchLang",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 373,
+   "stars": 374,
    "archived": false
   },
   "atlas-cmms": {
@@ -624,7 +624,7 @@
   "freecad": {
    "name": "FreeCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 36364,
+   "stars": 36366,
    "archived": false
   },
   "freecad-ai": {
@@ -1236,7 +1236,7 @@
   "openproject": {
    "name": "OpenProject",
    "category": "Project Management & Scheduling",
-   "stars": 18113,
+   "stars": 18115,
    "archived": false
   },
   "openquake-engine": {

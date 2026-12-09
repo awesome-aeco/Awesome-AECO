@@ -330,6 +330,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free, open-source in-browser DWG and DXF viewer that plots layouts to vector PDF at their real sheet size, using LibreDWG compiled to WebAssembly so drawings are never uploaded.
   *Website: [dwgplotter.com](https://dwgplotter.com/) · GitHub: [Anderton722/dwgplotter](https://github.com/Anderton722/dwgplotter)*
 
+- **OpenCAD SketchUp Viewer**
+  MIT-licensed browser viewer for SketchUp (.skp) files that supports switching saved scenes, section views and measurements, with files processed locally in the browser.
+  *Website: [gyutae-kim.github.io](https://gyutae-kim.github.io/opencad-skp/en/) · GitHub: [GyuTae-Kim/opencad-skp](https://github.com/GyuTae-Kim/opencad-skp)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

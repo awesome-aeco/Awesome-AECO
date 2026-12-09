@@ -220,6 +220,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   buildingSMART International's development repository for IFC 4.3 and later, holding the specification source and post-release corrections to the ISO-published IFC4.3.2.0 text.
   *GitHub: [buildingSMART/IFC4.x-development](https://github.com/buildingSMART/IFC4.x-development)*
 
+- **Cloud2BIM**
+  Python research code that converts point clouds into parametric BIM entities, using point density analysis and morphological image operations to segment walls, slabs and openings.
+  *GitHub: [VaclavNezerka/Cloud2BIM](https://github.com/VaclavNezerka/Cloud2BIM)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**

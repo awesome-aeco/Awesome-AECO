@@ -203,6 +203,13 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Plumbset**
   Browser (WebAssembly) and CLI openBIM model-checking platform for IFC2x3, IFC4, and IFC4.3 covering schema validation, buildingSMART IDS checks, clash detection, model diffing, and BCF export, backed by an MIT-licensed Rust IFC parser (`plumbset-ifc`).
   *Website: [plumbset.app](https://plumbset.app/) · GitHub: [Huckcity/plumbset-ifc](https://github.com/Huckcity/plumbset-ifc)*
+- **ifc-neo4j-quality-checks**
+  Imports an IFC model into Neo4j, runs eight Cypher data-quality checks, exports CSV evidence and presents the results in a Streamlit app.
+  *GitHub: [awesome-aeco/ifc-neo4j-quality-checks](https://github.com/awesome-aeco/ifc-neo4j-quality-checks)*
+
+- **aeco-3d-viewer**
+  Browser viewer for GLB meshes and Gaussian splats (PLY, SPZ) that opens local files or models passed in the URL, with no build step.
+  *GitHub: [awesome-aeco/aeco-3d-viewer](https://github.com/awesome-aeco/aeco-3d-viewer)*
 
 ## CAD (Computer-Aided Design)
 
@@ -292,7 +299,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 
 - **mlightcad CAD Viewer**
   Browser-based DXF and DWG viewer and editor that runs entirely client-side with no backend server required.
-  *Website: [mlightcad.com](https://mlightcad.com/cad-viewer/) · GitHub: [mlightcad/cad-viewer](https://github.com/mlightcad/cad-viewer)*
+  *Website: [mlightcad.com](https://mlightcad.com/cad-viewer.html) · GitHub: [mlightcad/cad-viewer](https://github.com/mlightcad/cad-viewer)*
 
 - **FluidCAD**
   Open-source parametric B-Rep CAD modeling application combining visual and code-driven workflows on OpenCascade.
@@ -317,6 +324,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **TrueDraft CAD**
   Open-source 2D architectural floor plan editor that runs in the browser, with DXF import, automatic room detection and a live 3D cutaway view. Exports to-scale vector PDF drawings, layered DXF R12 files, OBJ meshes and material takeoff schedules.
   *Website: [truedraftcad.com](https://www.truedraftcad.com/) · GitHub: [truedraftcad/truedraft-cad](https://github.com/truedraftcad/truedraft-cad)*
+
+- **DWG Plotter**
+  Free, open-source in-browser DWG and DXF viewer that plots layouts to vector PDF at their real sheet size, using LibreDWG compiled to WebAssembly so drawings are never uploaded.
+  *Website: [dwgplotter.com](https://dwgplotter.com/) · GitHub: [Anderton722/dwgplotter](https://github.com/Anderton722/dwgplotter)*
 
 ## Revit Plugins & Extensions
 
@@ -614,7 +625,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 
 - **Construction R-value Calculator**
   Browser-based calculator for construction R-values of walls, roofs and floors to New Zealand's H1/AS1 6th edition, using the NZS 4214 isothermal planes method and the Appendix E slab-on-ground tables. Shows every calculation step and a section drawing, and exports a PDF report.
-  *Website: [rvalue.ezbuild.co.nz](https://rvalue.ezbuild.co.nz/) · GitHub: [qq624444359/NZ-Construction-R-Value](https://github.com/qq624444359/NZ-Construction-R-Value)*
+  *Website: [rvalue.ezbuild.co.nz](https://rvalue.ezbuild.co.nz/)*
 
 ## Parametric & Computational Design
 
@@ -1082,6 +1093,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Self-hosted, ISO 19650-aligned Common Data Environment (CDE) for construction projects, managing documents, BIM models, BCF issues, and approval workflows.
   *Website: [sitekeep.org](https://www.sitekeep.org/) · GitHub: [sitekeephq/sitekeep](https://github.com/sitekeephq/sitekeep)*
 
+- **p6xer-mcp-server**
+  Local, read-only Model Context Protocol server for analyzing Primavera P6 .xer schedule files, covering critical path, earned value, resource utilization, the DCMA 14-point assessment and a comparison of two schedule updates.
+  *GitHub: [awesome-aeco/p6xer-mcp-server](https://github.com/awesome-aeco/p6xer-mcp-server)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**
@@ -1094,7 +1109,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 
 - **Concrete Estimator Hub Calculators**
   Browser-based and WordPress-embeddable concrete planning calculators for slabs, bags, ready-mix comparison, and job worksheets.
-  *Website: [concreteestimatorhub.com](https://concreteestimatorhub.com/) · GitHub: [xuhp630-bot/concrete-estimator-hub-calculators](https://github.com/xuhp630-bot/concrete-estimator-hub-calculators)*
+  *Website: [concreteestimatorhub.com](https://concreteestimatorhub.com/)*
 
 - **OpenConstructionERP**
   Self-hosted construction ERP with BOQ and cost databases, PDF/CAD/BIM quantity takeoff, estimating, and 4D/5D scheduling.
@@ -1164,6 +1179,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source CLI for IFC quantity takeoff with pluggable cost classification mappings including UniFormat, MasterFormat, NRM, and OmniClass.
   *GitHub: [aec-platform/qto](https://github.com/aec-platform/qto)*
 
+- **Trade BOM Normalizer**
+  Browser-based tool that normalises contractor material takeoff spreadsheets (CSV/TSV with mixed trade units) into clean quote lines with pack rounding and waste factors for electrical, low-voltage and HVAC work, with ERP import templates. Files are not uploaded.
+  *Website: [cincinnatus-management.github.io](https://cincinnatus-management.github.io/trade-bom-normalizer/) · GitHub: [cincinnatus-management/trade-bom-normalizer](https://github.com/cincinnatus-management/trade-bom-normalizer)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**
@@ -1225,6 +1244,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Swiss Dwellings**
   Floor-plan geometry and simulation results for about 45,000 apartments in 3,100 Swiss buildings. Licensed CC BY 4.0.
   *Website: [zenodo.org](https://zenodo.org/records/7788422)*
+
+- **Construction Schedule Dataset (Cambridge)**
+  About 300 anonymised schedules of construction projects, with start and finish times and how, where and when each project is built, supplied as one zipped JSON file for schedule risk research. Licensed CC BY 4.0.
+  *Website: [repository.cam.ac.uk](https://www.repository.cam.ac.uk/handle/1810/307046)*
+
+- **Mint Free 3D Models**
+  Open catalog of 8,500+ static textured GLB 3D models (furniture, interiors, props across 38 categories) downloadable without signup, plus a public JSON catalog feed. Licensed CC0 1.0.
+  *Website: [mint.gg/free-3d-models](https://mint.gg/free-3d-models) · GitHub: [mintdotgg/free-3d-models](https://github.com/mintdotgg/free-3d-models)*
 
 ## FAQ
 

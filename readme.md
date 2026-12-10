@@ -1318,6 +1318,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open catalog of 8,500+ static textured GLB 3D models (furniture, interiors, props across 38 categories) downloadable without signup, plus a public JSON catalog feed. Licensed CC0 1.0.
   *Website: [mint.gg/free-3d-models](https://mint.gg/free-3d-models) · GitHub: [mintdotgg/free-3d-models](https://github.com/mintdotgg/free-3d-models)*
 
+- **ThePriceChart BLS PPI & State DOT Crosswalk**
+  Open dataset mapping U.S. State DOT price-adjustment specifications to official BLS Producer Price Index series, with CSV/XLSX tables and preliminary-vs-final revision vintages (Zenodo DOI 10.5281/zenodo.24755641). Licensed CC0 1.0.
+  *Website: [thepricechart.com/crosswalk](https://thepricechart.com/crosswalk/) · GitHub: [thepricechart/us-construction-bls-ppi-revision-benchmark](https://github.com/thepricechart/us-construction-bls-ppi-revision-benchmark)*
+
 ## FAQ
 
 ### What is AECO?

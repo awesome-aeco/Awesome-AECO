@@ -350,6 +350,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source (MIT) text language for grid-based floor plans, designed for AI agents. A CLI checks a plan for reachable rooms, door swings, windows, fixtures and furniture clearances, and renders SVG and PNG.
   *Website: [plandl.org](https://plandl.org/) · GitHub: [plandl/plandl](https://github.com/plandl/plandl)*
 
+- **Structural CAD Analyzer**
+  Open-source geometric analysis and quality control tool for reinforced concrete structural drawings in DWG and DXF formats. Identifies columns, shear wall candidates, beams and grid lines, with traceable results for engineering review.
+  *GitHub: [serhanapak/pafta_araci](https://github.com/serhanapak/pafta_araci)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

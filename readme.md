@@ -1158,6 +1158,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Browser-local parser that turns a text-based CSI MasterFormat spec book PDF into a submittal log with page and paragraph read-back, and diffs two revisions of the same book. Exports Procore's official 21-column .xlsx, a 10-column Autodesk Build CSV prepared for import review, and a clean 8-column Excel CSV. Free tier previews any 1–2 divisions; the full export and the addendum diff are paid.
   *Website: [specbooklog.com](https://specbooklog.com)*
 
+- **Prewalk**
+  Browser-based 360° virtual tour tool that links 360° photos (from a 360° camera or phone) or 360° renders from any 3D software into a walkable tour, shared as one link that opens on phones, desktops and VR headsets, or embedded on a web page. Used for presenting unbuilt designs to clients and documenting spaces room by room. Free plan up to 30 scenes at 8K; paid plans add 16K, more scenes, custom branding and password-protected tours. It does not generate 3D models.
+  *Website: [prewalk.co](https://prewalk.co/)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

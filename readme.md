@@ -212,6 +212,18 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Browser (WebAssembly) and CLI openBIM model-checking platform for IFC2x3, IFC4, and IFC4.3 covering schema validation, buildingSMART IDS checks, clash detection, model diffing, and BCF export, backed by an MIT-licensed Rust IFC parser (`plumbset-ifc`). The platform has a free tier and a paid Pro plan.
   *Website: [plumbset.app](https://plumbset.app/) · GitHub: [Huckcity/plumbset-ifc](https://github.com/Huckcity/plumbset-ifc)*
 
+- **Bldrs Share**
+  Browser-based viewer and collaboration platform for IFC 2x3 and IFC4 models, with STL and OBJ support, element search, section planes, shareable links and model versioning in Git.
+  *GitHub: [bldrs-ai/Share](https://github.com/bldrs-ai/Share)*
+
+- **IFC4.x-development**
+  buildingSMART International's development repository for IFC 4.3 and later, holding the specification source and post-release corrections to the ISO-published IFC4.3.2.0 text.
+  *GitHub: [buildingSMART/IFC4.x-development](https://github.com/buildingSMART/IFC4.x-development)*
+
+- **Cloud2BIM**
+  Python research code that converts point clouds into parametric BIM entities, using point density analysis and morphological image operations to segment walls, slabs and openings.
+  *GitHub: [VaclavNezerka/Cloud2BIM](https://github.com/VaclavNezerka/Cloud2BIM)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
@@ -338,6 +350,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source (MIT) text language for grid-based floor plans, designed for AI agents. A CLI checks a plan for reachable rooms, door swings, windows, fixtures and furniture clearances, and renders SVG and PNG.
   *Website: [plandl.org](https://plandl.org/) · GitHub: [plandl/plandl](https://github.com/plandl/plandl)*
 
+- **Structural CAD Analyzer**
+  Open-source geometric analysis and quality control tool for reinforced concrete structural drawings in DWG and DXF formats. Identifies columns, shear wall candidates, beams and grid lines, with traceable results for engineering review.
+  *GitHub: [serhanapak/pafta_araci](https://github.com/serhanapak/pafta_araci)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
@@ -435,6 +451,26 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **RevitCortex**
   Open-source pure-C# MCP server for Autodesk Revit 2023 to 2027 with 173 tools, typed errors, session state, dynamic tool discovery, IFC reconstruction and Power BI integration.
   *GitHub: [LuDattilo/RevitCortex](https://github.com/LuDattilo/RevitCortex)*
+
+- **DynamoRevit**
+  Dynamo plugin for Autodesk Revit and its library of Revit nodes, with a separate branch for each Revit version.
+  *GitHub: [DynamoDS/DynamoRevit](https://github.com/DynamoDS/DynamoRevit)*
+
+- **EF-Tools**
+  Free pyRevit extension with more than 50 tools for everyday Revit workflows, mainly developed for Revit 2019 to 2023.
+  *GitHub: [ErikFrits/EF-Tools](https://github.com/ErikFrits/EF-Tools)*
+
+- **Cad Add-in Manager**
+  Loads, runs and reloads .NET add-ins in AutoCAD and Civil 3D without restarting the application, for developers testing add-in code.
+  *GitHub: [chuongmep/CadAddinManager](https://github.com/chuongmep/CadAddinManager)*
+
+- **Navisworks Add-in Manager**
+  Loads, runs and reloads .NET add-ins in Navisworks without restarting the application, for developers testing add-in code.
+  *GitHub: [chuongmep/NavisAddinManager](https://github.com/chuongmep/NavisAddinManager)*
+
+- **OpenMEP**
+  Package of MEP components and Dynamo nodes for Revit covering pipes, ducts, fittings, valves and electrical equipment, aimed at automating MEP design and calculation.
+  *GitHub: [chuongmep/OpenMEP](https://github.com/chuongmep/OpenMEP)*
 
 ## Simulation & Analysis
 
@@ -842,7 +878,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 
 - **DC Hub**
   Orchestration layer for data center and energy intelligence, exposed as a remote MCP server that starts from an `execute_plan` tool for data center site selection questions. Covers data center and colocation facilities, power grid and interconnection queues, fiber, electricity prices and the Data Center Power Index (DCPI).
-  *Website: [dchub.cloud](https://dchub.cloud/) · GitHub: [azmartone67/dchub-mcp-server](https://github.com/azmartone67/dchub-mcp-server)*
+  *Website: [dchub.cloud](https://dchub.cloud/)*
 
 - **cad2data**
   Conversion pipeline and importers for turning Revit, IFC, DWG and DGN files into structured datasets (XLSX, CSV, DAE) for quantity takeoff, cost estimation and automated BIM workflows.
@@ -907,6 +943,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **ifc-mcp**
   Local Model Context Protocol server for IFC and BIM workflows, running generated IfcOpenShell Python code in Pyodide alongside an integrated IFC viewer.
   *GitHub: [flinker-app/ifc-mcp](https://github.com/flinker-app/ifc-mcp)*
+
+- **Notice Day Count**
+  Open-source (MIT-0) AI agent skill and deterministic Python script that counts construction contract notice periods and flags knife-edge verdicts sensitive to a single rule.
+  *GitHub: [truelinekits/notice-day-count](https://github.com/truelinekits/notice-day-count)*
 
 ## Digital Twins
 
@@ -1107,7 +1147,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *Website: [sitekeep.org](https://www.sitekeep.org/) · GitHub: [sitekeephq/sitekeep](https://github.com/sitekeephq/sitekeep)*
 
 - **p6xer-mcp-server**
-  Local, read-only Model Context Protocol server for analyzing Primavera P6 .xer schedule files, covering critical path, earned value, resource utilization, the DCMA 14-point assessment and a comparison of two schedule updates.
+  Local Model Context Protocol server for analyzing Primavera P6 .xer schedule files, covering critical path, earned value, resource utilization, the DCMA 14-point assessment, comparison of two schedule updates and update-integrity checks. It writes a report file only when asked.
   *GitHub: [awesome-aeco/p6xer-mcp-server](https://github.com/awesome-aeco/p6xer-mcp-server)*
 
 - **Construction field templates**
@@ -1125,6 +1165,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **SpecBookLog**
   Browser-local parser that turns a text-based CSI MasterFormat spec book PDF into a submittal log with page and paragraph read-back, and diffs two revisions of the same book. Exports Procore's official 21-column .xlsx, a 10-column Autodesk Build CSV prepared for import review, and a clean 8-column Excel CSV. Free tier previews any 1–2 divisions; the full export and the addendum diff are paid.
   *Website: [specbooklog.com](https://specbooklog.com)*
+
+- **Prewalk**
+  Browser-based 360° virtual tour tool that links 360° photos (from a 360° camera or phone) or 360° renders from any 3D software into a walkable tour, shared as one link that opens on phones, desktops and VR headsets, or embedded on a web page. Used for presenting unbuilt designs to clients and documenting spaces room by room. Free plan up to 30 scenes at 8K; paid plans add 16K, more scenes, custom branding and password-protected tours. It does not generate 3D models.
+  *Website: [prewalk.co](https://prewalk.co/)*
 
 - **SpecFlight P6 XER Checker**
   Free browser-based Primavera P6 `.xer` schedule checker that validates updates against Caltrans 8-1.02, TxDOT Item 8, and USACE UFGS 01 32 01.00 10 rules locally with no file uploads.
@@ -1289,6 +1333,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Mint Free 3D Models**
   Open catalog of 8,500+ static textured GLB 3D models (furniture, interiors, props across 38 categories) downloadable without signup, plus a public JSON catalog feed. Licensed CC0 1.0.
   *Website: [mint.gg/free-3d-models](https://mint.gg/free-3d-models) · GitHub: [mintdotgg/free-3d-models](https://github.com/mintdotgg/free-3d-models)*
+
+- **ThePriceChart BLS PPI & State DOT Crosswalk**
+  Open dataset mapping U.S. State DOT price-adjustment specifications to official BLS Producer Price Index series, with CSV/XLSX tables and preliminary-vs-final revision vintages (Zenodo DOI 10.5281/zenodo.24755641). Licensed CC0 1.0.
+  *Website: [thepricechart.com/crosswalk](https://thepricechart.com/crosswalk/) · GitHub: [thepricechart/us-construction-bls-ppi-revision-benchmark](https://github.com/thepricechart/us-construction-bls-ppi-revision-benchmark)*
 
 ## FAQ
 

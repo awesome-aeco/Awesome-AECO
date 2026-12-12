@@ -798,6 +798,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Independent comparisons of field-service management software for trade shops, including features and modeled true cost.
   *Website: [fieldservicescout.com](https://www.fieldservicescout.com/)*
 
+- **BigPlanner Partners Facilities Operations Resources**
+  Facilities teams can estimate monthly tenant enquiry hours, document maintenance requests and plan a single-building service desk pilot. The collection includes editable workbooks for recording approved answers and handing over open requests between shifts.
+  *Website: [bigplanner.co.kr](https://bigplanner.co.kr/fire-safety-ai/en/resources/) · GitHub: [0chul/bigplanner](https://github.com/0chul/bigplanner)*
+
 ## Generative Design
 
 - **Anton**

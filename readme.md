@@ -1268,6 +1268,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser-based construction quantity takeoffs with cited formulas, from whole-job bill of materials to quote checking; it publishes no prices. The linked repository holds only the underlying open data (CC BY 4.0).
   *Website: [craftquantities.com](https://craftquantities.com/) · GitHub: [Axelima/craftquantities-open-data](https://github.com/Axelima/craftquantities-open-data)*
 
+- **MoreMoreTools Carpentry & Framing Calculators**
+  Free browser-based carpentry layout and quantity takeoff calculators for IRC stair stringers, common rafters, drywall sheets and joint compound, hardwood board-foot volume, board-and-batten spacing, and wainscoting molding, backed by an MIT-licensed TypeScript layout engine.
+  *Website: [moremoretools.com](https://moremoretools.com/stair-stringer-calculator/) · GitHub: [nextCY/carpentry-layout](https://github.com/nextCY/carpentry-layout)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

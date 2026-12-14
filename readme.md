@@ -1288,6 +1288,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser-based carpentry layout and quantity takeoff calculators for IRC stair stringers, common rafters, drywall sheets and joint compound, hardwood board-foot volume, board-and-batten spacing, and wainscoting molding, backed by an MIT-licensed TypeScript layout engine.
   *Website: [moremoretools.com](https://moremoretools.com/stair-stringer-calculator/) · GitHub: [nextCY/carpentry-layout](https://github.com/nextCY/carpentry-layout)*
 
+- **Bid Revision Check**
+  Browser-based tool for construction estimators that compares required bid addenda with supplier quote logs by proposal and trade. It flags missing confirmations and quantity discrepancies and prepares individual follow-up drafts.
+  *Website: [bid-revision-check.mkl.chatgpt.site](https://bid-revision-check.mkl.chatgpt.site/)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

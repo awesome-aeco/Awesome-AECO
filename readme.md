@@ -225,7 +225,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [VaclavNezerka/Cloud2BIM](https://github.com/VaclavNezerka/Cloud2BIM)*
 
 - **Bimlyte**
-  Free browser-based IFC viewer, BCF 2.1/3.0 issue manager and IDS 1.0 validator for IFC2x3, IFC4 and IFC4.3 models. All three work together in one project, with tools like a project dashboard, configurable PDF reports, Excel export, and more.
+  Free browser-based IFC viewer, BCF 2.1/3.0 issue manager and IDS 1.0 validator for IFC2x3, IFC4 and IFC4.3 models. All three work together in one project, with a project dashboard, configurable PDF reports, and Excel export.
   *Website: [bimlyte.com](https://www.bimlyte.com/)*
 
 ## CAD (Computer-Aided Design)

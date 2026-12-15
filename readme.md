@@ -1316,6 +1316,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Measures lengths and areas with cutouts on PDF plans, counts symbols, compares revisions and exports quantity takeoffs to spreadsheets.
   *Website: [planispan.github.io](https://planispan.github.io/planispan/) · GitHub: [planispan/planispan](https://github.com/planispan/planispan)*
 
+- **au-construction-ai-estimator**
+  MIT-licensed CLI, ES module, and browser tool for Australian construction tender estimating, covering 10% GST and retention calculations, supplier price-drift checks, and ATO Modulus-89 ABN validation.
+  *Website: [theaiconsultancy.com.au](https://theaiconsultancy.com.au/construction-trades-ai-quoting-benchmark-australia/) · GitHub: [jeremy665/au-construction-ai-estimator](https://github.com/jeremy665/au-construction-ai-estimator)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

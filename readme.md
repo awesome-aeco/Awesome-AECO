@@ -893,8 +893,8 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [ScottDuncanAI/claude-manufacturing-skills](https://github.com/ScottDuncanAI/claude-manufacturing-skills)*
 
 - **UNION MCP BIM Server**
-  The MCP server built into UNION, a BIM and CAD drafting program: the guide, every command with its step line, the one-line ops, and 449 drafting jobs with their exact calls and UNION's answers, each played green on UNION 1.0.0-beta.2. UNION is commercial, with a free trial.
-  *GitHub: [bim-door/bim-door](https://github.com/bim-door/bim-door)*
+  Local MCP server built into UNION (`UNION.exe --mcp` over stdio, enabled by default on licensed Windows installs) so Claude Desktop, Claude Code, Codex, Cursor, Antigravity, Gemini CLI or any MCP client can read and edit live BIM models through 213+ native tools, 82 one-line ops, confirmed-solid clash checks, Albatross parametric graphs, and 1,034 live-verified drafting jobs. Commercial Private Practice Beta on 64-bit Windows, with free research licences for AI labs, universities and researchers.
+  *Website: [unionbim.com](https://www.unionbim.com/) · GitHub: [bim-door/bim-door](https://github.com/bim-door/bim-door)*
 
 - **ArchitecturesAI**
   Browser-based AI rendering tool that turns a text prompt, sketch, floor plan or site photo into a photorealistic architectural render, with separate tools for interiors, exteriors, landscape and virtual staging. Freemium: one free render, then paid plans.

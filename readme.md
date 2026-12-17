@@ -1336,6 +1336,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Browser calculator for electricians and electrical estimators that checks voltage drop on a branch or feeder run. It uses NEC Chapter 9 Table 8 resistance for copper and aluminum, suggests the smallest wire size under the target percentage, and shows each step without sign-up or email.
   *Website: [bidbacker.com](https://bidbacker.com/voltage-drop-calculator)*
 
+- **Bidbacker Conduit Fill Calculator**
+  Browser calculator that checks conduit fill for mixed conductor sizes and insulation types such as THHN and XHHW. It applies the NEC Chapter 9 percentage limits and picks the smallest conduit trade size that passes. The table values behind each result stay visible for review. Works without sign-up or email, useful when estimators price raceway during takeoff.
+  *Website: [bidbacker.com](https://bidbacker.com/conduit-fill-calculator)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

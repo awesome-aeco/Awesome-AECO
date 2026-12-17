@@ -1332,6 +1332,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Measure lengths, floor areas and wall areas at real scale from PDF or image drawings by entering one known dimension, with a loupe, Apple Pencil support and paper-drawing scanning, and without sending drawings off the device. The web version is free with no sign-up or uploads, the iOS/iPadOS/macOS app is free with a one-time Pro purchase, and the Windows version is a paid one-time purchase.
   *Website: [d1v1b.com](https://d1v1b.com/en/zumen)*
 
+- **Bidbacker Voltage Drop Calculator**
+  Browser calculator for electricians and electrical estimators that checks voltage drop on a branch or feeder run. It uses NEC Chapter 9 Table 8 resistance for copper and aluminum, suggests the smallest wire size under the target percentage, and shows each step without sign-up or email.
+  *Website: [bidbacker.com](https://bidbacker.com/voltage-drop-calculator)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

@@ -1340,6 +1340,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Browser calculator that checks conduit fill for mixed conductor sizes and insulation types such as THHN and XHHW. It applies the NEC Chapter 9 percentage limits and picks the smallest conduit trade size that passes. The table values behind each result stay visible for review. Works without sign-up or email, useful when estimators price raceway during takeoff.
   *Website: [bidbacker.com](https://bidbacker.com/conduit-fill-calculator)*
 
+- **Dooza Free PDF Takeoff Tool**
+  Free client-side browser PDF quantity takeoff tool for calibrating blueprint scales and measuring area, linear runs, and point counts with CSV export. Runs locally in the browser with no account required (supports imperial US and metric AU/international plans).
+  *Website: [dooza.ai](https://www.dooza.ai/free-takeoff-tool)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

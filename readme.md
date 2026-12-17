@@ -1328,6 +1328,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   MIT-licensed CLI, ES module, and browser tool for Australian construction tender estimating, covering 10% GST and retention calculations, supplier price-drift checks, and ATO Modulus-89 ABN validation.
   *Website: [theaiconsultancy.com.au](https://theaiconsultancy.com.au/construction-trades-ai-quoting-benchmark-australia/) · GitHub: [jeremy665/au-construction-ai-estimator](https://github.com/jeremy665/au-construction-ai-estimator)*
 
+- **Zumen (Drawing Measure)**
+  Measure lengths, floor areas and wall areas at real scale from PDF or image drawings by entering one known dimension, with a loupe, Apple Pencil support and paper-drawing scanning, and without sending drawings off the device. The web version is free with no sign-up or uploads, the iOS/iPadOS/macOS app is free with a one-time Pro purchase, and the Windows version is a paid one-time purchase.
+  *Website: [d1v1b.com](https://d1v1b.com/en/zumen)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

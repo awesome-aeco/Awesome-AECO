@@ -1214,6 +1214,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source (MIT) web-based 4D BIM schedule visualization demo built on Zea Engine that links construction schedule activities to building model components over time.
   *GitHub: [ZeaInc/4d-schedule-viewer](https://github.com/ZeaInc/4d-schedule-viewer)*
 
+- **xerlint**
+  Zero-dependency Go CLI, GitHub Action, and MCP server for validating Primavera P6 `.xer` construction schedules offline with DCMA 14-point checks, schedule diffing, and PII redaction.
+  *GitHub: [dnoe/xerlint](https://github.com/dnoe/xerlint)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

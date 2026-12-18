@@ -1008,6 +1008,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   .NET 8 Model Context Protocol server exposing 2D CAD/BIM drawing tools based on Czech ČSN 01 3420 and ČSN 01 3406 standards for Allplan Engineering 2018 via PythonParts IPC, with a DXF fallback.
   *GitHub: [salviadivinorum/AllplanMcpServer](https://github.com/salviadivinorum/AllplanMcpServer)*
 
+- **Klarviz**
+  AI-powered before/after visualization for trade professionals. Upload a photo of a space, describe the planned change, and get a photorealistic rendering for client presentations.
+  *Website: [klarviz.app](https://klarviz.app)*
+
 ## Digital Twins
 
 - **iTwin.js**

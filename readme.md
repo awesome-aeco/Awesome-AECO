@@ -390,6 +390,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Pinup Preflight checks architectural PDFs for incorrect sheet sizes, small labels, low-resolution images and fonts that aren’t embedded. It compares two exports in your browser so you can see which sheets still need review before printing.
   *Website: [skygao01.github.io](https://skygao01.github.io/pinup-preflight/Pinup-Preflight.html) · GitHub: [SkyGao01/pinup-preflight](https://github.com/SkyGao01/pinup-preflight)*
 
+- **Struda**
+  Free browser viewer and converter for SketchUp (.skp), IFC, DXF, STEP, Rhino 3DM and mesh files that opens them on the device without uploading, shows sizes, tags and materials, and measures with a tape tool, so models can be checked without installing CAD software. Models can be saved as SketchUp 2021+, STL, 3MF, OBJ, GLB, FBX or DAE; AI rendering is an optional paid extra.
+  *Website: [struda.app](https://struda.app/)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

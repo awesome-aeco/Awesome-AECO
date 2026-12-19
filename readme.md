@@ -1388,6 +1388,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free client-side browser PDF quantity takeoff tool for calibrating blueprint scales and measuring area, linear runs, and point counts with CSV export. Runs locally in the browser with no account required (supports imperial US and metric AU/international plans).
   *Website: [dooza.ai](https://www.dooza.ai/free-takeoff-tool)*
 
+- **Construction Calculator Online**
+  A free collection of browser-based construction calculators for estimating concrete volume, room area, and perimeter from project measurements.
+  *Website: [constructioncalculatoronline.com](https://constructioncalculatoronline.com/)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

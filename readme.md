@@ -1400,6 +1400,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Browser calculator for electrical contractors and estimators that turns a takeoff into a bid price from labor hours, rate, material, equipment, overhead and profit, showing markup and margin side by side without sign-up or email.
   *Website: [bidbacker.com](https://bidbacker.com/electrical-bid-calculator)*
 
+- **BuildRoost Roof Area & Material Calculator**
+  Free browser calculator that converts a horizontal footprint and roof pitch into sloped area, or accepts an already measured roof area, and applies waste allowance and package coverage to estimate roofing squares and whole packages without an account.
+  *Website: [buildroost.com](https://buildroost.com/tools#roof-material-calculator)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

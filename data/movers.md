@@ -1,19 +1,25 @@
 # Awesome AECO — Weekly Movers & Shakers
 
-*Generated: `2026-12-19T14:30:45Z` · Entries: **353** · GitHub Repos: **304** · Categories: **16***
+*Generated: `2026-12-19T14:33:58Z` · Entries: **354** · GitHub Repos: **305** · Categories: **16***
 
-## Fastest-Growing Repositories
+## Baseline Snapshot — Top Starred Repositories
 
-1. **[FreeCAD](https://github.com/FreeCAD/FreeCAD)** (`+1` stars → `36,711` total) — *CAD (Computer-Aided Design)* · C++ · LGPL-2.1
-   Free, open-source parametric 3D CAD modeler with a modular architecture. Includes an Arch Workbench for BIM and supports exporting to IFC, DWG, and STEP.
-2. **[LibreDWG](https://github.com/LibreDWG/libredwg)** (`+1` stars → `1,732` total) — *CAD (Computer-Aided Design)* · C · GPL-3.0
-   GNU C library for reading and writing the DWG file format used by AutoCAD.
-3. **[CloudCompare](https://github.com/CloudCompare/CloudCompare)** (`+1` stars → `4,948` total) — *GIS & Mapping* · C++ · —
-   3D point cloud and mesh processing software used for comparing and analyzing laser-scan survey data.
+*Star-velocity deltas will appear automatically on the next weekly run.*
+
+1. **[Home Assistant](https://github.com/home-assistant/core)** (`93,012` stars) — *IoT & Smart Buildings* · Python · Apache-2.0
+2. **[FreeCAD](https://github.com/FreeCAD/FreeCAD)** (`36,711` stars) — *CAD (Computer-Aided Design)* · C++ · LGPL-2.1
+3. **[Pascal Editor](https://github.com/pascalorg/editor)** (`26,380` stars) — *CAD (Computer-Aided Design)* · TypeScript · MIT
+4. **[ThingsBoard](https://github.com/thingsboard/thingsboard)** (`22,807` stars) — *IoT & Smart Buildings* · Java · —
+5. **[OpenProject](https://github.com/opf/openproject)** (`18,434` stars) — *Project Management & Scheduling* · Ruby · GPL-3.0
+6. **[PlayCanvas](https://github.com/playcanvas/engine)** (`17,533` stars) — *Digital Twins* · JavaScript · MIT
+7. **[CesiumJS](https://github.com/CesiumGS/cesium)** (`16,072` stars) — *GIS & Mapping* · JavaScript · Apache-2.0
+8. **[QGIS](https://github.com/qgis/QGIS)** (`15,022` stars) — *GIS & Mapping* · C++ · GPL-2.0
+9. **[OpenLayers](https://github.com/openlayers/openlayers)** (`12,710` stars) — *GIS & Mapping* · JavaScript · BSD-2-Clause
+10. **[OpenSCAD](https://github.com/openscad/openscad)** (`10,940` stars) — *CAD (Computer-Aided Design)* · C++ · —
 
 ## Newly Added Entries
 
-- **[BuildRoost Roof Area & Material Calculator](https://buildroost.com/tools#roof-material-calculator)** (*Cost Estimation & Quantity Takeoff*): Free browser calculator that converts a horizontal footprint and roof pitch into sloped area, or accepts an already measured roof area, and applies waste allowance and package coverage to estimate roofing squares and whole packages without an account.
+- **[ecverify](https://github.com/arbersofta2-debug/ecverify)** (*Simulation & Analysis*): Python library and CLI for clause-cited Eurocode structural and geotechnical verification (EN 1990, 1992, 1993, 1995, 1997, 1998) with National Annex presets and HTML/SVG calculation reports.
 
 ## GitHub API Fetch Errors
 

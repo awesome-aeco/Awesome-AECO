@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W51",
- "generated_at": "2026-12-19T14:30:45Z",
+ "generated_at": "2026-12-19T14:33:58Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -679,6 +679,12 @@
    "name": "Eclipse VOLTTRON",
    "category": "IoT & Smart Buildings",
    "stars": 504,
+   "archived": false
+  },
+  "ecverify": {
+   "name": "ecverify",
+   "category": "Simulation & Analysis",
+   "stars": 3,
    "archived": false
   },
   "edgex-foundry": {

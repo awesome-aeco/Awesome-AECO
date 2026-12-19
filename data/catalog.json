@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
   "tool_schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
-  "generated_at": "2026-12-19T14:30:45Z",
+  "generated_at": "2026-12-19T14:33:58Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 353,
+    "total_entries": 354,
     "categories": 16,
-    "github_repos": 304,
-    "enriched_repos": 303,
+    "github_repos": 305,
+    "enriched_repos": 304,
     "archived_repos": 0,
     "profiled_entries": 9,
     "fetch_errors": 1
@@ -2598,8 +2598,8 @@
         "homepage": "https://www.freecad.org",
         "license_url": "https://github.com/FreeCAD/FreeCAD/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 36710,
-        "stars_delta": 1
+        "stars_prev": 36711,
+        "stars_delta": 0
       },
       "license": "LGPL-2.1",
       "license_spdx": "LGPL-2.1",
@@ -2733,7 +2733,7 @@
           "cad"
         ],
         "archived": false,
-        "pushed_at": "2026-12-19T00:35:44Z",
+        "pushed_at": "2026-12-19T14:33:17Z",
         "default_branch": "main",
         "homepage": "https://brlcad.org",
         "license_url": "https://github.com/BRL-CAD/brlcad/blob/main/COPYING",
@@ -2908,7 +2908,7 @@
         "full_name": "ChanMeng666/archlang",
         "stars": 446,
         "forks": 42,
-        "open_issues": 13,
+        "open_issues": 14,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -2934,7 +2934,7 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2026-12-19T14:30:10Z",
+        "pushed_at": "2026-12-19T14:31:57Z",
         "default_branch": "main",
         "homepage": "https://archlang.uk/",
         "license_url": "https://github.com/ChanMeng666/archlang/blob/main/LICENSE",
@@ -3259,8 +3259,8 @@
         "homepage": "https://savannah.gnu.org/projects/libredwg/",
         "license_url": "https://github.com/LibreDWG/libredwg/blob/master/COPYING",
         "error": null,
-        "stars_prev": 1731,
-        "stars_delta": 1
+        "stars_prev": 1732,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -7548,6 +7548,61 @@
       "license_source": "github",
       "profile": null,
       "is_new": false
+    },
+    {
+      "id": "ecverify",
+      "name": "ecverify",
+      "category": "Simulation & Analysis",
+      "description": "Python library and CLI for clause-cited Eurocode structural and geotechnical verification (EN 1990, 1992, 1993, 1995, 1997, 1998) with National Annex presets and HTML/SVG calculation reports.",
+      "website": null,
+      "github_url": "https://github.com/arbersofta2-debug/ecverify",
+      "github_repo": "arbersofta2-debug/ecverify",
+      "github_subpath": null,
+      "tags": [
+        "FEA/Structural",
+        "BIM"
+      ],
+      "github": {
+        "full_name": "arbersofta2-debug/ecverify",
+        "stars": 3,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "MIT",
+        "topics": [
+          "aec",
+          "bim",
+          "civil-engineering",
+          "en1992",
+          "en1993-1-8",
+          "eurocode",
+          "eurocode2",
+          "eurocode7",
+          "eurocodes",
+          "geotechnical-engineering",
+          "pypi",
+          "python",
+          "reinforced-concrete",
+          "steel-design",
+          "structural-analysis",
+          "structural-engineering"
+        ],
+        "archived": false,
+        "pushed_at": "2026-12-19T10:58:18Z",
+        "default_branch": "main",
+        "homepage": "https://arbersofta2-debug.github.io/ecverify/",
+        "license_url": "https://github.com/arbersofta2-debug/ecverify/blob/main/LICENSE",
+        "error": null,
+        "stars_prev": null,
+        "stars_delta": null
+      },
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_url": "https://github.com/arbersofta2-debug/ecverify/blob/main/LICENSE",
+      "license_note": null,
+      "license_source": "github",
+      "profile": null,
+      "is_new": true
     },
     {
       "id": "calc",
@@ -11849,7 +11904,7 @@
         "full_name": "OSGeo/gdal",
         "stars": 6219,
         "forks": 3019,
-        "open_issues": 590,
+        "open_issues": 591,
         "language": "C++",
         "license": null,
         "topics": [
@@ -11996,8 +12051,8 @@
         "homepage": "https://cloudcompare.org",
         "license_url": "https://github.com/CloudCompare/CloudCompare/blob/master/license.txt",
         "error": null,
-        "stars_prev": 4947,
-        "stars_delta": 1
+        "stars_prev": 4948,
+        "stars_delta": 0
       },
       "license": "GPL-2.0-or-later",
       "license_spdx": "GPL-2.0-or-later",
@@ -15002,7 +15057,7 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "buildingsmart-certification-datasets",

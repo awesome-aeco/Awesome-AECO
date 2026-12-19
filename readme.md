@@ -782,6 +782,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source viewer for comparing signed design revisions in a browser, including a facade example with six and nine bays across the same 18 m span. A Windows beta for Rhino 8 and Grasshopper captures geometry and parameter values for local review.
   *Website: [tomeido.github.io](https://tomeido.github.io/mantis-cad/) · GitHub: [tomeido/mantis-cad](https://github.com/tomeido/mantis-cad)*
 
+- **Grasshopper Site Ranker**
+  Grasshopper definition for Rhino 8 on Windows that generates and ranks housing layouts by unit count, sampled sunlight and views. Selecting a rank updates the Rhino massing preview.
+  *Website: [tjwnsdhfz.github.io/grasshopper-site-ranker](https://tjwnsdhfz.github.io/grasshopper-site-ranker/) · GitHub: [tjwnsdhfz/grasshopper-site-ranker](https://github.com/tjwnsdhfz/grasshopper-site-ranker)*
+
 ## IoT & Smart Buildings
 
 - **Home Assistant**

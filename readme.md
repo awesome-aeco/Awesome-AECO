@@ -1396,6 +1396,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Offline browser tool for estimating material quantities and preparing bar bending schedules from site measurements. Exports bills of quantities with editable Indian rupee rates to Excel.
   *Website: [homeauraconstruction.github.io](https://homeauraconstruction.github.io/civilcalc-india/) · GitHub: [homeauraconstruction/civilcalc-india](https://github.com/homeauraconstruction/civilcalc-india)*
 
+- **Bidbacker Electrical Bid Calculator**
+  Browser calculator for electrical contractors and estimators that turns a takeoff into a bid price from labor hours, rate, material, equipment, overhead and profit, showing markup and margin side by side without sign-up or email.
+  *Website: [bidbacker.com](https://bidbacker.com/electrical-bid-calculator)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

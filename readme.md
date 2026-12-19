@@ -394,6 +394,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser viewer and converter for SketchUp (.skp), IFC, DXF, STEP, Rhino 3DM and mesh files that opens them on the device without uploading, shows sizes, tags and materials, and measures with a tape tool, so models can be checked without installing CAD software. Models can be saved as SketchUp 2021+, STL, 3MF, OBJ, GLB, FBX or DAE; AI rendering is an optional paid extra.
   *Website: [struda.app](https://struda.app/)*
 
+- **DatumGuard**
+  Reopens generated DXF floor plans to check wall connections, room areas and dimensions against design requirements. A browser example compares a 300 mm gap with a closed perimeter.
+  *Website: [datumguard-tjwnsdhfz.vercel.app](https://datumguard-tjwnsdhfz.vercel.app/try) · GitHub: [tjwnsdhfz/datumguard](https://github.com/tjwnsdhfz/datumguard)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

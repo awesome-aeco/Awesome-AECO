@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W51",
- "generated_at": "2026-12-19T14:26:30Z",
+ "generated_at": "2026-12-19T14:30:45Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -381,6 +381,12 @@
    "stars": 201,
    "archived": false
   },
+  "buildroost-roof-area-material-calculator": {
+   "name": "BuildRoost Roof Area & Material Calculator",
+   "category": "Cost Estimation & Quantity Takeoff",
+   "stars": null,
+   "archived": false
+  },
   "cad-add-in-manager": {
    "name": "Cad Add-in Manager",
    "category": "Revit Plugins & Extensions",
@@ -462,7 +468,7 @@
   "cloudcompare": {
    "name": "CloudCompare",
    "category": "GIS & Mapping",
-   "stars": 4947,
+   "stars": 4948,
    "archived": false
   },
   "code-aster": {
@@ -774,7 +780,7 @@
   "freecad": {
    "name": "FreeCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 36710,
+   "stars": 36711,
    "archived": false
   },
   "freecad-ai": {
@@ -1170,7 +1176,7 @@
   "libredwg": {
    "name": "LibreDWG",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 1731,
+   "stars": 1732,
    "archived": false
   },
   "libreplan": {

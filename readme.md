@@ -508,6 +508,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Package of MEP components and Dynamo nodes for Revit covering pipes, ducts, fittings, valves and electrical equipment, aimed at automating MEP design and calculation.
   *GitHub: [chuongmep/OpenMEP](https://github.com/chuongmep/OpenMEP)*
 
+- **BIMproxy**
+  Open-source (Apache-2.0) MCP server and add-in for Autodesk Revit 2024 to 2027 that lets Claude and other AI assistants read, model and document the open model. Anonymization is on by default and every write is verified and undoable.
+  *Website: [bimproxy.com](https://bimproxy.com/) · GitHub: [bimproxy/bimproxy-mcp](https://github.com/bimproxy/bimproxy-mcp)*
+
 ## Simulation & Analysis
 
 - **EnergyPlus**

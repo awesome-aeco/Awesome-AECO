@@ -694,6 +694,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Web service, API and MCP server that generates EnergyPlus weather files (EPW, DDY, STAT) and ASHRAE design conditions for any coordinates: actual years from 1990, typical years and future climate to 2100.
   *Website: [epw.tools](https://epw.tools/) · GitHub: [carlobianchi89/epwtools-python](https://github.com/carlobianchi89/epwtools-python)*
 
+- **ecverify**
+  Python library and CLI for clause-cited Eurocode structural and geotechnical verification (EN 1990, 1992, 1993, 1995, 1997, 1998) with National Annex presets and HTML/SVG calculation reports.
+  *GitHub: [arbersofta2-debug/ecverify](https://github.com/arbersofta2-debug/ecverify)*
+
 ## Energy & Sustainability
 
 - **Calc**

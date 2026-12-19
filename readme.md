@@ -1012,6 +1012,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Official IfcOpenShell MCP server and Python library (`ifcmcp`) wrapping `IfcQuery` and `IfcEdit` with an in-memory IFC model across tool calls so AI assistants can query and edit IFC files without intermediate file I/O.
   *Website: [docs.ifcopenshell.org](https://docs.ifcopenshell.org/ifcmcp.html) · GitHub: [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell/tree/HEAD/src/ifcmcp)*
 
+- **CalcBasis**
+  Open-source engineering calculation engine and MCP server for AI agents, with 768+ calculations across threaded fasteners, welds, piping, pressure vessels and heat exchangers, structural steel, and loads, with unit checking, applicability checks and standards citations.
+  *Website: [calcbasis.com](https://calcbasis.com) · GitHub: [CalcBasis/calcbasis](https://github.com/CalcBasis/calcbasis)*
+
 ## Digital Twins
 
 - **iTwin.js**

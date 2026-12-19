@@ -1392,6 +1392,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   A free collection of browser-based construction calculators for estimating concrete volume, room area, and perimeter from project measurements.
   *Website: [constructioncalculatoronline.com](https://constructioncalculatoronline.com/)*
 
+- **CivilCalc India**
+  Offline browser tool for estimating material quantities and preparing bar bending schedules from site measurements. Exports bills of quantities with editable Indian rupee rates to Excel.
+  *Website: [homeauraconstruction.github.io](https://homeauraconstruction.github.io/civilcalc-india/) · GitHub: [homeauraconstruction/civilcalc-india](https://github.com/homeauraconstruction/civilcalc-india)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

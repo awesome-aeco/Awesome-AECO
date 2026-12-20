@@ -1,28 +1,29 @@
 # Awesome AECO — Weekly Movers & Shakers
 
-*Generated: `2026-12-20T11:15:09Z` · Entries: **385** · GitHub Repos: **336** · Categories: **17***
+*Generated: `2026-12-20T20:29:43Z` · Entries: **385** · GitHub Repos: **336** · Categories: **17***
 
 ## Fastest-Growing Repositories
 
-1. **[freecad-mcp](https://github.com/neka-nat/freecad-mcp)** (`+3,586` stars → `3,818` total) — *CAD (Computer-Aided Design)* · Python · MIT
+1. **[freecad-mcp](https://github.com/neka-nat/freecad-mcp)** (`+3,591` stars → `3,823` total) — *CAD (Computer-Aided Design)* · Python · MIT
    Model Context Protocol server enabling AI assistants to inspect, create, and automate 3D CAD models in FreeCAD.
-2. **[IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell)** (`+1` stars → `3,091` total) — *BIM (Building Information Modeling)* · C++ · LGPL-3.0
-   Open-source toolkit and geometry engine for BuildingSMART IFC files. Enables reading, writing, and modifying BIM models via a C++ library and Python API.
-3. **[pyRevit](https://github.com/pyrevitlabs/pyRevit)** (`+1` stars → `2,141` total) — *Revit Plugins & Extensions* · Python · GPL-3.0
-   A rapid-development environment for Autodesk Revit. Lets users create custom tools in IronPython or CPython with an extensive API.
-4. **[Bonsai (formerly BlenderBIM)](https://github.com/IfcOpenShell/IfcOpenShell/tree/HEAD/src/bonsai)** (`+1` stars → `3,091` total) — *Parametric & Computational Design* · C++ · LGPL-3.0
-   Blender add-on for BIM workflows, supporting IFC import/export and parametric modeling.
-5. **[IfcMCP (IfcOpenShell)](https://github.com/IfcOpenShell/IfcOpenShell/tree/HEAD/src/ifcmcp)** (`+1` stars → `3,091` total) — *AI & Automation for AECO* · C++ · LGPL-3.0
-   Official IfcOpenShell MCP server and Python library (`ifcmcp`) wrapping `IfcQuery` and `IfcEdit` with an in-memory IFC model across tool calls so AI assistants can query and edit IFC files without intermediate file I/O.
-6. **[OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP)** (`+1` stars → `1,712` total) — *Cost Estimation & Quantity Takeoff* · TypeScript · AGPL-3.0
-   Self-hosted construction ERP with BOQ and cost databases, PDF/CAD/BIM quantity takeoff, estimating, and 4D/5D scheduling.
-
-## Newly Added Entries
-
-- **[BlendLuxCore](https://github.com/LuxCoreRender/BlendLuxCore)** (*ArchViz & Rendering*): Physically based rendering engine integration for Blender supporting spectral light transport, caustics, and architectural visualization workflows.
-- **[Blender MCP](https://github.com/ahujasid/mcp-for-blender)** (*ArchViz & Rendering*): Model Context Protocol server and Blender addon enabling AI assistants to inspect, model, shade, and render 3D scenes in Blender.
-- **[Blender Skills](https://github.com/EL4CTEO/blender-skills)** (*ArchViz & Rendering*): Collection of AI agent skills for Blender modeling, geometry nodes, materials, and rendering workflows across Claude Code, Codex, and Gemini CLI.
-- **[Unreal MCP](https://github.com/ChiR24/Unreal_mcp)** (*ArchViz & Rendering*): Model Context Protocol server and Unreal Editor plugin enabling AI assistants to build, light, and automate scenes in Unreal Engine 5.
+2. **[Blender MCP](https://github.com/ahujasid/mcp-for-blender)** (`+80` stars → `40,290` total) — *ArchViz & Rendering* · Python · GPL-3.0
+   Model Context Protocol server and Blender addon enabling AI assistants to inspect, model, shade, and render 3D scenes in Blender.
+3. **[Pascal Editor](https://github.com/pascalorg/editor)** (`+74` stars → `26,484` total) — *CAD (Computer-Aided Design)* · TypeScript · MIT
+   Open-source, local-first 3D building editor built with React Three Fiber and WebGPU. Runs in the browser or from the CLI, and connects AI agents through MCP.
+4. **[Blender Skills](https://github.com/EL4CTEO/blender-skills)** (`+43` stars → `6,925` total) — *ArchViz & Rendering* · Python · MIT
+   Collection of AI agent skills for Blender modeling, geometry nodes, materials, and rendering workflows across Claude Code, Codex, and Gemini CLI.
+5. **[OpenProject](https://github.com/opf/openproject)** (`+19` stars → `18,484` total) — *Project Management & Scheduling* · Ruby · GPL-3.0
+   Collaborative project management tool with Gantt charts, Agile workflows, and BIM integration.
+6. **[FreeCAD](https://github.com/FreeCAD/FreeCAD)** (`+11` stars → `36,740` total) — *CAD (Computer-Aided Design)* · C++ · LGPL-2.1
+   Free, open-source parametric 3D CAD modeler with a modular architecture. Includes an Arch Workbench for BIM and supports exporting to IFC, DWG, and STEP.
+7. **[Home Assistant](https://github.com/home-assistant/core)** (`+11` stars → `93,042` total) — *IoT & Smart Buildings* · Python · Apache-2.0
+   Platform for smart home automation and IoT device integration with a focus on local control and privacy.
+8. **[build123d](https://github.com/build123d/build123d)** (`+5` stars → `4,207` total) — *Parametric & Computational Design* · Python · Apache-2.0
+   Python B-rep CAD programming library built on Open CASCADE for parametric 2D and 3D modeling using builder contexts and algebraic expressions.
+9. **[ROS 2 (Robot Operating System)](https://github.com/ros2/ros2)** (`+5` stars → `6,515` total) — *Construction Automation & Robotics* · — · —
+   Open-source robotics middleware and toolkit, used in AEC to prototype construction robots and automation equipment.
+10. **[PlayCanvas](https://github.com/playcanvas/engine)** (`+5` stars → `17,547` total) — *Digital Twins* · JavaScript · MIT
+   Open-source WebGL game engine for building interactive 3D visualizations and digital twins.
 
 ## GitHub API Fetch Errors
 

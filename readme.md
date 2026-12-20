@@ -410,6 +410,30 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Local-first architectural presentation panel editor with millimetre-accurate PDF, raster, and PPTX export workflows and rule-based layout diagnostics.
   *Website: [archipanel-studio-mvp.netlify.app](https://archipanel-studio-mvp.netlify.app/) · GitHub: [tjwnsdhfz/archipanel-studio](https://github.com/tjwnsdhfz/archipanel-studio)*
 
+- **dxf-json**
+  JavaScript and TypeScript DXF parser that converts AutoCAD DXF files into structured JSON objects.
+  *GitHub: [dotoritos-kim/dxf-json](https://github.com/dotoritos-kim/dxf-json)*
+
+- **dxf-kit**
+  Framework-agnostic browser DXF parser and renderer with drop-in components for React and Vue applications.
+  *GitHub: [arbaev/dxf-kit](https://github.com/arbaev/dxf-kit)*
+
+- **CGAL**
+  Computational Geometry Algorithms Library providing C++ data structures and algorithms for meshes, triangulations, boolean operations, and surface reconstruction.
+  *GitHub: [CGAL/cgal](https://github.com/CGAL/cgal)*
+
+- **Manifold**
+  Open-source geometry library focused on topological robustness and reliable boolean operations on 3D triangle meshes.
+  *GitHub: [elalish/manifold](https://github.com/elalish/manifold)*
+
+- **OpenVDB**
+  Sparse volumetric data structure and C++ library for large-scale 3D spatial grids, point clouds, and mesh conversion.
+  *GitHub: [AcademySoftwareFoundation/openvdb](https://github.com/AcademySoftwareFoundation/openvdb)*
+
+- **freecad-mcp**
+  Model Context Protocol server enabling AI assistants to inspect, create, and automate 3D CAD models in FreeCAD.
+  *GitHub: [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
@@ -810,6 +834,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   16-stage Rhino and Grasshopper definition for housing site planning, density, sunlight, and view tradeoffs, with an interactive browser preview and agent skill.
   *Website: [tjwnsdhfz.github.io](https://tjwnsdhfz.github.io/grasshopper-site-ranker/) · GitHub: [tjwnsdhfz/grasshopper-site-ranker](https://github.com/tjwnsdhfz/grasshopper-site-ranker)*
 
+- **Rhino MCP**
+  Model Context Protocol server for AI-assisted architectural modeling in Rhino 8 across Claude, Codex, Gemini, and local LLM clients.
+  *GitHub: [tanishqbhattad/rhino-mcp](https://github.com/tanishqbhattad/rhino-mcp)*
+
 ## IoT & Smart Buildings
 
 - **Home Assistant**
@@ -903,6 +931,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **FitsTheRoom**
   Bathroom, half-bath, walk-in closet, laundry and reach-in closet layouts generated for an exact room size, drawn to scale and checked against IRC clearances (R307, P2708), with failing layouts shown alongside the fix. Its inch-by-inch bathroom size results are published as a CC0 dataset.
   *Website: [fitstheroom.com](https://fitstheroom.com/)*
+
+- **CADAM**
+  Open-source text-to-CAD web application for generating and iterating on parametric 3D models from natural language prompts.
+  *GitHub: [Adam-CAD/CADAM](https://github.com/Adam-CAD/CADAM)*
 
 ## Construction Automation & Robotics
 
@@ -1075,6 +1107,38 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Scan-to-BIM**
   Open-source codebase for automated Scan-to-BIM reconstruction via point cloud instance segmentation.
   *GitHub: [LTTM/Scan-to-BIM](https://github.com/LTTM/Scan-to-BIM)*
+
+- **Aedifex**
+  Open-source 3D architectural editor with an AI design assistant for building floor plans with walls, doors, windows, and spatial layouts.
+  *GitHub: [TangSY/aedifex](https://github.com/TangSY/aedifex)*
+
+- **Gridline**
+  Portable AI agent skills, subagents, and plugins for architecture and AEC workflows across Claude Code, Codex, and Gemini CLI.
+  *GitHub: [MakeItEzzz555/Gridline](https://github.com/MakeItEzzz555/Gridline)*
+
+- **Blender, Bonsai, IfcOpenShell & Sverchok Claude Skills**
+  Collection of 73 deterministic Claude AI skills for AEC Python development across Blender, Bonsai, IfcOpenShell, and Sverchok.
+  *GitHub: [FreekHeijting/Blender-Bonsai-ifcOpenshell-Sverchok-Claude-Skill-Package](https://github.com/FreekHeijting/Blender-Bonsai-ifcOpenshell-Sverchok-Claude-Skill-Package)*
+
+- **Speckle Claude Skills**
+  Collection of 25 Claude AI skills covering the Speckle Data Platform, object model, GraphQL API, and Python and C# SDKs.
+  *GitHub: [FreekHeijting/Speckle-Claude-Skill-Package](https://github.com/FreekHeijting/Speckle-Claude-Skill-Package)*
+
+- **ThatOpen Claude Skills**
+  Collection of 18 Claude Code skills for building web-based BIM applications with ThatOpen Engine 3.3.x.
+  *GitHub: [FreekHeijting/ThatOpen-Claude-Skill-Package](https://github.com/FreekHeijting/ThatOpen-Claude-Skill-Package)*
+
+- **ArchSight AIOS**
+  Building-industry AI agent skills, workflows, and multi-agent toolkit for BIM, IFC, and RAG.
+  *GitHub: [ArchSightLabs/archsight-aios](https://github.com/ArchSightLabs/archsight-aios)*
+
+- **RoomSmith**
+  Open-source AI interior design agent that turns room photos into scaled floor plans, wall elevations, and renders.
+  *GitHub: [Rumeasiyan/roomsmith](https://github.com/Rumeasiyan/roomsmith)*
+
+- **floorplan-to-3d**
+  Pipeline that segments architectural floor plans with a ResNet-UNet model and extrudes the detected polygons into 3D geometry.
+  *GitHub: [Yytsi/floorplan-to-3d](https://github.com/Yytsi/floorplan-to-3d)*
 
 ## Digital Twins
 

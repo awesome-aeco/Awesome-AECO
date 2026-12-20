@@ -1161,6 +1161,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Pipeline that segments architectural floor plans with a ResNet-UNet model and extrudes the detected polygons into 3D geometry.
   *GitHub: [Yytsi/floorplan-to-3d](https://github.com/Yytsi/floorplan-to-3d)*
 
+- **Construction AI Tools**
+  A searchable directory of 376 AI tools for construction and engineering, organized by category and use case. It helps AECO practitioners discover tools for design, BIM, estimating, scheduling, and site work.
+  *Website: [kkvlove.github.io](https://kkvlove.github.io/sitetoolguide/construction-ai/)*
+
 ## Digital Twins
 
 - **iTwin.js**

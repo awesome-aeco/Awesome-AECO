@@ -563,6 +563,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Collection of AI coding agent skills for Autodesk Revit add-in development workflows.
   *GitHub: [Nice3point/revit-skills](https://github.com/Nice3point/revit-skills)*
 
+- **ISO 19650 Revit Sheet Naming Templates & QA CLI**
+  MIT-licensed ISO 19650-2 Revit sheet naming templates, starter `.xlsx` schedules (Architectural Sheet Index, Door/Window Hardware, MEP Equipment), and a zero-dependency Python Pre-Flight QA CLI validator.
+  *Website: [sheetbridge.berylapps.com](https://sheetbridge.berylapps.com/tools/iso-19650-naming-validator/) · GitHub: [berylapps/iso-19650-revit-naming-templates](https://github.com/berylapps/iso-19650-revit-naming-templates)*
+
 ## Simulation & Analysis
 
 - **EnergyPlus**

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W51",
- "generated_at": "2026-12-20T20:29:43Z",
+ "generated_at": "2026-12-20T20:44:42Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -261,6 +261,12 @@
    "stars": 94,
    "archived": false
   },
+  "bigplanner-partners-facilities-operations-resources": {
+   "name": "BigPlanner Partners Facilities Operations Resources",
+   "category": "Facility & Asset Management",
+   "stars": 0,
+   "archived": false
+  },
   "bim-edit": {
    "name": "BIM-Edit",
    "category": "Sample Models & Datasets",
@@ -360,13 +366,13 @@
   "blender-mcp": {
    "name": "Blender MCP",
    "category": "ArchViz & Rendering",
-   "stars": 40290,
+   "stars": 40291,
    "archived": false
   },
   "blender-skills": {
    "name": "Blender Skills",
    "category": "ArchViz & Rendering",
-   "stars": 6925,
+   "stars": 6926,
    "archived": false
   },
   "blendergis": {
@@ -420,7 +426,7 @@
   "build123d": {
    "name": "build123d",
    "category": "Parametric & Computational Design",
-   "stars": 4207,
+   "stars": 4208,
    "archived": false
   },
   "buildingsmart-certification-datasets": {
@@ -462,7 +468,7 @@
   "cadground": {
    "name": "CADground",
    "category": "AI & Automation for AECO",
-   "stars": 209,
+   "stars": 210,
    "archived": false
   },
   "cadquery": {
@@ -577,6 +583,12 @@
    "name": "Condo",
    "category": "Facility & Asset Management",
    "stars": 440,
+   "archived": false
+  },
+  "construction-ai-tools": {
+   "name": "Construction AI Tools",
+   "category": "AI & Automation for AECO",
+   "stars": null,
    "archived": false
   },
   "construction-calculator-online": {
@@ -882,7 +894,7 @@
   "freecad-ai": {
    "name": "FreeCAD AI",
    "category": "AI & Automation for AECO",
-   "stars": 665,
+   "stars": 666,
    "archived": false
   },
   "freecad-mcp": {
@@ -1239,6 +1251,12 @@
    "stars": 1395,
    "archived": false
   },
+  "iso-19650-revit-sheet-naming-templates-qa-cli": {
+   "name": "ISO 19650 Revit Sheet Naming Templates & QA CLI",
+   "category": "Revit Plugins & Extensions",
+   "stars": 0,
+   "archived": false
+  },
   "itwin-js": {
    "name": "iTwin.js",
    "category": "Digital Twins",
@@ -1590,7 +1608,7 @@
   "openproject": {
    "name": "OpenProject",
    "category": "Project Management & Scheduling",
-   "stars": 18484,
+   "stars": 18485,
    "archived": false
   },
   "openquake-engine": {
@@ -1602,7 +1620,7 @@
   "openscad": {
    "name": "OpenSCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 10945,
+   "stars": 10946,
    "archived": false
   },
   "opensees": {
@@ -1674,7 +1692,7 @@
   "pascal-editor": {
    "name": "Pascal Editor",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 26484,
+   "stars": 26488,
    "archived": false
   },
   "pdal": {
@@ -2007,6 +2025,12 @@
    "stars": 1,
    "archived": false
   },
+  "sam-scheduler": {
+   "name": "SAM Scheduler",
+   "category": "Project Management & Scheduling",
+   "stars": 0,
+   "archived": false
+  },
   "scan-to-bim": {
    "name": "Scan-to-BIM",
    "category": "AI & Automation for AECO",
@@ -2101,6 +2125,12 @@
    "name": "sPrint",
    "category": "Revit Plugins & Extensions",
    "stars": 34,
+   "archived": false
+  },
+  "steelflow-ifc-to-excel": {
+   "name": "SteelFlow IFC to Excel",
+   "category": "Cost Estimation & Quantity Takeoff",
+   "stars": null,
    "archived": false
   },
   "structural-cad-analyzer": {

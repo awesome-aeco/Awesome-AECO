@@ -1401,6 +1401,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Zero-dependency Go CLI, GitHub Action, and MCP server for validating Primavera P6 `.xer` construction schedules offline with DCMA 14-point checks, schedule diffing, and PII redaction.
   *GitHub: [dnoe/xerlint](https://github.com/dnoe/xerlint)*
 
+- **SAM Scheduler**
+  SAM Scheduler opens, edits and saves XER schedule files. Trace the critical path, check float, compare two updates to see which activity moved the finish, and save a new XER.
+  *Website: [samandsain.com](https://samandsain.com/sam-schedule) · GitHub: [SamandSain/sam-scheduler](https://github.com/SamandSain/sam-scheduler)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

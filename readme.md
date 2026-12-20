@@ -1535,6 +1535,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser calculator that converts a horizontal footprint and roof pitch into sloped area, or accepts an already measured roof area, and applies waste allowance and package coverage to estimate roofing squares and whole packages without an account.
   *Website: [buildroost.com](https://buildroost.com/tools#roof-material-calculator)*
 
+- **SteelFlow IFC to Excel**
+  Free browser tool that reads an IFC steel model and exports a list of steel parts to Excel, grouped by profile, grade and length. Weights missing from the file are calculated from the part volume, and the model is not uploaded.
+  *Website: [ultratechai.net](https://ultratechai.net/steelflow/ifc-to-excel/)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

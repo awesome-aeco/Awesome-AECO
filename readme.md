@@ -1173,6 +1173,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   A searchable directory of 376 AI tools for construction and engineering, organized by category and use case. It helps AECO practitioners discover tools for design, BIM, estimating, scheduling, and site work.
   *Website: [kkvlove.github.io](https://kkvlove.github.io/sitetoolguide/construction-ai/)*
 
+- **AWARE**
+  Open-source (Apache-2.0) local-first Rust CLI and agentic workflow framework that wraps AECO software APIs and desktop sidecars into composable plain-text `.app` and `.flo` workflows for terminal AI agents.
+  *Website: [aware-aeco.com](https://aware-aeco.com/) · GitHub: [aware-aeco/aware](https://github.com/aware-aeco/aware)*
+
 ## Digital Twins
 
 - **iTwin.js**

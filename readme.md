@@ -1447,6 +1447,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   SAM Scheduler opens, edits and saves XER schedule files. Trace the critical path, check float, compare two updates to see which activity moved the finish, and save a new XER.
   *Website: [samandsain.com](https://samandsain.com/sam-schedule) · GitHub: [SamandSain/sam-scheduler](https://github.com/SamandSain/sam-scheduler)*
 
+- **Equipment Availability Calculator**
+  Free browser calculator that checks a construction equipment request against one booking and one maintenance hold over 14 days. It shows the first available dates and flags when the daily totals could hide a machine swap.
+  *Website: [recruiting-workload-planner-rony.distractedhero.chatgpt.site](https://recruiting-workload-planner-rony.distractedhero.chatgpt.site/equipment-availability-calculator)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W51",
- "generated_at": "2026-12-20T21:12:38Z",
+ "generated_at": "2026-12-20T21:29:56Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -372,7 +372,7 @@
   "blender-mcp": {
    "name": "Blender MCP",
    "category": "ArchViz & Rendering",
-   "stars": 40294,
+   "stars": 40295,
    "archived": false
   },
   "blender-skills": {
@@ -894,7 +894,7 @@
   "freecad": {
    "name": "FreeCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 36740,
+   "stars": 36741,
    "archived": false
   },
   "freecad-ai": {
@@ -1056,7 +1056,7 @@
   "home-assistant": {
    "name": "Home Assistant",
    "category": "IoT & Smart Buildings",
-   "stars": 93042,
+   "stars": 93043,
    "archived": false
   },
   "honeybee-energy": {
@@ -1698,7 +1698,7 @@
   "pascal-editor": {
    "name": "Pascal Editor",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 26492,
+   "stars": 26493,
    "archived": false
   },
   "pdal": {
@@ -1848,7 +1848,7 @@
   "qgis": {
    "name": "QGIS",
    "category": "GIS & Mapping",
-   "stars": 15025,
+   "stars": 15026,
    "archived": false
   },
   "qgis-mcp": {

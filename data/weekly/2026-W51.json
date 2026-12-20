@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W51",
- "generated_at": "2026-12-20T10:56:16Z",
+ "generated_at": "2026-12-20T11:01:10Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -73,6 +73,12 @@
    "name": "aecxonomy",
    "category": "BIM (Building Information Modeling)",
    "stars": 1,
+   "archived": false
+  },
+  "aedifex": {
+   "name": "Aedifex",
+   "category": "AI & Automation for AECO",
+   "stars": 110,
    "archived": false
   },
   "aequilibrae": {
@@ -151,6 +157,12 @@
    "name": "ArchLang",
    "category": "CAD (Computer-Aided Design)",
    "stars": 453,
+   "archived": false
+  },
+  "archsight-aios": {
+   "name": "ArchSight AIOS",
+   "category": "AI & Automation for AECO",
+   "stars": 38,
    "archived": false
   },
   "atlas-cmms": {
@@ -339,6 +351,12 @@
    "stars": 203,
    "archived": false
   },
+  "blender-bonsai-ifcopenshell-sverchok-claude-skills": {
+   "name": "Blender, Bonsai, IfcOpenShell & Sverchok Claude Skills",
+   "category": "AI & Automation for AECO",
+   "stars": 49,
+   "archived": false
+  },
   "blendergis": {
    "name": "BlenderGIS",
    "category": "GIS & Mapping",
@@ -417,6 +435,12 @@
    "stars": 588,
    "archived": false
   },
+  "cadam": {
+   "name": "CADAM",
+   "category": "Generative Design",
+   "stars": 5531,
+   "archived": false
+  },
   "cadground": {
    "name": "CADground",
    "category": "AI & Automation for AECO",
@@ -451,6 +475,12 @@
    "name": "CesiumJS",
    "category": "GIS & Mapping",
    "stars": 16097,
+   "archived": false
+  },
+  "cgal": {
+   "name": "CGAL",
+   "category": "CAD (Computer-Aided Design)",
+   "stars": 6168,
    "archived": false
   },
   "cityjson": {
@@ -663,6 +693,18 @@
    "stars": 22,
    "archived": false
   },
+  "dxf-json": {
+   "name": "dxf-json",
+   "category": "CAD (Computer-Aided Design)",
+   "stars": 135,
+   "archived": false
+  },
+  "dxf-kit": {
+   "name": "dxf-kit",
+   "category": "CAD (Computer-Aided Design)",
+   "stars": 53,
+   "archived": false
+  },
   "dxf-parser": {
    "name": "dxf-parser",
    "category": "CAD (Computer-Aided Design)",
@@ -795,6 +837,12 @@
    "stars": null,
    "archived": false
   },
+  "floorplan-to-3d": {
+   "name": "floorplan-to-3d",
+   "category": "AI & Automation for AECO",
+   "stars": 49,
+   "archived": false
+  },
   "flopy": {
    "name": "FloPy",
    "category": "Simulation & Analysis",
@@ -804,7 +852,7 @@
   "fluidcad": {
    "name": "FluidCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 822,
+   "stars": 823,
    "archived": false
   },
   "freecad": {
@@ -937,6 +985,12 @@
    "name": "Grasshopper Site Ranker",
    "category": "Parametric & Computational Design",
    "stars": 1,
+   "archived": false
+  },
+  "gridline": {
+   "name": "Gridline",
+   "category": "AI & Automation for AECO",
+   "stars": 57,
    "archived": false
   },
   "groundhog": {
@@ -1243,6 +1297,12 @@
    "name": "mago 3DTiler",
    "category": "GIS & Mapping",
    "stars": 389,
+   "archived": false
+  },
+  "manifold": {
+   "name": "Manifold",
+   "category": "CAD (Computer-Aided Design)",
+   "stars": 2517,
    "archived": false
   },
   "mantiscad-review": {
@@ -1563,6 +1623,12 @@
    "stars": 1190,
    "archived": false
   },
+  "openvdb": {
+   "name": "OpenVDB",
+   "category": "CAD (Computer-Aided Design)",
+   "stars": 3600,
+   "archived": false
+  },
   "osgearth": {
    "name": "osgEarth",
    "category": "GIS & Mapping",
@@ -1851,6 +1917,12 @@
    "stars": 352,
    "archived": false
   },
+  "rhino-mcp": {
+   "name": "Rhino MCP",
+   "category": "Parametric & Computational Design",
+   "stars": 42,
+   "archived": false
+  },
   "rhino3dm": {
    "name": "rhino3dm",
    "category": "CAD (Computer-Aided Design)",
@@ -1873,6 +1945,12 @@
    "name": "Room Meadow",
    "category": "CAD (Computer-Aided Design)",
    "stars": null,
+   "archived": false
+  },
+  "roomsmith": {
+   "name": "RoomSmith",
+   "category": "AI & Automation for AECO",
+   "stars": 51,
    "archived": false
   },
   "ros-2-robot-operating-system": {
@@ -1977,6 +2055,12 @@
    "stars": 870,
    "archived": false
   },
+  "speckle-claude-skills": {
+   "name": "Speckle Claude Skills",
+   "category": "AI & Automation for AECO",
+   "stars": 20,
+   "archived": false
+  },
   "speckle-mcp": {
    "name": "Speckle MCP",
    "category": "AI & Automation for AECO",
@@ -2059,6 +2143,12 @@
    "name": "That Open UI Components",
    "category": "BIM (Building Information Modeling)",
    "stars": 63,
+   "archived": false
+  },
+  "thatopen-claude-skills": {
+   "name": "ThatOpen Claude Skills",
+   "category": "AI & Automation for AECO",
+   "stars": 19,
    "archived": false
   },
   "thepricechart-bls-ppi-state-dot-crosswalk": {

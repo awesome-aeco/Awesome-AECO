@@ -1,43 +1,31 @@
 # Awesome AECO — Weekly Movers & Shakers
 
-*Generated: `2026-12-20T10:56:16Z` · Entries: **365** · GitHub Repos: **316** · Categories: **16***
+*Generated: `2026-12-20T11:01:10Z` · Entries: **381** · GitHub Repos: **332** · Categories: **16***
 
 ## Fastest-Growing Repositories
 
-1. **[OpenProject](https://github.com/opf/openproject)** (`+31` stars → `18,465` total) — *Project Management & Scheduling* · Ruby · GPL-3.0
-   Collaborative project management tool with Gantt charts, Agile workflows, and BIM integration.
-2. **[Pascal Editor](https://github.com/pascalorg/editor)** (`+30` stars → `26,410` total) — *CAD (Computer-Aided Design)* · TypeScript · MIT
-   Open-source, local-first 3D building editor built with React Three Fiber and WebGPU. Runs in the browser or from the CLI, and connects AI agents through MCP.
-3. **[CesiumJS](https://github.com/CesiumGS/cesium)** (`+25` stars → `16,097` total) — *GIS & Mapping* · JavaScript · Apache-2.0
-   JavaScript library for 3D globes and map visualization, capable of streaming BIM data in a geospatial context.
-4. **[Home Assistant](https://github.com/home-assistant/core)** (`+19` stars → `93,031` total) — *IoT & Smart Buildings* · Python · Apache-2.0
-   Platform for smart home automation and IoT device integration with a focus on local control and privacy.
-5. **[FreeCAD](https://github.com/FreeCAD/FreeCAD)** (`+18` stars → `36,729` total) — *CAD (Computer-Aided Design)* · C++ · LGPL-2.1
-   Free, open-source parametric 3D CAD modeler with a modular architecture. Includes an Arch Workbench for BIM and supports exporting to IFC, DWG, and STEP.
-6. **[PlayCanvas](https://github.com/playcanvas/engine)** (`+9` stars → `17,542` total) — *Digital Twins* · JavaScript · MIT
-   Open-source WebGL game engine for building interactive 3D visualizations and digital twins.
-7. **[BlenderGIS](https://github.com/domlysz/BlenderGIS)** (`+9` stars → `9,898` total) — *GIS & Mapping* · Python · GPL-3.0
-   Blender addon to make the bridge between Blender's 3D data and 2D geographic data.
-8. **[OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP)** (`+8` stars → `1,711` total) — *Cost Estimation & Quantity Takeoff* · TypeScript · AGPL-3.0
-   Self-hosted construction ERP with BOQ and cost databases, PDF/CAD/BIM quantity takeoff, estimating, and 4D/5D scheduling.
-9. **[LibreCAD](https://github.com/LibreCAD/LibreCAD)** (`+7` stars → `6,727` total) — *CAD (Computer-Aided Design)* · C++ · —
-   Open-source 2D CAD drawing tool based on QCAD's community edition. Provides a cross-platform GUI for drafting with DXF/DWG support.
-10. **[ArchLang](https://github.com/ChanMeng666/archlang)** (`+7` stars → `453` total) — *CAD (Computer-Aided Design)* · TypeScript · MIT
-   Open-source (MIT) DSL for floor plans that compiles `.arch` source to SVG, DXF and PDF with linting and geometric validation, and reads a plan back as rooms, areas, adjacency and an access graph without rendering an image.
+1. **[freecad-mcp](https://github.com/neka-nat/freecad-mcp)** (`+3,586` stars → `3,818` total) — *CAD (Computer-Aided Design)* · Python · MIT
+   Model Context Protocol server enabling AI assistants to inspect, create, and automate 3D CAD models in FreeCAD.
+2. **[FluidCAD](https://github.com/Fluid-CAD/FluidCAD)** (`+1` stars → `823` total) — *CAD (Computer-Aided Design)* · TypeScript · MIT
+   Open-source parametric B-Rep CAD modeling application combining visual and code-driven workflows on OpenCascade.
 
 ## Newly Added Entries
 
-- **[libdxfrw](https://github.com/LibreCAD/libdxfrw)** (*CAD (Computer-Aided Design)*): Open-source C++ library for reading and writing DXF and DWG files, developed by LibreCAD contributors for reuse across CAD applications.
-- **[three-dxf](https://github.com/gdsestimating/three-dxf)** (*CAD (Computer-Aided Design)*): Browser-based DXF viewer built on Three.js for rendering 2D and 3D CAD drawings on the web.
-- **[ArchiPanel Studio](https://github.com/tjwnsdhfz/archipanel-studio)** (*CAD (Computer-Aided Design)*): Local-first architectural presentation panel editor with millimetre-accurate PDF, raster, and PPTX export workflows and rule-based layout diagnostics.
-- **[Revit Skills](https://github.com/Nice3point/revit-skills)** (*Revit Plugins & Extensions*): Collection of AI coding agent skills for Autodesk Revit add-in development workflows.
-- **[EnergyPlus MCP](https://github.com/LBNL-ETA/EnergyPlus-MCP)** (*Energy & Sustainability*): Open-source Model Context Protocol server from LBNL enabling AI assistants and applications to interact programmatically with EnergyPlus building energy simulations.
-- **[build123d](https://github.com/build123d/build123d)** (*Parametric & Computational Design*): Python B-rep CAD programming library built on Open CASCADE for parametric 2D and 3D modeling using builder contexts and algebraic expressions.
-- **[Grasshopper Site Ranker](https://github.com/tjwnsdhfz/grasshopper-site-ranker)** (*Parametric & Computational Design*): 16-stage Rhino and Grasshopper definition for housing site planning, density, sunlight, and view tradeoffs, with an interactive browser preview and agent skill.
-- **[AutoCAD MCP](https://github.com/U-C4N/Autocad-MCP)** (*AI & Automation for AECO*): Model Context Protocol server for AutoCAD providing over 240 tools to draw, edit, and read DWG and DXF drawings via live COM automation or headless `ezdxf`.
-- **[Tapir Archicad MCP](https://github.com/SzamosiMate/tapir-archicad-MCP)** (*AI & Automation for AECO*): Model Context Protocol server exposing Archicad Tapir commands to AI assistants through autogenerated tools.
-- **[NavisCoord MCP](https://github.com/HorizunGroup/naviscoord-mcp)** (*AI & Automation for AECO*): Open-source Model Context Protocol server for Autodesk Navisworks Manage 2024 to 2026 enabling AI-assisted model coordination queries.
-- **[Scan-to-BIM](https://github.com/LTTM/Scan-to-BIM)** (*AI & Automation for AECO*): Open-source codebase for automated Scan-to-BIM reconstruction via point cloud instance segmentation.
+- **[dxf-json](https://github.com/dotoritos-kim/dxf-json)** (*CAD (Computer-Aided Design)*): JavaScript and TypeScript DXF parser that converts AutoCAD DXF files into structured JSON objects.
+- **[dxf-kit](https://github.com/arbaev/dxf-kit)** (*CAD (Computer-Aided Design)*): Framework-agnostic browser DXF parser and renderer with drop-in components for React and Vue applications.
+- **[CGAL](https://github.com/CGAL/cgal)** (*CAD (Computer-Aided Design)*): Computational Geometry Algorithms Library providing C++ data structures and algorithms for meshes, triangulations, boolean operations, and surface reconstruction.
+- **[Manifold](https://github.com/elalish/manifold)** (*CAD (Computer-Aided Design)*): Open-source geometry library focused on topological robustness and reliable boolean operations on 3D triangle meshes.
+- **[OpenVDB](https://github.com/AcademySoftwareFoundation/openvdb)** (*CAD (Computer-Aided Design)*): Sparse volumetric data structure and C++ library for large-scale 3D spatial grids, point clouds, and mesh conversion.
+- **[Rhino MCP](https://github.com/tanishqbhattad/rhino-mcp)** (*Parametric & Computational Design*): Model Context Protocol server for AI-assisted architectural modeling in Rhino 8 across Claude, Codex, Gemini, and local LLM clients.
+- **[CADAM](https://github.com/Adam-CAD/CADAM)** (*Generative Design*): Open-source text-to-CAD web application for generating and iterating on parametric 3D models from natural language prompts.
+- **[Aedifex](https://github.com/TangSY/aedifex)** (*AI & Automation for AECO*): Open-source 3D architectural editor with an AI design assistant for building floor plans with walls, doors, windows, and spatial layouts.
+- **[Gridline](https://github.com/MakeItEzzz555/Gridline)** (*AI & Automation for AECO*): Portable AI agent skills, subagents, and plugins for architecture and AEC workflows across Claude Code, Codex, and Gemini CLI.
+- **[Blender, Bonsai, IfcOpenShell & Sverchok Claude Skills](https://github.com/FreekHeijting/Blender-Bonsai-ifcOpenshell-Sverchok-Claude-Skill-Package)** (*AI & Automation for AECO*): Collection of 73 deterministic Claude AI skills for AEC Python development across Blender, Bonsai, IfcOpenShell, and Sverchok.
+- **[Speckle Claude Skills](https://github.com/FreekHeijting/Speckle-Claude-Skill-Package)** (*AI & Automation for AECO*): Collection of 25 Claude AI skills covering the Speckle Data Platform, object model, GraphQL API, and Python and C# SDKs.
+- **[ThatOpen Claude Skills](https://github.com/FreekHeijting/ThatOpen-Claude-Skill-Package)** (*AI & Automation for AECO*): Collection of 18 Claude Code skills for building web-based BIM applications with ThatOpen Engine 3.3.x.
+- **[ArchSight AIOS](https://github.com/ArchSightLabs/archsight-aios)** (*AI & Automation for AECO*): Building-industry AI agent skills, workflows, and multi-agent toolkit for BIM, IFC, and RAG.
+- **[RoomSmith](https://github.com/Rumeasiyan/roomsmith)** (*AI & Automation for AECO*): Open-source AI interior design agent that turns room photos into scaled floor plans, wall elevations, and renders.
+- **[floorplan-to-3d](https://github.com/Yytsi/floorplan-to-3d)** (*AI & Automation for AECO*): Pipeline that segments architectural floor plans with a ResNet-UNet model and extrudes the detected polygons into 3D geometry.
 
 ## GitHub API Fetch Errors
 

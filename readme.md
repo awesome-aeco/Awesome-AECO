@@ -7,6 +7,8 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 
 > **Don't reinvent the wheel:** Search the [web directory](https://awesome-aeco.org/awesome/), connect your AI coding agent via MCP (`https://mcp.awesome-aeco.org/mcp` or `npx -y awesome-aeco-mcp`), or install the agent skill (`npx skills add awesome-aeco/Awesome-AECO`) so your agent checks existing AECO libraries before building from scratch.
 >
+> [![MCP Calls](https://mcp.awesome-aeco.org/badge/calls.svg)](https://mcp.awesome-aeco.org/stats) · **385** curated tools across **17** categories · **12,670+** remote MCP calls (`mcp.awesome-aeco.org`) · **1,260+** monthly npm downloads (`awesome-aeco-mcp`)
+>
 > **Built an AECO tool?** [Submit it via the 1-minute form](https://github.com/awesome-aeco/Awesome-AECO/issues/new?template=suggest-resource.yml) (no Git required) or open a PR. Listed tools are automatically indexed in [awesome-aeco.org](https://awesome-aeco.org/awesome/), `catalog.json`, `llms.txt`, and `awesome-aeco-mcp`.
 >
 > **Stay updated:** Subscribe to the [Open AECO Digest newsletter](https://awesomeaeco.substack.com) or [RSS feed](https://awesome-aeco.org/feed.xml), and follow on [LinkedIn](https://www.linkedin.com/company/awesome-aeco), [X](https://x.com/Awesome_AECO), [Bluesky](https://bsky.app/profile/awesome-aeco.org), and [YouTube](https://www.youtube.com/@Awesome-AECO).

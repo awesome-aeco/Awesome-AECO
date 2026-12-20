@@ -24,6 +24,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   - [IoT \& Smart Buildings](#iot--smart-buildings)
   - [Facility \& Asset Management](#facility--asset-management)
   - [Generative Design](#generative-design)
+  - [ArchViz \& Rendering](#archviz--rendering)
   - [Construction Automation \& Robotics](#construction-automation--robotics)
   - [AI \& Automation for AECO](#ai--automation-for-aeco)
   - [Digital Twins](#digital-twins)
@@ -935,6 +936,24 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **CADAM**
   Open-source text-to-CAD web application for generating and iterating on parametric 3D models from natural language prompts.
   *GitHub: [Adam-CAD/CADAM](https://github.com/Adam-CAD/CADAM)*
+
+## ArchViz & Rendering
+
+- **BlendLuxCore**
+  Physically based rendering engine integration for Blender supporting spectral light transport, caustics, and architectural visualization workflows.
+  *GitHub: [LuxCoreRender/BlendLuxCore](https://github.com/LuxCoreRender/BlendLuxCore)*
+
+- **Blender MCP**
+  Model Context Protocol server and Blender addon enabling AI assistants to inspect, model, shade, and render 3D scenes in Blender.
+  *GitHub: [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)*
+
+- **Blender Skills**
+  Collection of AI agent skills for Blender modeling, geometry nodes, materials, and rendering workflows across Claude Code, Codex, and Gemini CLI.
+  *GitHub: [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)*
+
+- **Unreal MCP**
+  Model Context Protocol server and Unreal Editor plugin enabling AI assistants to build, light, and automate scenes in Unreal Engine 5.
+  *GitHub: [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp)*
 
 ## Construction Automation & Robotics
 

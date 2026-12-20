@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W51",
- "generated_at": "2026-12-20T20:44:42Z",
+ "generated_at": "2026-12-20T21:12:38Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -181,6 +181,12 @@
    "name": "AutoCAD MCP",
    "category": "AI & Automation for AECO",
    "stars": 652,
+   "archived": false
+  },
+  "aware": {
+   "name": "AWARE",
+   "category": "AI & Automation for AECO",
+   "stars": 9,
    "archived": false
   },
   "awatif": {
@@ -366,13 +372,13 @@
   "blender-mcp": {
    "name": "Blender MCP",
    "category": "ArchViz & Rendering",
-   "stars": 40291,
+   "stars": 40294,
    "archived": false
   },
   "blender-skills": {
    "name": "Blender Skills",
    "category": "ArchViz & Rendering",
-   "stars": 6926,
+   "stars": 6927,
    "archived": false
   },
   "blendergis": {
@@ -666,7 +672,7 @@
   "ddc-cwicr": {
    "name": "DDC CWICR",
    "category": "Cost Estimation & Quantity Takeoff",
-   "stars": 312,
+   "stars": 313,
    "archived": false
   },
   "ddc-skills-collection-for-ai-coding-assistants": {
@@ -1206,7 +1212,7 @@
   "ifclite": {
    "name": "IFClite",
    "category": "BIM (Building Information Modeling)",
-   "stars": 531,
+   "stars": 532,
    "archived": false
   },
   "ifcmcp": {
@@ -1362,7 +1368,7 @@
   "matter": {
    "name": "Matter",
    "category": "IoT & Smart Buildings",
-   "stars": 9046,
+   "stars": 9047,
    "archived": false
   },
   "mcp-for-primavera-p6": {
@@ -1518,7 +1524,7 @@
   "open-pdf-studio": {
    "name": "Open PDF Studio",
    "category": "Project Management & Scheduling",
-   "stars": 1577,
+   "stars": 1578,
    "archived": false
   },
   "open-rmf-robotics-middleware-framework": {
@@ -1548,7 +1554,7 @@
   "openconstructionerp": {
    "name": "OpenConstructionERP",
    "category": "Cost Estimation & Quantity Takeoff",
-   "stars": 1712,
+   "stars": 1714,
    "archived": false
   },
   "opendronemap": {
@@ -1656,7 +1662,7 @@
   "opentakeoff": {
    "name": "OpenTakeoff",
    "category": "Cost Estimation & Quantity Takeoff",
-   "stars": 1191,
+   "stars": 1192,
    "archived": false
   },
   "openvdb": {
@@ -1692,7 +1698,7 @@
   "pascal-editor": {
    "name": "Pascal Editor",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 26488,
+   "stars": 26492,
    "archived": false
   },
   "pdal": {

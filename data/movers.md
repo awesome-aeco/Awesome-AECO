@@ -1,35 +1,33 @@
 # Awesome AECO — Weekly Movers & Shakers
 
-*Generated: `2026-12-20T20:44:42Z` · Entries: **390** · GitHub Repos: **339** · Categories: **17***
+*Generated: `2026-12-20T21:12:38Z` · Entries: **391** · GitHub Repos: **340** · Categories: **17***
 
 ## Fastest-Growing Repositories
 
 1. **[freecad-mcp](https://github.com/neka-nat/freecad-mcp)** (`+3,591` stars → `3,823` total) — *CAD (Computer-Aided Design)* · Python · MIT
    Model Context Protocol server enabling AI assistants to inspect, create, and automate 3D CAD models in FreeCAD.
-2. **[Pascal Editor](https://github.com/pascalorg/editor)** (`+4` stars → `26,488` total) — *CAD (Computer-Aided Design)* · TypeScript · MIT
+2. **[Pascal Editor](https://github.com/pascalorg/editor)** (`+4` stars → `26,492` total) — *CAD (Computer-Aided Design)* · TypeScript · MIT
    Open-source, local-first 3D building editor built with React Three Fiber and WebGPU. Runs in the browser or from the CLI, and connects AI agents through MCP.
-3. **[OpenSCAD](https://github.com/openscad/openscad)** (`+1` stars → `10,946` total) — *CAD (Computer-Aided Design)* · C++ · —
-   "The Programmer's Solid 3D CAD Modeller." Users create 3D models by writing scripts that define primitives and boolean operations.
-4. **[build123d](https://github.com/build123d/build123d)** (`+1` stars → `4,208` total) — *Parametric & Computational Design* · Python · Apache-2.0
-   Python B-rep CAD programming library built on Open CASCADE for parametric 2D and 3D modeling using builder contexts and algebraic expressions.
-5. **[Blender MCP](https://github.com/ahujasid/mcp-for-blender)** (`+1` stars → `40,291` total) — *ArchViz & Rendering* · Python · GPL-3.0
+3. **[Blender MCP](https://github.com/ahujasid/mcp-for-blender)** (`+3` stars → `40,294` total) — *ArchViz & Rendering* · Python · GPL-3.0
    Model Context Protocol server and Blender addon enabling AI assistants to inspect, model, shade, and render 3D scenes in Blender.
-6. **[Blender Skills](https://github.com/EL4CTEO/blender-skills)** (`+1` stars → `6,926` total) — *ArchViz & Rendering* · Python · MIT
+4. **[OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP)** (`+2` stars → `1,714` total) — *Cost Estimation & Quantity Takeoff* · TypeScript · AGPL-3.0
+   Self-hosted construction ERP with BOQ and cost databases, PDF/CAD/BIM quantity takeoff, estimating, and 4D/5D scheduling.
+5. **[IFClite](https://github.com/LTplus-AG/ifc-lite)** (`+1` stars → `532` total) — *BIM (Building Information Modeling)* · TypeScript · MPL-2.0
+   Open-source toolkit for working with IFC files in the browser, on a server, or in a desktop app. Features a WebGPU 3D viewer, IFC4/IFC4X3 support, BCF collaboration, IDS compliance checking, bSDD lookup, 2D drawing generation, and export to IFC, glTF, CSV, JSON, and Parquet.
+6. **[Matter](https://github.com/project-chip/connectedhomeip)** (`+1` stars → `9,047` total) — *IoT & Smart Buildings* · C++ · Apache-2.0
+   Open-source connectivity standard and reference SDK from the Connectivity Standards Alliance for interoperable smart home and smart building devices over IP.
+7. **[Blender Skills](https://github.com/EL4CTEO/blender-skills)** (`+1` stars → `6,927` total) — *ArchViz & Rendering* · Python · MIT
    Collection of AI agent skills for Blender modeling, geometry nodes, materials, and rendering workflows across Claude Code, Codex, and Gemini CLI.
-7. **[FreeCAD AI](https://github.com/ghbalf/freecad-ai)** (`+1` stars → `666` total) — *AI & Automation for AECO* · Python · LGPL-2.1
-   AI-powered workbench for FreeCAD providing Model Context Protocol integration and agentic 3D CAD modeling workflows.
-8. **[CADground](https://github.com/flatlogic/cadground)** (`+1` stars → `210` total) — *AI & Automation for AECO* · TypeScript · GPL-3.0
-   Open-source 3D agent harness for real-world scans of buildings and infrastructure. Gives AI agents a virtual drone and tools to inspect scans, take measurements and reconstruct editable CAD geometry.
-9. **[OpenProject](https://github.com/opf/openproject)** (`+1` stars → `18,485` total) — *Project Management & Scheduling* · Ruby · GPL-3.0
-   Collaborative project management tool with Gantt charts, Agile workflows, and BIM integration.
+8. **[Open PDF Studio](https://github.com/OpenAEC-Foundation/open-pdf-studio)** (`+1` stars → `1,578` total) — *Project Management & Scheduling* · JavaScript · LGPL-3.0
+   Open-source Rust-backed PDF viewer and editor for construction drawings, featuring markups, calibrated scale measurements, revision comparison, and CAD import across desktop, mobile, and browser.
+9. **[OpenTakeoff](https://github.com/Kentucky-ai/opentakeoff)** (`+1` stars → `1,192` total) — *Cost Estimation & Quantity Takeoff* · Python · AGPL-3.0
+   Open-source PDF takeoff tool for measuring quantities off construction drawings, usable from a browser canvas or driven by AI agents through an MCP server.
+10. **[DDC CWICR](https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR)** (`+1` stars → `313` total) — *Cost Estimation & Quantity Takeoff* · HTML · —
+   Open multilingual construction cost database containing over 55,000 work items and 27,000 resources across 30 regions, structured for 5D BIM cost pipelines and semantic search.
 
 ## Newly Added Entries
 
-- **[ISO 19650 Revit Sheet Naming Templates & QA CLI](https://github.com/berylapps/iso-19650-revit-naming-templates)** (*Revit Plugins & Extensions*): MIT-licensed ISO 19650-2 Revit sheet naming templates, starter `.xlsx` schedules (Architectural Sheet Index, Door/Window Hardware, MEP Equipment), and a zero-dependency Python Pre-Flight QA CLI validator.
-- **[BigPlanner Partners Facilities Operations Resources](https://github.com/0chul/bigplanner)** (*Facility & Asset Management*): Facilities teams can estimate monthly tenant enquiry hours, document maintenance requests and plan a single-building service desk pilot. The collection includes editable workbooks for recording approved answers and handing over open requests between shifts.
-- **[Construction AI Tools](https://kkvlove.github.io/sitetoolguide/construction-ai/)** (*AI & Automation for AECO*): A searchable directory of 376 AI tools for construction and engineering, organized by category and use case. It helps AECO practitioners discover tools for design, BIM, estimating, scheduling, and site work.
-- **[SAM Scheduler](https://github.com/SamandSain/sam-scheduler)** (*Project Management & Scheduling*): SAM Scheduler opens, edits and saves XER schedule files. Trace the critical path, check float, compare two updates to see which activity moved the finish, and save a new XER.
-- **[SteelFlow IFC to Excel](https://ultratechai.net/steelflow/ifc-to-excel/)** (*Cost Estimation & Quantity Takeoff*): Free browser tool that reads an IFC steel model and exports a list of steel parts to Excel, grouped by profile, grade and length. Weights missing from the file are calculated from the part volume, and the model is not uploaded.
+- **[AWARE](https://github.com/aware-aeco/aware)** (*AI & Automation for AECO*): Open-source (Apache-2.0) local-first Rust CLI and agentic workflow framework that wraps AECO software APIs and desktop sidecars into composable plain-text `.app` and `.flo` workflows for terminal AI agents.
 
 ## GitHub API Fetch Errors
 

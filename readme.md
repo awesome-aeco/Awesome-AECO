@@ -1305,6 +1305,30 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source (GPL-3.0) web GIS server for managing geospatial data, publishing web maps and supporting QGIS-based collaborative workflows.
   *Website: [nextgis.com](https://nextgis.com/nextgis-web/) · GitHub: [nextgis/nextgisweb](https://github.com/nextgis/nextgisweb)*
 
+- **City2Graph**
+  Python library that transforms geospatial and urban relations into graphs for Graph Neural Networks and spatial network analysis.
+  *GitHub: [c2g-dev/city2graph](https://github.com/c2g-dev/city2graph)*
+
+- **DEM.Net**
+  Open-source C# Digital Elevation Model library for generating 3D terrain meshes, elevation profiles, and intervisibility reports.
+  *GitHub: [dem-net/DEM.Net](https://github.com/dem-net/DEM.Net)*
+
+- **DroneDB**
+  Open-source software for storing, indexing, and sharing drone photogrammetry, orthophotos, point clouds, and geospatial survey datasets.
+  *GitHub: [DroneDB/DroneDB](https://github.com/DroneDB/DroneDB)*
+
+- **LASzip**
+  Lossless compression library and CLI for LiDAR `.las` and `.laz` point cloud files used across surveying and Scan-to-BIM pipelines.
+  *GitHub: [LASzip/LASzip](https://github.com/LASzip/LASzip)*
+
+- **prepair**
+  TU Delft 3D Geoinformation tool for automatic repair of GIS polygons according to OGC Simple Features and ISO 19107 rules.
+  *GitHub: [tudelft3d/prepair](https://github.com/tudelft3d/prepair)*
+
+- **pprepair**
+  TU Delft 3D Geoinformation tool for validation and automatic repair of planar partitions in 2D/3D city and cadastral models.
+  *GitHub: [tudelft3d/pprepair](https://github.com/tudelft3d/pprepair)*
+
 ## Project Management & Scheduling
 
 - **OpenProject**

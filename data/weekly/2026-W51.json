@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W51",
- "generated_at": "2026-12-20T11:01:10Z",
+ "generated_at": "2026-12-20T11:15:09Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -357,16 +357,34 @@
    "stars": 49,
    "archived": false
   },
+  "blender-mcp": {
+   "name": "Blender MCP",
+   "category": "ArchViz & Rendering",
+   "stars": 40210,
+   "archived": false
+  },
+  "blender-skills": {
+   "name": "Blender Skills",
+   "category": "ArchViz & Rendering",
+   "stars": 6882,
+   "archived": false
+  },
   "blendergis": {
    "name": "BlenderGIS",
    "category": "GIS & Mapping",
    "stars": 9898,
    "archived": false
   },
+  "blendluxcore": {
+   "name": "BlendLuxCore",
+   "category": "ArchViz & Rendering",
+   "stars": 889,
+   "archived": false
+  },
   "bonsai-formerly-blenderbim": {
    "name": "Bonsai (formerly BlenderBIM)",
    "category": "Parametric & Computational Design",
-   "stars": 3090,
+   "stars": 3091,
    "archived": false
   },
   "bowerbird": {
@@ -1188,13 +1206,13 @@
   "ifcmcp-ifcopenshell": {
    "name": "IfcMCP (IfcOpenShell)",
    "category": "AI & Automation for AECO",
-   "stars": 3090,
+   "stars": 3091,
    "archived": false
   },
   "ifcopenshell": {
    "name": "IfcOpenShell",
    "category": "BIM (Building Information Modeling)",
-   "stars": 3090,
+   "stars": 3091,
    "archived": false
   },
   "ifcopenshell-mcp": {
@@ -1512,7 +1530,7 @@
   "openconstructionerp": {
    "name": "OpenConstructionERP",
    "category": "Cost Estimation & Quantity Takeoff",
-   "stars": 1711,
+   "stars": 1712,
    "archived": false
   },
   "opendronemap": {
@@ -1788,7 +1806,7 @@
   "pyrevit": {
    "name": "pyRevit",
    "category": "Revit Plugins & Extensions",
-   "stars": 2140,
+   "stars": 2141,
    "archived": false
   },
   "pyswmm": {
@@ -2179,6 +2197,12 @@
    "name": "UNION MCP BIM Server",
    "category": "AI & Automation for AECO",
    "stars": 0,
+   "archived": false
+  },
+  "unreal-mcp": {
+   "name": "Unreal MCP",
+   "category": "ArchViz & Rendering",
+   "stars": 1114,
    "archived": false
   },
   "urbansim": {

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or reference Awesome AECO, please cite it as below."
+type: dataset
+title: "Awesome AECO: Curated Open-Source Tools for Architecture, Engineering, Construction and Operations"
+authors:
+  - family-names: "Ata"
+    given-names: "Osama"
+    orcid: "https://orcid.org/0009-0006-2951-5712"
+version: "v2026.12.1"
+date-released: 2026-12-21
+doi: 10.5281/zenodo.25464266
+license: CC0-1.0
+repository-code: "https://github.com/awesome-aeco/Awesome-AECO"
+url: "https://awesome-aeco.org/"
+keywords:
+  - aeco
+  - bim
+  - ifc
+  - openbim
+  - cad
+  - mcp
+  - awesome-list

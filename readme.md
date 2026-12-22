@@ -1447,6 +1447,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   SAM Scheduler opens, edits and saves XER schedule files. Trace the critical path, check float, compare two updates to see which activity moved the finish, and save a new XER.
   *Website: [samandsain.com](https://samandsain.com/sam-schedule) · GitHub: [SamandSain/sam-scheduler](https://github.com/SamandSain/sam-scheduler)*
 
+- **Vynoriq Title Block Reader**
+  Free, open-source tool that builds a drawing register (number, title and revision) from a folder of PDF drawings in the browser. Files are not uploaded.
+  *Website: [vynoriq.com](https://vynoriq.com/tools/title-block-reader/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/title-block-reader)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

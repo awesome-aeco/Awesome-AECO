@@ -1344,7 +1344,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *Website: [anleggtech.no](https://www.anleggtech.no/en/siteview360)*
 
 - **Vynoriq XER Viewer**
-  Free, open-source viewer for Primavera P6 .xer schedules that runs in the browser, with a Gantt chart, critical path and float, a DCMA 14-point style check and a compare of two updates. Files are not uploaded.
+  Free, open-source viewer for Primavera P6 .xer schedules that runs in the browser, with a Gantt chart, critical path and float, 11 DCMA-style schedule checks and a compare of two updates. Files are not uploaded.
   *Website: [vynoriq.com](https://vynoriq.com/tools/xer-viewer/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/xer-viewer)*
 
 - **MPXJ**

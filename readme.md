@@ -255,6 +255,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open, local-first BIM workspace that runs in a browser or desktop app for IFC and DWG/DXF modeling, clash detection, sheets, and PDF issue without uploading files.
   *Website: [openbimstudio.amdghedy.workers.dev](https://openbimstudio.amdghedy.workers.dev/) · GitHub: [amdghedy/openBIMstudio](https://github.com/amdghedy/openBIMstudio)*
 
+- **Vynoriq NameGuard**
+  Free, open-source checker for drawing and document file names against ISO 19650 naming rules, with editable codes, duplicate detection and CSV export. Runs in the browser and files are not uploaded.
+  *Website: [vynoriq.com](https://vynoriq.com/tools/nameguard/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/naming-checker)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**

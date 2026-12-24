@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W52",
- "generated_at": "2026-12-24T00:40:00Z",
+ "generated_at": "2026-12-24T00:44:19Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -174,7 +174,7 @@
   "autocad-mcp": {
    "name": "AutoCAD MCP",
    "category": "AI & Automation for AECO",
-   "stars": 694,
+   "stars": 695,
    "archived": false
   },
   "aware": {
@@ -366,7 +366,7 @@
   "blender-mcp": {
    "name": "Blender MCP",
    "category": "ArchViz & Rendering",
-   "stars": 40973,
+   "stars": 40974,
    "archived": false
   },
   "blender-skills": {
@@ -1567,6 +1567,12 @@
    "name": "openBIMstudio",
    "category": "BIM (Building Information Modeling)",
    "stars": 14,
+   "archived": false
+  },
+  "openbuild-stack": {
+   "name": "OpenBuild Stack",
+   "category": "BIM (Building Information Modeling)",
+   "stars": null,
    "archived": false
   },
   "opencad-sketchup-viewer": {

@@ -1593,6 +1593,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser tool that reads an IFC steel model and exports a list of steel parts to Excel, grouped by profile, grade and length. Weights missing from the file are calculated from the part volume, and the model is not uploaded.
   *Website: [ultratechai.net](https://ultratechai.net/steelflow/ifc-to-excel/)*
 
+- **Pour Sheet Batch**
+  Pour Sheet Batch calculates concrete volumes and material costs for multiple driveways from CSV, JSON or formatted notes. Estimators can specify separate thicknesses for the slab and flared apron, flag incomplete rows for follow-up and print an estimate for each job.
+  *Website: [pour-sheet.s4791239.chatgpt.site](https://pour-sheet.s4791239.chatgpt.site/batch/)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

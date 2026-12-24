@@ -258,6 +258,9 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **OpenBuild Stack**
   Independent directory of 40 verified free, open-source, and lightweight AEC tools across point clouds and LiDAR, open BIM and CAD, Revit automation, rendering, and PDF markup, with license, release, and platform details and notes on the paid products each tool can replace. It also offers guides and comparisons such as CloudCompare vs. Autodesk ReCap Pro.
   *Website: [openbuildstack.com](https://openbuildstack.com)*
+- **Vynoriq NameGuard**
+  Free, open-source checker for drawing and document file names against ISO 19650 naming rules, with editable codes, duplicate detection and CSV export. Runs in the browser and files are not uploaded.
+  *Website: [vynoriq.com](https://vynoriq.com/tools/nameguard/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/naming-checker)*
 
 ## CAD (Computer-Aided Design)
 
@@ -779,6 +782,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source Model Context Protocol server from LBNL enabling AI assistants and applications to interact programmatically with EnergyPlus building energy simulations.
   *GitHub: [LBNL-ETA/EnergyPlus-MCP](https://github.com/LBNL-ETA/EnergyPlus-MCP)*
 
+- **fenestration-code-tools**
+  TypeScript library of window code checks for US projects: IRC R310 egress clear opening, California Title 24 (2025) window U-factor and SHGC limits by ZIP code, and U-factor, R-value and design-pressure unit conversions. Each value is tested against its source data file; MIT licensed.
+  *Website: [nexwd.com](https://nexwd.com/en/tools) · GitHub: [aigoup/fenestration-code-tools](https://github.com/aigoup/fenestration-code-tools)*
+
 ## Parametric & Computational Design
 
 - **Dynamo**
@@ -1113,10 +1120,6 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Windows suite connecting Revit, Navisworks, AutoCAD, Civil 3D, Structural Detailing (ASD), and SYNCHRO 4D Pro to AI via 1,043 MCP tools, Python/C# skills, and a 3D web viewer.
   *Website: [bimtunnel.github.io](https://bimtunnel.github.io/) · GitHub: [BIMTunnel/bimtunnel.github.io](https://github.com/BIMTunnel/bimtunnel.github.io)*
 
-- **Allplan MCP Server**
-  .NET 8 Model Context Protocol server exposing 2D CAD/BIM drawing tools based on Czech ČSN 01 3420 and ČSN 01 3406 standards for Allplan Engineering 2018 via PythonParts IPC, with a DXF fallback.
-  *GitHub: [salviadivinorum/AllplanMcpServer](https://github.com/salviadivinorum/AllplanMcpServer)*
-
 - **IfcMCP (IfcOpenShell)**
   Official IfcOpenShell MCP server and Python library (`ifcmcp`) wrapping `IfcQuery` and `IfcEdit` with an in-memory IFC model across tool calls so AI assistants can query and edit IFC files without intermediate file I/O.
   *Website: [docs.ifcopenshell.org](https://docs.ifcopenshell.org/ifcmcp.html) · GitHub: [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell/tree/HEAD/src/ifcmcp)*
@@ -1348,7 +1351,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *Website: [anleggtech.no](https://www.anleggtech.no/en/siteview360)*
 
 - **Vynoriq XER Viewer**
-  Free, open-source viewer for Primavera P6 .xer schedules that runs in the browser, with a Gantt chart, critical path and float, a DCMA 14-point style check and a compare of two updates. Files are not uploaded.
+  Free, open-source viewer for Primavera P6 .xer schedules that runs in the browser, with a Gantt chart, critical path and float, 11 DCMA-style schedule checks and a compare of two updates. Files are not uploaded.
   *Website: [vynoriq.com](https://vynoriq.com/tools/xer-viewer/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/xer-viewer)*
 
 - **MPXJ**
@@ -1450,6 +1453,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **SAM Scheduler**
   SAM Scheduler opens, edits and saves XER schedule files. Trace the critical path, check float, compare two updates to see which activity moved the finish, and save a new XER.
   *Website: [samandsain.com](https://samandsain.com/sam-schedule) · GitHub: [SamandSain/sam-scheduler](https://github.com/SamandSain/sam-scheduler)*
+
+- **Vynoriq Transmittal Maker**
+  Free, open-source document transmittal maker in the browser that builds a numbered transmittal PDF with signature boxes and keeps a running log that exports to Excel. Files are not uploaded.
+  *Website: [vynoriq.com](https://vynoriq.com/tools/transmittal-maker/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/transmittal-maker)*
 
 ## Cost Estimation & Quantity Takeoff
 

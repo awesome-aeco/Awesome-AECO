@@ -1,0 +1,68 @@
+[
+  {
+    "dataset_id": "swiss-dwellings",
+    "name": "Swiss Dwellings",
+    "doi": "10.5281/zenodo.7070952",
+    "repo_url": "https://zenodo.org/records/7788422",
+    "license_spdx": "CC-BY-4.0",
+    "modality": "floorplan",
+    "schema_target": "GeoJSON / Graph",
+    "sample_ids": [],
+    "catalog_id": "swiss-dwellings"
+  },
+  {
+    "dataset_id": "sagc-a68",
+    "name": "SAGC-A68",
+    "doi": "10.5281/zenodo.7805872",
+    "repo_url": "https://github.com/A2Amir/SAGC-A68",
+    "license_spdx": "CC-BY-4.0",
+    "modality": "floorplan",
+    "schema_target": "Graph / IFC",
+    "sample_ids": [],
+    "catalog_id": "sagc-a68"
+  },
+  {
+    "dataset_id": "bimcompnet",
+    "name": "BIMCompNet",
+    "doi": "10.1145/3746027.3758238",
+    "repo_url": "https://github.com/Yang-Mingsong/BIMCompNet",
+    "license_spdx": "MIT",
+    "modality": "ifc",
+    "schema_target": "IFC4",
+    "sample_ids": [],
+    "catalog_id": "bimcompnet"
+  },
+  {
+    "dataset_id": "bim-edit",
+    "name": "BIM-Edit",
+    "doi": "10.48550/arXiv.2606.20146",
+    "repo_url": "https://huggingface.co/datasets/BIM-Edit/BIM-Edit",
+    "license_spdx": "CC-BY-4.0",
+    "modality": "ifc",
+    "schema_target": "IFC4",
+    "sample_ids": [],
+    "catalog_id": "bim-edit"
+  },
+  {
+    "dataset_id": "ifceditbench",
+    "name": "IfcEditBench",
+    "doi": null,
+    "repo_url": "https://huggingface.co/datasets/wbw520wbw520/ifceditbench",
+    "license_spdx": "CC-BY-4.0",
+    "modality": "ifc",
+    "schema_target": "IFC4",
+    "sample_ids": [],
+    "catalog_id": "ifceditbench"
+  },
+  {
+    "dataset_id": "ifc-bench",
+    "name": "IFC-Bench",
+    "doi": null,
+    "repo_url": "https://huggingface.co/datasets/sylvainHellin/ifc-bench",
+    "license_spdx": "CC-BY-4.0",
+    "modality": "ifc",
+    "schema_target": "IFC4",
+    "sample_ids": [],
+    "catalog_id": "ifc-bench"
+  }
+]

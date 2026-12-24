@@ -1,17 +1,17 @@
 {
   "schema_version": 3,
   "tool_schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
-  "generated_at": "2026-12-21T16:44:14Z",
+  "generated_at": "2026-12-24T00:10:06Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
     "total_entries": 397,
     "categories": 17,
     "github_repos": 346,
-    "enriched_repos": 345,
+    "enriched_repos": 346,
     "archived_repos": 0,
     "profiled_entries": 9,
-    "fetch_errors": 1
+    "fetch_errors": 0
   },
   "categories": [
     "BIM (Building Information Modeling)",
@@ -2223,6 +2223,9 @@
       "license_note": null,
       "license_source": "github",
       "profile": null,
+      "paper_ids": [
+        "cloud2bim-2025"
+      ],
       "is_new": false
     },
     {
@@ -4635,29 +4638,25 @@
         "AI/LLM"
       ],
       "github": {
-        "full_name": "neka-nat/freecad-mcp",
-        "stars": 3827,
-        "forks": 451,
-        "open_issues": 55,
+        "full_name": "bonninr/freecad_mcp",
+        "stars": 232,
+        "forks": 35,
+        "open_issues": 11,
         "language": "Python",
         "license": "MIT",
-        "topics": [
-          "claude",
-          "freecad",
-          "mcp"
-        ],
+        "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-14T02:56:03Z",
+        "pushed_at": "2025-03-20T05:30:31Z",
         "default_branch": "main",
         "homepage": null,
-        "license_url": "https://github.com/neka-nat/freecad-mcp/blob/main/LICENSE",
+        "license_url": "https://github.com/bonninr/freecad_mcp/blob/main/LICENSE",
         "error": null,
         "stars_prev": 232,
-        "stars_delta": 3595
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
-      "license_url": "https://github.com/neka-nat/freecad-mcp/blob/main/LICENSE",
+      "license_url": "https://github.com/bonninr/freecad_mcp/blob/main/LICENSE",
       "license_note": null,
       "license_source": "github",
       "profile": null,
@@ -6636,6 +6635,9 @@
       "license_note": null,
       "license_source": "github",
       "profile": null,
+      "paper_ids": [
+        "bim2sim-2021"
+      ],
       "is_new": false
     },
     {
@@ -6988,6 +6990,9 @@
       "license_note": null,
       "license_source": "github",
       "profile": null,
+      "paper_ids": [
+        "sinergym-2024"
+      ],
       "is_new": false
     },
     {
@@ -8511,8 +8516,17 @@
           "status": "active",
           "last_verified": "2026-12-01",
           "enrichment_source": "automated-repo"
-        }
+        },
+        "papers": [
+          {
+            "paper_id": "compas-2023",
+            "doi": "10.5281/zenodo.10101401"
+          }
+        ]
       },
+      "paper_ids": [
+        "compas-2023"
+      ],
       "is_new": false
     },
     {
@@ -12035,7 +12049,9 @@
       "tags": [
         "MCP",
         "DWG/DXF",
-        "AI/LLM"
+        "AI/LLM",
+        "BIM",
+        "CAD"
       ],
       "github": {
         "full_name": "salviadivinorum/AllplanMcpServer",
@@ -17349,6 +17365,9 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
+      "paper_ids": [
+        "gni-bim-dataset-2026"
+      ],
       "is_new": false
     },
     {
@@ -17371,6 +17390,9 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
+      "paper_ids": [
+        "ifc-bench-2026"
+      ],
       "is_new": false
     },
     {
@@ -17392,6 +17414,9 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
+      "paper_ids": [
+        "bim-edit-2026"
+      ],
       "is_new": false
     },
     {
@@ -17413,6 +17438,9 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
+      "paper_ids": [
+        "ifcgym-2026"
+      ],
       "is_new": false
     },
     {
@@ -17451,6 +17479,9 @@
       "license_note": null,
       "license_source": "github",
       "profile": null,
+      "paper_ids": [
+        "bimcompnet-2025"
+      ],
       "is_new": false
     },
     {
@@ -17486,6 +17517,9 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
+      "paper_ids": [
+        "sagc-a68-2023"
+      ],
       "is_new": false
     },
     {
@@ -17526,6 +17560,9 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
+      "paper_ids": [
+        "swiss-dwellings-msd-2024"
+      ],
       "is_new": false
     },
     {

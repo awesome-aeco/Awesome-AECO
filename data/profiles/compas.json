@@ -57,6 +57,12 @@
       ]
     }
   },
+  "papers": [
+    {
+      "paper_id": "compas-2023",
+      "doi": "10.5281/zenodo.10101401"
+    }
+  ],
   "provenance": {
     "status": "active",
     "last_verified": "2026-12-01",

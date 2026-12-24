@@ -1,0 +1,42 @@
+[
+  {
+    "task_id": "scan-to-bim-geometry",
+    "name": "Scan-to-BIM Geometry Reconstruction",
+    "category": "BIM (Building Information Modeling)",
+    "definition": "Reconstruct structured BIM elements (walls, slabs, openings, MEP) or IFC models from point clouds and laser scans.",
+    "primary_metric": "3D-IoU",
+    "metric_direction": "max"
+  },
+  {
+    "task_id": "ifc-ids-compliance",
+    "name": "Automated IFC / IDS Compliance Checking",
+    "category": "BIM (Building Information Modeling)",
+    "definition": "Check IFC models against Information Delivery Specification (IDS), building codes, and semantic/geometric quality rules.",
+    "primary_metric": "F1",
+    "metric_direction": "max"
+  },
+  {
+    "task_id": "floorplan-graph-layout",
+    "name": "Floorplan Graph & Layout Generation",
+    "category": "Generative Design",
+    "definition": "Generate or classify architectural floorplan layouts and space-access graphs from spatial programs and environmental constraints.",
+    "primary_metric": "mIoU",
+    "metric_direction": "max"
+  },
+  {
+    "task_id": "ifc-model-editing",
+    "name": "IFC Model Editing & QA",
+    "category": "AI & Automation for AECO",
+    "definition": "Execute or answer natural-language queries and dependency-aware edits on IFC building models while preserving schema validity.",
+    "primary_metric": "pass_rate",
+    "metric_direction": "max"
+  },
+  {
+    "task_id": "bim-energy-rl",
+    "name": "Building Energy & Simulation Control",
+    "category": "Simulation & Analysis",
+    "definition": "Train and evaluate reinforcement learning or model-driven controllers on EnergyPlus, Modelica, and IFC-derived building models.",
+    "primary_metric": "energy_saving_pct",
+    "metric_direction": "max"
+  }
+]

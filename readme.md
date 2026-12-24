@@ -1463,6 +1463,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free, open-source document transmittal maker in the browser that builds a numbered transmittal PDF with signature boxes and keeps a running log that exports to Excel. Files are not uploaded.
   *Website: [vynoriq.com](https://vynoriq.com/tools/transmittal-maker/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/transmittal-maker)*
 
+- **ScopeOps printable scope variation checklist**
+  Free printable checklist from ScopeOps by Venward for recording proposed scope changes, documenting acceptance of the exact version, and reconciling billing separately. It gives construction project teams a blank checklist and a clearly fictional worked example of a variation that changes a delivery date without changing the fee.
+  *Website: [scopeops.venward.io](https://scopeops.venward.io/scopeops/#scope-variation-checklist)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

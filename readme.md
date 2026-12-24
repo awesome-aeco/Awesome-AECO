@@ -255,6 +255,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open, local-first BIM workspace that runs in a browser or desktop app for IFC and DWG/DXF modeling, clash detection, sheets, and PDF issue without uploading files.
   *Website: [openbimstudio.amdghedy.workers.dev](https://openbimstudio.amdghedy.workers.dev/) · GitHub: [amdghedy/openBIMstudio](https://github.com/amdghedy/openBIMstudio)*
 
+- **OpenBuild Stack**
+  Independent directory of 40 verified free, open-source, and lightweight AEC tools across point clouds and LiDAR, open BIM and CAD, Revit automation, rendering, and PDF markup, with license, release, and platform details and notes on the paid products each tool can replace. It also offers guides and comparisons such as CloudCompare vs. Autodesk ReCap Pro.
+  *Website: [openbuildstack.com](https://openbuildstack.com)*
+
+- **Vynoriq NameGuard**
+  Free, open-source checker for drawing and document file names against ISO 19650 naming rules, with editable codes, duplicate detection and CSV export. Runs in the browser and files are not uploaded.
+  *Website: [vynoriq.com](https://vynoriq.com/tools/nameguard/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/naming-checker)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
@@ -775,6 +783,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source Model Context Protocol server from LBNL enabling AI assistants and applications to interact programmatically with EnergyPlus building energy simulations.
   *GitHub: [LBNL-ETA/EnergyPlus-MCP](https://github.com/LBNL-ETA/EnergyPlus-MCP)*
 
+- **fenestration-code-tools**
+  TypeScript library of window code checks for US projects: IRC R310 egress clear opening, California Title 24 (2025) window U-factor and SHGC limits by ZIP code, and U-factor, R-value and design-pressure unit conversions. Each value is tested against its source data file; MIT licensed.
+  *Website: [nexwd.com](https://nexwd.com/en/tools) · GitHub: [aigoup/fenestration-code-tools](https://github.com/aigoup/fenestration-code-tools)*
+
 ## Parametric & Computational Design
 
 - **Dynamo**
@@ -1109,10 +1121,6 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Windows suite connecting Revit, Navisworks, AutoCAD, Civil 3D, Structural Detailing (ASD), and SYNCHRO 4D Pro to AI via 1,043 MCP tools, Python/C# skills, and a 3D web viewer.
   *Website: [bimtunnel.github.io](https://bimtunnel.github.io/) · GitHub: [BIMTunnel/bimtunnel.github.io](https://github.com/BIMTunnel/bimtunnel.github.io)*
 
-- **Allplan MCP Server**
-  .NET 8 Model Context Protocol server exposing 2D CAD/BIM drawing tools based on Czech ČSN 01 3420 and ČSN 01 3406 standards for Allplan Engineering 2018 via PythonParts IPC, with a DXF fallback.
-  *GitHub: [salviadivinorum/AllplanMcpServer](https://github.com/salviadivinorum/AllplanMcpServer)*
-
 - **IfcMCP (IfcOpenShell)**
   Official IfcOpenShell MCP server and Python library (`ifcmcp`) wrapping `IfcQuery` and `IfcEdit` with an in-memory IFC model across tool calls so AI assistants can query and edit IFC files without intermediate file I/O.
   *Website: [docs.ifcopenshell.org](https://docs.ifcopenshell.org/ifcmcp.html) · GitHub: [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell/tree/HEAD/src/ifcmcp)*
@@ -1344,7 +1352,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *Website: [anleggtech.no](https://www.anleggtech.no/en/siteview360)*
 
 - **Vynoriq XER Viewer**
-  Free, open-source viewer for Primavera P6 .xer schedules that runs in the browser, with a Gantt chart, critical path and float, a DCMA 14-point style check and a compare of two updates. Files are not uploaded.
+  Free, open-source viewer for Primavera P6 .xer schedules that runs in the browser, with a Gantt chart, critical path and float, 11 DCMA-style schedule checks and a compare of two updates. Files are not uploaded.
   *Website: [vynoriq.com](https://vynoriq.com/tools/xer-viewer/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/xer-viewer)*
 
 - **MPXJ**
@@ -1450,6 +1458,17 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Equipment Availability Calculator**
   Free browser calculator that checks a construction equipment request against one booking and one maintenance hold over 14 days. It shows the first available dates and flags when the daily totals could hide a machine swap.
   *Website: [recruiting-workload-planner-rony.distractedhero.chatgpt.site](https://recruiting-workload-planner-rony.distractedhero.chatgpt.site/equipment-availability-calculator)*
+- **Vynoriq Title Block Reader**
+  Free, open-source tool that builds a drawing register (number, title and revision) from a folder of PDF drawings in the browser. Files are not uploaded.
+  *Website: [vynoriq.com](https://vynoriq.com/tools/title-block-reader/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/title-block-reader)*
+
+- **Vynoriq Transmittal Maker**
+  Free, open-source document transmittal maker in the browser that builds a numbered transmittal PDF with signature boxes and keeps a running log that exports to Excel. Files are not uploaded.
+  *Website: [vynoriq.com](https://vynoriq.com/tools/transmittal-maker/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/transmittal-maker)*
+
+- **ScopeOps printable scope variation checklist**
+  Free printable checklist from ScopeOps by Venward for recording proposed scope changes, documenting acceptance of the exact version, and reconciling billing separately. It gives construction project teams a blank checklist and a clearly fictional worked example of a variation that changes a delivery date without changing the fee.
+  *Website: [scopeops.venward.io](https://scopeops.venward.io/scopeops/#scope-variation-checklist)*
 
 ## Cost Estimation & Quantity Takeoff
 
@@ -1588,6 +1607,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **SteelFlow IFC to Excel**
   Free browser tool that reads an IFC steel model and exports a list of steel parts to Excel, grouped by profile, grade and length. Weights missing from the file are calculated from the part volume, and the model is not uploaded.
   *Website: [ultratechai.net](https://ultratechai.net/steelflow/ifc-to-excel/)*
+
+- **Pour Sheet Batch**
+  Pour Sheet Batch calculates concrete volumes and material costs for multiple driveways from CSV, JSON or formatted notes. Estimators can specify separate thicknesses for the slab and flared apron, flag incomplete rows for follow-up and print an estimate for each job.
+  *Website: [pour-sheet.s4791239.chatgpt.site](https://pour-sheet.s4791239.chatgpt.site/batch/)*
 
 ## Sample Models & Datasets
 

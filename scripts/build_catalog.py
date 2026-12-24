@@ -31,8 +31,9 @@ REPO_SLUG_RE = re.compile(r"^https://github\.com/([^/]+)/([^/#?]+)$")
 REPO_TREE_RE = re.compile(r"^https://github\.com/([^/]+)/([^/#?]+)/tree/[^/]+/(.+)$")
 LICENSE_OVERRIDES_PATH = Path(__file__).resolve().parent.parent / "data" / "license-overrides.json"
 DEFAULT_PROFILES_DIR = Path(__file__).resolve().parent.parent / "data" / "profiles"
+DEFAULT_PAPERS_PATH = Path(__file__).resolve().parent.parent / "data" / "papers" / "papers.json"
 TOOL_SCHEMA_URL = "https://awesome-aeco.org/schemas/tool/v0.1.json"
-PROFILE_SECTIONS = ("system", "requirements", "features", "io", "domain", "provenance")
+PROFILE_SECTIONS = ("system", "requirements", "features", "io", "domain", "provenance", "papers")
 
 TAG_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("IFC", re.compile(r"\bifc(?:2x3|4|4x3)?\b", re.I)),
@@ -304,6 +305,24 @@ def merge_profiles(
     return compact_profile(merged, "merged")
 
 
+def load_paper_links(papers_path: Path = DEFAULT_PAPERS_PATH) -> dict[str, list[str]]:
+    """Map catalog tool_id -> sorted list of paper_ids from data/papers/papers.json."""
+    if not papers_path.exists():
+        return {}
+    try:
+        papers = json.loads(papers_path.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return {}
+    links: dict[str, list[str]] = {}
+    for paper in papers:
+        pid = paper.get("paper_id")
+        if not pid:
+            continue
+        for tid in paper.get("tool_ids", []):
+            links.setdefault(tid, []).append(pid)
+    return links
+
+
 def load_previous_catalog(output_path: Path) -> dict[str, dict[str, Any]]:
     if not output_path.exists():
         return {}
@@ -396,12 +415,16 @@ def main() -> int:
     if unknown_profiles:
         print(f"warning: local profiles for unknown ids: {', '.join(unknown_profiles)}", file=sys.stderr)
 
+    paper_links = load_paper_links()
     for entry in entries:
         resolve_license(entry, overrides.get(entry["id"]))
         entry["profile"] = merge_profiles(
             upstream_profiles.get(entry["id"]),
             local_profiles.get(entry["id"]),
         )
+        linked_papers = paper_links.get(entry["id"])
+        if linked_papers:
+            entry["paper_ids"] = linked_papers
 
     # Mark newly added entries relative to previous snapshot
     prev_ids = set(previous.keys())

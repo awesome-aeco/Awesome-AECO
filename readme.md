@@ -1458,6 +1458,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Vynoriq Title Block Reader**
   Free, open-source tool that builds a drawing register (number, title and revision) from a folder of PDF drawings in the browser. Files are not uploaded.
   *Website: [vynoriq.com](https://vynoriq.com/tools/title-block-reader/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/title-block-reader)*
+
 - **Vynoriq Transmittal Maker**
   Free, open-source document transmittal maker in the browser that builds a numbered transmittal PDF with signature boxes and keeps a running log that exports to Excel. Files are not uploaded.
   *Website: [vynoriq.com](https://vynoriq.com/tools/transmittal-maker/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/transmittal-maker)*

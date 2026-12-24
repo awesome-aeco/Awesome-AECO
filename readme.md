@@ -1458,6 +1458,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Equipment Availability Calculator**
   Free browser calculator that checks a construction equipment request against one booking and one maintenance hold over 14 days. It shows the first available dates and flags when the daily totals could hide a machine swap.
   *Website: [recruiting-workload-planner-rony.distractedhero.chatgpt.site](https://recruiting-workload-planner-rony.distractedhero.chatgpt.site/equipment-availability-calculator)*
+
 - **Vynoriq Title Block Reader**
   Free, open-source tool that builds a drawing register (number, title and revision) from a folder of PDF drawings in the browser. Files are not uploaded.
   *Website: [vynoriq.com](https://vynoriq.com/tools/title-block-reader/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/title-block-reader)*

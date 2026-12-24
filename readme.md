@@ -1620,6 +1620,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Pour Sheet Batch calculates concrete volumes and material costs for multiple driveways from CSV, JSON or formatted notes. Estimators can specify separate thicknesses for the slab and flared apron, flag incomplete rows for follow-up and print an estimate for each job.
   *Website: [pour-sheet.s4791239.chatgpt.site](https://pour-sheet.s4791239.chatgpt.site/batch/)*
 
+- **FramingBlueprint**
+  Free browser-local carpentry and deck framing calculators for stair stringers, roof rafters, deck joists, deck beams, and board feet, with 1/16-inch framing-square SVG blueprints and IRC R311.7 and AWC DCA-6 presets.
+  *Website: [framingblueprint.com](https://framingblueprint.com/)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

@@ -445,6 +445,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Model Context Protocol server enabling AI assistants to inspect, create, and automate 3D CAD models in FreeCAD.
   *GitHub: [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp)*
 
+- **signage-spec-kit**
+  MIT-licensed Python and JavaScript architectural signage specification toolkit with parametric DXF flange/mounting detail generator and viewing-distance letter-height calculator.
+  *GitHub: [haloforgesigns-coder/signage-spec-kit](https://github.com/haloforgesigns-coder/signage-spec-kit)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

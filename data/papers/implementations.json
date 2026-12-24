@@ -1,0 +1,132 @@
+[
+  {
+    "impl_id": "compas-official",
+    "paper_id": "compas-2023",
+    "tool_id": "compas",
+    "repo_url": "https://github.com/compas-dev/compas",
+    "is_official": true,
+    "framework": "Python",
+    "commit_sha": null,
+    "license_spdx": "MIT"
+  },
+  {
+    "impl_id": "bim2sim-official",
+    "paper_id": "bim2sim-2021",
+    "tool_id": "bim2sim",
+    "repo_url": "https://github.com/BIM2SIM/bim2sim",
+    "is_official": true,
+    "framework": "Python / IfcOpenShell",
+    "commit_sha": "270cd0a",
+    "license_spdx": "LGPL-3.0"
+  },
+  {
+    "impl_id": "sinergym-official",
+    "paper_id": "sinergym-2024",
+    "tool_id": "sinergym",
+    "repo_url": "https://github.com/ugr-sail/sinergym",
+    "is_official": true,
+    "framework": "PyTorch / Gymnasium / EnergyPlus",
+    "commit_sha": null,
+    "license_spdx": "MIT"
+  },
+  {
+    "impl_id": "gni-bim-dataset-official",
+    "paper_id": "gni-bim-dataset-2026",
+    "tool_id": "gni-bim-dataset",
+    "repo_url": "https://github.com/ZijianWang-ZW/GNI-BIM-Dataset",
+    "is_official": true,
+    "framework": "Python",
+    "commit_sha": null,
+    "license_spdx": "CC-BY-4.0"
+  },
+  {
+    "impl_id": "bimcompnet-official",
+    "paper_id": "bimcompnet-2025",
+    "tool_id": "bimcompnet",
+    "repo_url": "https://github.com/Yang-Mingsong/BIMCompNet",
+    "is_official": true,
+    "framework": "PyTorch",
+    "commit_sha": null,
+    "license_spdx": "MIT"
+  },
+  {
+    "impl_id": "sagc-a68-official",
+    "paper_id": "sagc-a68-2023",
+    "tool_id": "sagc-a68",
+    "repo_url": "https://github.com/A2Amir/SAGC-A68",
+    "is_official": true,
+    "framework": "PyTorch Geometric",
+    "commit_sha": null,
+    "license_spdx": "CC-BY-4.0"
+  },
+  {
+    "impl_id": "msd-official",
+    "paper_id": "swiss-dwellings-msd-2024",
+    "tool_id": "swiss-dwellings",
+    "repo_url": "https://github.com/caspervanengelenburg/msd",
+    "is_official": true,
+    "framework": "Python / NetworkX / PyTorch Geometric",
+    "commit_sha": null,
+    "license_spdx": "CC-BY-4.0"
+  },
+  {
+    "impl_id": "ifc-bench-official",
+    "paper_id": "ifc-bench-2026",
+    "tool_id": "ifc-bench",
+    "repo_url": "https://github.com/sylvainHellin/ifc-bench",
+    "is_official": true,
+    "framework": "Python / IfcOpenShell",
+    "commit_sha": "9ba471a3e38b353a81a1dc9ecb4aa56d2ce0a7fa",
+    "license_spdx": "CC-BY-4.0"
+  },
+  {
+    "impl_id": "ifcgym-official",
+    "paper_id": "ifcgym-2026",
+    "tool_id": "ifceditbench",
+    "repo_url": "https://github.com/wbw520/ifcgym",
+    "is_official": true,
+    "framework": "Python / IfcOpenShell / verl",
+    "commit_sha": "4bda257",
+    "license_spdx": "Apache-2.0"
+  },
+  {
+    "impl_id": "cloud2bim-official",
+    "paper_id": "cloud2bim-2025",
+    "tool_id": "cloud2bim",
+    "repo_url": "https://github.com/VaclavNezerka/Cloud2BIM",
+    "is_official": true,
+    "framework": "Python",
+    "commit_sha": "de725bd",
+    "license_spdx": null
+  },
+  {
+    "impl_id": "mcp4ifc-ifcgym-port",
+    "paper_id": "mcp4ifc-2025",
+    "tool_id": null,
+    "repo_url": "https://github.com/wbw520/ifcgym",
+    "is_official": false,
+    "framework": "Python / IfcOpenShell / MCP",
+    "commit_sha": "6215493",
+    "license_spdx": "MIT"
+  },
+  {
+    "impl_id": "housediffusion-official",
+    "paper_id": "housediffusion-2023",
+    "tool_id": null,
+    "repo_url": "https://github.com/aminshabani/house_diffusion",
+    "is_official": true,
+    "framework": "PyTorch",
+    "commit_sha": null,
+    "license_spdx": "GPL-3.0"
+  },
+  {
+    "impl_id": "generative-aibim-official",
+    "paper_id": "generative-aibim-2025",
+    "tool_id": null,
+    "repo_url": "https://github.com/hzlbbfrog/Generative-BIM",
+    "is_official": true,
+    "framework": "Python / Dynamo / PyTorch",
+    "commit_sha": null,
+    "license_spdx": null
+  }
+]

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W52",
- "generated_at": "2026-12-24T07:45:37Z",
+ "generated_at": "2026-12-24T07:53:39Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -366,7 +366,7 @@
   "blender-mcp": {
    "name": "Blender MCP",
    "category": "ArchViz & Rendering",
-   "stars": 41039,
+   "stars": 41040,
    "archived": false
   },
   "blender-skills": {
@@ -462,7 +462,7 @@
   "cadam": {
    "name": "CADAM",
    "category": "Generative Design",
-   "stars": 5537,
+   "stars": 5538,
    "archived": false
   },
   "cadground": {
@@ -924,7 +924,7 @@
   "freecad-ai": {
    "name": "FreeCAD AI",
    "category": "AI & Automation for AECO",
-   "stars": 670,
+   "stars": 671,
    "archived": false
   },
   "freecad-mcp": {
@@ -954,7 +954,7 @@
   "gazebo-simulator": {
    "name": "Gazebo Simulator",
    "category": "Construction Automation & Robotics",
-   "stars": 1637,
+   "stars": 1638,
    "archived": false
   },
   "gdal": {
@@ -1080,7 +1080,7 @@
   "home-assistant": {
    "name": "Home Assistant",
    "category": "IoT & Smart Buildings",
-   "stars": 93181,
+   "stars": 93182,
    "archived": false
   },
   "honeybee-energy": {
@@ -1542,7 +1542,7 @@
   "open-cad-studio": {
    "name": "Open CAD Studio",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 4712,
+   "stars": 4713,
    "archived": false
   },
   "open-calc-studio": {
@@ -1566,7 +1566,7 @@
   "open-rmf-robotics-middleware-framework": {
    "name": "Open-RMF (Robotics Middleware Framework)",
    "category": "Construction Automation & Robotics",
-   "stars": 475,
+   "stars": 476,
    "archived": false
   },
   "open62541": {
@@ -1728,7 +1728,7 @@
   "p-id-to-knowledge-graph": {
    "name": "P&ID to Knowledge Graph",
    "category": "AI & Automation for AECO",
-   "stars": 620,
+   "stars": 621,
    "archived": false
   },
   "p6xer-mcp-server": {
@@ -2058,13 +2058,13 @@
   "ros-2-robot-operating-system": {
    "name": "ROS 2 (Robot Operating System)",
    "category": "Construction Automation & Robotics",
-   "stars": 6530,
+   "stars": 6531,
    "archived": false
   },
   "ros2-control": {
    "name": "ros2_control",
    "category": "Construction Automation & Robotics",
-   "stars": 1100,
+   "stars": 1101,
    "archived": false
   },
   "rst": {

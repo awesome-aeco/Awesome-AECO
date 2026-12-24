@@ -1,4 +1,4 @@
-# Awesome AECO [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome AECO [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![MCP Calls](https://mcp.awesome-aeco.org/badge/calls.svg)](https://mcp.awesome-aeco.org/stats) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25464266.svg)](https://doi.org/10.5281/zenodo.25464266)
 
 AECO stands for Architecture, Engineering, Construction, and Operations. It refers to the integrated process of designing, building, and managing a building or infrastructure project throughout its lifecycle, from the initial design to ongoing maintenance and operations. This process involves various disciplines working together to create and manage a built environment.
 
@@ -6,8 +6,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 > Inspired by [Awesome](https://github.com/sindresorhus/awesome).
 
 > **Don't reinvent the wheel:** Search the [web directory](https://awesome-aeco.org/awesome/), connect your AI coding agent via MCP (`https://mcp.awesome-aeco.org/mcp` or `npx -y awesome-aeco-mcp`), or install the agent skill (`npx skills add awesome-aeco/Awesome-AECO`) so your agent checks existing AECO libraries before building from scratch.
->
-> [![MCP Calls](https://mcp.awesome-aeco.org/badge/calls.svg)](https://mcp.awesome-aeco.org/stats) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25464266.svg)](https://doi.org/10.5281/zenodo.25464266) · **385** curated tools across **17** categories · **12,670+** remote MCP calls (`mcp.awesome-aeco.org`) · **1,260+** monthly npm downloads (`awesome-aeco-mcp`)
+
 >
 > **Built an AECO tool?** [Submit it via the 1-minute form](https://github.com/awesome-aeco/Awesome-AECO/issues/new?template=suggest-resource.yml) (no Git required) or open a PR. Listed tools are automatically indexed in [awesome-aeco.org](https://awesome-aeco.org/awesome/), `catalog.json`, `llms.txt`, and `awesome-aeco-mcp`.
 >

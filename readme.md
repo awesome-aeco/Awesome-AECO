@@ -1620,6 +1620,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Pour Sheet Batch calculates concrete volumes and material costs for multiple driveways from CSV, JSON or formatted notes. Estimators can specify separate thicknesses for the slab and flared apron, flag incomplete rows for follow-up and print an estimate for each job.
   *Website: [pour-sheet.s4791239.chatgpt.site](https://pour-sheet.s4791239.chatgpt.site/batch/)*
 
+- **Houtvergelijker**
+  Timber price comparison and cutting plan tool for the Netherlands and Belgium. Compares daily prices from more than 250 timber merchants and calculates metric cutting plans and timber lists for beams, battens and sheet material; there is a free tier, and full job costing is a paid plan.
+  *Website: [houtvergelijker.nl](https://houtvergelijker.nl/en/)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

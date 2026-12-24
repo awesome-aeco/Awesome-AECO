@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
   "tool_schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
-  "generated_at": "2026-12-24T00:46:07Z",
+  "generated_at": "2026-12-24T00:48:03Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 401,
+    "total_entries": 403,
     "categories": 17,
     "github_repos": 349,
     "enriched_repos": 349,
@@ -868,7 +868,7 @@
           "webgpu"
         ],
         "archived": false,
-        "pushed_at": "2026-12-24T00:44:18Z",
+        "pushed_at": "2026-12-24T00:46:57Z",
         "default_branch": "main",
         "homepage": "https://ifclite.dev",
         "license_url": "https://github.com/LTplus-AG/ifc-lite/blob/main/LICENSE",
@@ -2422,7 +2422,7 @@
         "full_name": "permitzip/mutinybim",
         "stars": 205,
         "forks": 75,
-        "open_issues": 395,
+        "open_issues": 394,
         "language": "TypeScript",
         "license": "Apache-2.0",
         "topics": [
@@ -2436,7 +2436,7 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2026-12-24T00:45:05Z",
+        "pushed_at": "2026-12-24T00:47:30Z",
         "default_branch": "main",
         "homepage": "https://mutinybim.com",
         "license_url": "https://github.com/permitzip/mutinybim/blob/main/LICENSE",
@@ -3197,7 +3197,7 @@
       ],
       "github": {
         "full_name": "pascalorg/editor",
-        "stars": 26803,
+        "stars": 26805,
         "forks": 3358,
         "open_issues": 52,
         "language": "TypeScript",
@@ -3231,7 +3231,7 @@
         "license_url": "https://github.com/pascalorg/editor/blob/main/LICENSE",
         "error": null,
         "stars_prev": 26803,
-        "stars_delta": 0
+        "stars_delta": 2
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -3289,8 +3289,8 @@
         "homepage": null,
         "license_url": "https://github.com/HakanSeven12/OpenCADStudio/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 4705,
-        "stars_delta": 1
+        "stars_prev": 4706,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -9406,7 +9406,7 @@
         "full_name": "home-assistant/core",
         "stars": 93164,
         "forks": 39583,
-        "open_issues": 4138,
+        "open_issues": 4139,
         "language": "Python",
         "license": "Apache-2.0",
         "topics": [
@@ -9852,7 +9852,7 @@
         "full_name": "project-chip/connectedhomeip",
         "stars": 9049,
         "forks": 2516,
-        "open_issues": 3023,
+        "open_issues": 3022,
         "language": "C++",
         "license": "Apache-2.0",
         "topics": [
@@ -9869,7 +9869,7 @@
           "standard"
         ],
         "archived": false,
-        "pushed_at": "2026-12-24T00:40:02Z",
+        "pushed_at": "2026-12-24T00:47:09Z",
         "default_branch": "master",
         "homepage": "https://buildwithmatter.com",
         "license_url": "https://github.com/project-chip/connectedhomeip/blob/master/LICENSE",
@@ -12214,7 +12214,7 @@
         "license": "AGPL-3.0",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-24T00:37:30Z",
+        "pushed_at": "2026-12-24T00:47:07Z",
         "default_branch": "main",
         "homepage": null,
         "license_url": "https://github.com/CalcBasis/calcbasis/blob/main/LICENSE",
@@ -15912,8 +15912,8 @@
         "homepage": "https://vynoriq.com/tools/",
         "license_url": "https://github.com/vynoriq/free-tools/blob/main/LICENSE",
         "error": null,
-        "stars_prev": null,
-        "stars_delta": null
+        "stars_prev": 1,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -15921,7 +15921,7 @@
       "license_note": null,
       "license_source": "github",
       "profile": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "vynoriq-transmittal-maker",
@@ -15967,6 +15967,27 @@
       "license_source": "github",
       "profile": null,
       "is_new": false
+    },
+    {
+      "id": "scopeops-printable-scope-variation-checklist",
+      "name": "ScopeOps printable scope variation checklist",
+      "category": "Project Management & Scheduling",
+      "description": "Free printable checklist from ScopeOps by Venward for recording proposed scope changes, documenting acceptance of the exact version, and reconciling billing separately. It gives construction project teams a blank checklist and a clearly fictional worked example of a variation that changes a delivery date without changing the fee.",
+      "website": "https://scopeops.venward.io/scopeops/#scope-variation-checklist",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [
+        "Scheduling"
+      ],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": true
     },
     {
       "id": "bidwright",
@@ -17247,6 +17268,27 @@
       "license_source": null,
       "profile": null,
       "is_new": false
+    },
+    {
+      "id": "pour-sheet-batch",
+      "name": "Pour Sheet Batch",
+      "category": "Cost Estimation & Quantity Takeoff",
+      "description": "Pour Sheet Batch calculates concrete volumes and material costs for multiple driveways from CSV, JSON or formatted notes. Estimators can specify separate thicknesses for the slab and flared apron, flag incomplete rows for follow-up and print an estimate for each job.",
+      "website": "https://pour-sheet.s4791239.chatgpt.site/batch/",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [
+        "Cost/BOQ"
+      ],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": true
     },
     {
       "id": "buildingsmart-certification-datasets",

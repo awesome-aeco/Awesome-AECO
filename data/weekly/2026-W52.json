@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W52",
- "generated_at": "2026-12-24T00:46:07Z",
+ "generated_at": "2026-12-24T00:48:03Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -1728,7 +1728,7 @@
   "pascal-editor": {
    "name": "Pascal Editor",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 26803,
+   "stars": 26805,
    "archived": false
   },
   "pdal": {
@@ -1801,6 +1801,12 @@
    "name": "Potree",
    "category": "GIS & Mapping",
    "stars": 5713,
+   "archived": false
+  },
+  "pour-sheet-batch": {
+   "name": "Pour Sheet Batch",
+   "category": "Cost Estimation & Quantity Takeoff",
+   "stars": null,
    "archived": false
   },
   "pprepair": {
@@ -2083,6 +2089,12 @@
    "name": "Scan-to-BIM",
    "category": "AI & Automation for AECO",
    "stars": 141,
+   "archived": false
+  },
+  "scopeops-printable-scope-variation-checklist": {
+   "name": "ScopeOps printable scope variation checklist",
+   "category": "Project Management & Scheduling",
+   "stars": null,
    "archived": false
   },
   "sectionproperties": {

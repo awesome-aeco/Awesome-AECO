@@ -1447,6 +1447,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   SAM Scheduler opens, edits and saves XER schedule files. Trace the critical path, check float, compare two updates to see which activity moved the finish, and save a new XER.
   *Website: [samandsain.com](https://samandsain.com/sam-schedule) · GitHub: [SamandSain/sam-scheduler](https://github.com/SamandSain/sam-scheduler)*
 
+- **Vynoriq Transmittal Maker**
+  Free, open-source document transmittal maker in the browser that builds a numbered transmittal PDF with signature boxes and keeps a running log that exports to Excel. Files are not uploaded.
+  *Website: [vynoriq.com](https://vynoriq.com/tools/transmittal-maker/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/transmittal-maker)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

@@ -258,6 +258,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **OpenBuild Stack**
   Independent directory of 40 verified free, open-source, and lightweight AEC tools across point clouds and LiDAR, open BIM and CAD, Revit automation, rendering, and PDF markup, with license, release, and platform details and notes on the paid products each tool can replace. It also offers guides and comparisons such as CloudCompare vs. Autodesk ReCap Pro.
   *Website: [openbuildstack.com](https://openbuildstack.com)*
+
 - **Vynoriq NameGuard**
   Free, open-source checker for drawing and document file names against ISO 19650 naming rules, with editable codes, duplicate detection and CSV export. Runs in the browser and files are not uploaded.
   *Website: [vynoriq.com](https://vynoriq.com/tools/nameguard/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/naming-checker)*

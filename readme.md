@@ -1698,6 +1698,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Eighteen synthetic estimating cases in JSON test how AI handles conflicting specifications, missing bid items and change orders that require written approval. Licensed CC BY 4.0.
   *Website: [workgrade.org](https://workgrade.org/datasets/business-tasks/) · GitHub: [WorkgradeAI/workgrade-benchmarks](https://github.com/WorkgradeAI/workgrade-benchmarks)*
 
+- **Structural Model Checks**
+  Twelve small beam, frame, truss and column problems with exact answers (23 values in CSV), for verifying a SAP2000, ETABS or OpenSees setup before modelling a building, with a Python 2D frame solver and notes on common mismatches. Licensed MIT.
+  *GitHub: [sharifpr-ir/structural-model-checks](https://github.com/sharifpr-ir/structural-model-checks)*
+
 ## FAQ
 
 ### What is AECO?

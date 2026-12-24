@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
   "tool_schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
-  "generated_at": "2026-12-24T00:48:03Z",
+  "generated_at": "2026-12-24T00:48:52Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 403,
+    "total_entries": 404,
     "categories": 17,
     "github_repos": 349,
     "enriched_repos": 349,
@@ -848,7 +848,7 @@
         "full_name": "LTplus-AG/ifc-lite",
         "stars": 545,
         "forks": 145,
-        "open_issues": 236,
+        "open_issues": 237,
         "language": "TypeScript",
         "license": "MPL-2.0",
         "topics": [
@@ -868,7 +868,7 @@
           "webgpu"
         ],
         "archived": false,
-        "pushed_at": "2026-12-24T00:46:57Z",
+        "pushed_at": "2026-12-24T00:47:59Z",
         "default_branch": "main",
         "homepage": "https://ifclite.dev",
         "license_url": "https://github.com/LTplus-AG/ifc-lite/blob/main/LICENSE",
@@ -3230,8 +3230,8 @@
         "homepage": "https://editor.pascal.app",
         "license_url": "https://github.com/pascalorg/editor/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 26803,
-        "stars_delta": 2
+        "stars_prev": 26805,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -15879,6 +15879,27 @@
       "is_new": false
     },
     {
+      "id": "equipment-availability-calculator",
+      "name": "Equipment Availability Calculator",
+      "category": "Project Management & Scheduling",
+      "description": "Free browser calculator that checks a construction equipment request against one booking and one maintenance hold over 14 days. It shows the first available dates and flags when the daily totals could hide a machine swap.",
+      "website": "https://recruiting-workload-planner-rony.distractedhero.chatgpt.site/equipment-availability-calculator",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [
+        "Scheduling"
+      ],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": true
+    },
+    {
       "id": "vynoriq-title-block-reader",
       "name": "Vynoriq Title Block Reader",
       "category": "Project Management & Scheduling",
@@ -15987,7 +16008,7 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bidwright",
@@ -17288,7 +17309,7 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "buildingsmart-certification-datasets",

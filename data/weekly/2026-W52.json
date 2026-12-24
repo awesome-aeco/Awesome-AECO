@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W52",
- "generated_at": "2026-12-24T00:48:03Z",
+ "generated_at": "2026-12-24T00:48:52Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -859,6 +859,12 @@
    "name": "EPW.tools",
    "category": "Simulation & Analysis",
    "stars": 0,
+   "archived": false
+  },
+  "equipment-availability-calculator": {
+   "name": "Equipment Availability Calculator",
+   "category": "Project Management & Scheduling",
+   "stars": null,
    "archived": false
   },
   "estimatorsuite": {

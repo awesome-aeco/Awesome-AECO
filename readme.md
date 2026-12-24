@@ -1109,10 +1109,6 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Windows suite connecting Revit, Navisworks, AutoCAD, Civil 3D, Structural Detailing (ASD), and SYNCHRO 4D Pro to AI via 1,043 MCP tools, Python/C# skills, and a 3D web viewer.
   *Website: [bimtunnel.github.io](https://bimtunnel.github.io/) · GitHub: [BIMTunnel/bimtunnel.github.io](https://github.com/BIMTunnel/bimtunnel.github.io)*
 
-- **Allplan MCP Server**
-  .NET 8 Model Context Protocol server exposing 2D CAD/BIM drawing tools based on Czech ČSN 01 3420 and ČSN 01 3406 standards for Allplan Engineering 2018 via PythonParts IPC, with a DXF fallback.
-  *GitHub: [salviadivinorum/AllplanMcpServer](https://github.com/salviadivinorum/AllplanMcpServer)*
-
 - **IfcMCP (IfcOpenShell)**
   Official IfcOpenShell MCP server and Python library (`ifcmcp`) wrapping `IfcQuery` and `IfcEdit` with an in-memory IFC model across tool calls so AI assistants can query and edit IFC files without intermediate file I/O.
   *Website: [docs.ifcopenshell.org](https://docs.ifcopenshell.org/ifcmcp.html) · GitHub: [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell/tree/HEAD/src/ifcmcp)*

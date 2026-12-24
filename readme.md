@@ -263,6 +263,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free, open-source checker for drawing and document file names against ISO 19650 naming rules, with editable codes, duplicate detection and CSV export. Runs in the browser and files are not uploaded.
   *Website: [vynoriq.com](https://vynoriq.com/tools/nameguard/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/naming-checker)*
 
+- **HyperSeven CAD**
+  Free (closed-source) architecture CAD and BIM app for macOS and Windows with a built-in command line and MCP server, so AI agents can model buildings and save IFC, DWG and PDF drawing sets. The agent guide, plugin and example files are MIT-licensed.
+  *Website: [hypersevenlabs.com](https://hypersevenlabs.com/en/cad) · GitHub: [dongyoun/hyperseven-cad-mcp](https://github.com/dongyoun/hyperseven-cad-mcp)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**

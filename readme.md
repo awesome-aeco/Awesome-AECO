@@ -775,6 +775,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source Model Context Protocol server from LBNL enabling AI assistants and applications to interact programmatically with EnergyPlus building energy simulations.
   *GitHub: [LBNL-ETA/EnergyPlus-MCP](https://github.com/LBNL-ETA/EnergyPlus-MCP)*
 
+- **fenestration-code-tools**
+  TypeScript library of window code checks for US projects: IRC R310 egress clear opening, California Title 24 (2025) window U-factor and SHGC limits by ZIP code, and U-factor, R-value and design-pressure unit conversions. Each value is tested against its source data file; MIT licensed.
+  *Website: [nexwd.com](https://nexwd.com/en/tools) · GitHub: [aigoup/fenestration-code-tools](https://github.com/aigoup/fenestration-code-tools)*
+
 ## Parametric & Computational Design
 
 - **Dynamo**

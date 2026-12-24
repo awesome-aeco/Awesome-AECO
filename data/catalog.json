@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
   "tool_schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
-  "generated_at": "2026-12-24T00:44:19Z",
+  "generated_at": "2026-12-24T00:46:07Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 400,
+    "total_entries": 401,
     "categories": 17,
-    "github_repos": 348,
-    "enriched_repos": 348,
+    "github_repos": 349,
+    "enriched_repos": 349,
     "archived_repos": 0,
     "profiled_entries": 9,
     "fetch_errors": 0
@@ -848,7 +848,7 @@
         "full_name": "LTplus-AG/ifc-lite",
         "stars": 545,
         "forks": 145,
-        "open_issues": 238,
+        "open_issues": 236,
         "language": "TypeScript",
         "license": "MPL-2.0",
         "topics": [
@@ -868,7 +868,7 @@
           "webgpu"
         ],
         "archived": false,
-        "pushed_at": "2026-12-24T00:43:33Z",
+        "pushed_at": "2026-12-24T00:44:18Z",
         "default_branch": "main",
         "homepage": "https://ifclite.dev",
         "license_url": "https://github.com/LTplus-AG/ifc-lite/blob/main/LICENSE",
@@ -2436,7 +2436,7 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2026-12-24T00:43:33Z",
+        "pushed_at": "2026-12-24T00:45:05Z",
         "default_branch": "main",
         "homepage": "https://mutinybim.com",
         "license_url": "https://github.com/permitzip/mutinybim/blob/main/LICENSE",
@@ -2575,7 +2575,7 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "vynoriq-nameguard",
@@ -3256,7 +3256,7 @@
       ],
       "github": {
         "full_name": "HakanSeven12/OpenCADStudio",
-        "stars": 4705,
+        "stars": 4706,
         "forks": 621,
         "open_issues": 42,
         "language": "Rust",
@@ -3290,7 +3290,7 @@
         "license_url": "https://github.com/HakanSeven12/OpenCADStudio/blob/main/LICENSE",
         "error": null,
         "stars_prev": 4705,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -4626,7 +4626,7 @@
         "license": "Apache-2.0",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-24T00:27:46Z",
+        "pushed_at": "2026-12-24T00:44:56Z",
         "default_branch": "master",
         "homepage": null,
         "license_url": "https://github.com/elalish/manifold/blob/master/LICENSE",
@@ -10513,8 +10513,8 @@
         "homepage": "https://www.mcp-for-blender.com/",
         "license_url": "https://github.com/ahujasid/mcp-for-blender/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 40973,
-        "stars_delta": 1
+        "stars_prev": 40974,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -10813,7 +10813,7 @@
       "github": {
         "full_name": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
         "stars": 514,
-        "forks": 117,
+        "forks": 118,
         "open_issues": 1,
         "language": "Python",
         "license": "MIT",
@@ -12280,8 +12280,8 @@
         "homepage": "https://pypi.org/project/autocad-mcp-pro/",
         "license_url": "https://github.com/U-C4N/Autocad-MCP/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 694,
-        "stars_delta": 1
+        "stars_prev": 695,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -15877,6 +15877,51 @@
       "license_source": "github",
       "profile": null,
       "is_new": false
+    },
+    {
+      "id": "vynoriq-title-block-reader",
+      "name": "Vynoriq Title Block Reader",
+      "category": "Project Management & Scheduling",
+      "description": "Free, open-source tool that builds a drawing register (number, title and revision) from a folder of PDF drawings in the browser. Files are not uploaded.",
+      "website": "https://vynoriq.com/tools/title-block-reader/",
+      "github_url": "https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/title-block-reader",
+      "github_repo": "vynoriq/free-tools",
+      "github_subpath": "suite/src/tools/title-block-reader",
+      "tags": [
+        "Scheduling"
+      ],
+      "github": {
+        "full_name": "vynoriq/free-tools",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "TypeScript",
+        "license": "MIT",
+        "topics": [
+          "background-removal",
+          "browser-tools",
+          "construction",
+          "pdf-tools",
+          "primavera-p6",
+          "typescript",
+          "urdu"
+        ],
+        "archived": false,
+        "pushed_at": "2026-12-21T20:21:53Z",
+        "default_branch": "main",
+        "homepage": "https://vynoriq.com/tools/",
+        "license_url": "https://github.com/vynoriq/free-tools/blob/main/LICENSE",
+        "error": null,
+        "stars_prev": null,
+        "stars_delta": null
+      },
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_url": "https://github.com/vynoriq/free-tools/blob/main/LICENSE",
+      "license_note": null,
+      "license_source": "github",
+      "profile": null,
+      "is_new": true
     },
     {
       "id": "vynoriq-transmittal-maker",

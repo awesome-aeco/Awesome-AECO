@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W52",
- "generated_at": "2026-12-24T00:44:19Z",
+ "generated_at": "2026-12-24T00:46:07Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -1530,7 +1530,7 @@
   "open-cad-studio": {
    "name": "Open CAD Studio",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 4705,
+   "stars": 4706,
    "archived": false
   },
   "open-calc-studio": {
@@ -2310,6 +2310,12 @@
   "vynoriq-planmark": {
    "name": "Vynoriq PlanMark",
    "category": "Cost Estimation & Quantity Takeoff",
+   "stars": 1,
+   "archived": false
+  },
+  "vynoriq-title-block-reader": {
+   "name": "Vynoriq Title Block Reader",
+   "category": "Project Management & Scheduling",
    "stars": 1,
    "archived": false
   },

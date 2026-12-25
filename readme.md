@@ -1192,6 +1192,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source (Apache-2.0) local-first Rust CLI and agentic workflow framework that wraps AECO software APIs and desktop sidecars into composable plain-text `.app` and `.flo` workflows for terminal AI agents.
   *Website: [aware-aeco.com](https://aware-aeco.com/) · GitHub: [aware-aeco/aware](https://github.com/aware-aeco/aware)*
 
+- **TensorNode MCP server**
+  Read-only MCP server that analyses beams, calculates section properties and looks up structural design modules. Free to use without an account; the source is not published.
+  *Website: [tensornodehq.com](https://tensornodehq.com/agents/)*
+
 ## Digital Twins
 
 - **iTwin.js**

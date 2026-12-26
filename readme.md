@@ -1643,6 +1643,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **PreConstruct AI**
   Takeoff and estimating from PDF drawing sets for drywall, concrete and wood framing subcontractors, with the sheet and the arithmetic shown beside each quantity read from the drawings. Paid software; the calculators on the site are free.
   *Website: [preconstructai.com](https://preconstructai.com/)*
+
 - **Atesen Tool Sets for Bluebeam Revu**
   Paid Tool Chest files (.btx) for electrical, mechanical/HVAC, and fire protection plus plumbing takeoff in Bluebeam Revu 20 and 21. The count, length and area tools carry a trade, system, CSI cost code and waste allowance, so the Markups list summary groups quantities by trade.
   *Website: [atesensoftware.com](https://atesensoftware.com/bluebeam-tool-sets/)*

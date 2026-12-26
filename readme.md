@@ -1500,6 +1500,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Form347**
   Fills the U.S. Department of Labor WH-347 weekly certified payroll form for Davis-Bacon construction contracts from a QuickBooks Online, Gusto, CSV or Excel payroll export. It checks overtime, wage determination rates, fringe credit and apprentices in the browser before writing the PDF.
   *Website: [wh347.atesensoftware.com](https://wh347.atesensoftware.com/)*
+
 - **Kaneo**
   MIT-licensed project management platform with Kanban boards, backlogs, Gantt charts, time tracking, free custom OIDC SSO, REST API, and a built-in MCP endpoint.
   *Website: [kaneo.app](https://kaneo.app/) · GitHub: [usekaneo/kaneo](https://github.com/usekaneo/kaneo)*
@@ -1697,6 +1698,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Steel Weight Calculator**
   Free browser calculator for structural steel weights: IPE, HEA, HEB and UPN sections by length and quantity, plus plates and flat bars, with a running list, total tonnage and CSV export. Uses nominal EN section values and is MIT licensed.
   *Website: [ultratechai.github.io](https://ultratechai.github.io/steel-weight-calculator/) · GitHub: [ultratechai/steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**
@@ -1812,6 +1814,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Structural Model Checks**
   Twelve small beam, frame, truss and column problems with exact answers (23 values in CSV), for verifying a SAP2000, ETABS or OpenSees setup before modelling a building, with a Python 2D frame solver and notes on common mismatches. Licensed MIT.
   *GitHub: [sharifpr-ir/structural-model-checks](https://github.com/sharifpr-ir/structural-model-checks)*
+
+- **NVIDIA SimReady Assets**
+  Open-source dataset of simulation-ready OpenUSD (`simready_usd`) 3D assets with physics and packaging metadata, covering building systems, appliances, equipment, and props for digital twins, rendering, and robotics simulation. Licensed CC BY 4.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/nvidia/simready-assets)*
 
 ## FAQ
 

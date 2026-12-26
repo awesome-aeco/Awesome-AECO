@@ -10,6 +10,8 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 >
 > **Built an AECO tool?** [Submit it via the 1-minute form](https://github.com/awesome-aeco/Awesome-AECO/issues/new?template=suggest-resource.yml) (no Git required) or open a PR. Listed tools are automatically indexed in [awesome-aeco.org](https://awesome-aeco.org/awesome/), `catalog.json`, `llms.txt`, and `awesome-aeco-mcp`.
 >
+> **Find this useful?** [Star `awesome-aeco/Awesome-AECO` on GitHub](https://github.com/awesome-aeco/Awesome-AECO) so more AECO developers and coding agents discover it.
+>
 > **Stay updated:** Subscribe to the [Open AECO Digest newsletter](https://awesomeaeco.substack.com) or [RSS feed](https://awesome-aeco.org/feed.xml), and follow on [LinkedIn](https://www.linkedin.com/company/awesome-aeco), [X](https://x.com/Awesome_AECO), [Bluesky](https://bsky.app/profile/awesome-aeco.org), and [YouTube](https://www.youtube.com/@Awesome-AECO).
 
 ## Contents
@@ -32,6 +34,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   - [GIS \& Mapping](#gis--mapping)
   - [Project Management \& Scheduling](#project-management--scheduling)
   - [Cost Estimation \& Quantity Takeoff](#cost-estimation--quantity-takeoff)
+  - [Open-Source ERP \& Business Operations](#open-source-erp--business-operations)
   - [Sample Models \& Datasets](#sample-models--datasets)
   - [FAQ](#faq)
   - [Related Lists](#related-lists)
@@ -1497,6 +1500,37 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Form347**
   Fills the U.S. Department of Labor WH-347 weekly certified payroll form for Davis-Bacon construction contracts from a QuickBooks Online, Gusto, CSV or Excel payroll export. It checks overtime, wage determination rates, fringe credit and apprentices in the browser before writing the PDF.
   *Website: [wh347.atesensoftware.com](https://wh347.atesensoftware.com/)*
+- **Kaneo**
+  MIT-licensed project management platform with Kanban boards, backlogs, Gantt charts, time tracking, free custom OIDC SSO, REST API, and a built-in MCP endpoint.
+  *Website: [kaneo.app](https://kaneo.app/) · GitHub: [usekaneo/kaneo](https://github.com/usekaneo/kaneo)*
+
+- **Vikunja**
+  Go and Vue task management platform supporting list, Kanban, table, and Gantt views with dependency arrows, CalDAV sync, free OIDC/LDAP authentication, and a built-in MCP server.
+  *Website: [vikunja.io](https://vikunja.io/) · GitHub: [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja)*
+
+- **Leantime**
+  Goals-focused project management system built on PHP and MySQL with Kanban boards, Gantt timelines, free timesheets, free OIDC/LDAP SSO, and a bundled MCP server plugin.
+  *GitHub: [Leantime/leantime](https://github.com/Leantime/leantime)*
+
+- **Plane**
+  Open-core agile issue, cycle, and module tracker with list, board, spreadsheet, calendar, and Gantt views, native webhooks, and an official MCP server; SAML/OIDC SSO and time tracking require paid tiers.
+  *Website: [plane.so](https://plane.so/) · GitHub: [makeplane/plane](https://github.com/makeplane/plane)*
+
+- **WeKan**
+  MIT-licensed Kanban board platform with swimlanes and native enterprise authentication including OIDC, LDAP, SAML, CAS, Kerberos, and passkeys.
+  *Website: [wekan.fi](https://wekan.fi/) · GitHub: [wekan/wekan](https://github.com/wekan/wekan)*
+
+- **Taiga**
+  Open-source Scrum and Kanban project tracker featuring sprint backlogs, story points, burndown charts, epics, REST API, and JSON project export.
+  *GitHub: [taigaio/taiga-back](https://github.com/taigaio/taiga-back)*
+
+- **Redmine**
+  Ruby on Rails issue tracking and project management platform with role-based access control, custom workflows, Gantt charts, built-in time tracking, and a REST API.
+  *GitHub: [redmine/redmine](https://github.com/redmine/redmine)*
+
+- **Kanboard**
+  Minimalist MIT-licensed Kanban board backed by PHP and optional SQLite, featuring automation rules and a JSON-RPC API.
+  *Website: [kanboard.org](https://kanboard.org/) · GitHub: [kanboard/kanboard](https://github.com/kanboard/kanboard)*
 
 ## Cost Estimation & Quantity Takeoff
 
@@ -1663,6 +1697,39 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Steel Weight Calculator**
   Free browser calculator for structural steel weights: IPE, HEA, HEB and UPN sections by length and quantity, plus plates and flat bars, with a running list, total tonnage and CSV export. Uses nominal EN section values and is MIT licensed.
   *Website: [ultratechai.github.io](https://ultratechai.github.io/steel-weight-calculator/) · GitHub: [ultratechai/steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator)*
+## Open-Source ERP & Business Operations
+
+- **ERPNext**
+  Full-suite GPL-3.0 ERP built on the MIT-licensed Frappe Framework, unifying general ledger accounting, procurement, MRP, HR, timesheets, project billing, auto-generated REST APIs, and regional e-invoicing compliance.
+  *GitHub: [frappe/erpnext](https://github.com/frappe/erpnext)*
+
+- **Aureus ERP**
+  MIT-licensed modular ERP built on Laravel and FilamentPHP covering accounting, purchasing, inventory, manufacturing, HR, CRM, and RBAC with zero per-seat fees.
+  *GitHub: [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp)*
+
+- **Dolibarr**
+  Lightweight PHP and SQL ERP/CRM suite with opt-in modules for double-entry accounting, proposals, contracts, stock, projects, a built-in Module Builder, and an OpenAPI REST interface.
+  *Website: [dolibarr.org](https://www.dolibarr.org/) · GitHub: [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)*
+
+- **Tryton**
+  Modular Python and PostgreSQL ERP featuring strict double-entry and analytic accounting, built-in data historization, project time-and-materials billing, and five-year LTS releases with automated migrations.
+  *GitHub: [tryton/tryton](https://github.com/tryton/tryton)*
+
+- **iDempiere**
+  Community-driven Java and PostgreSQL enterprise ERP built on a hot-pluggable OSGi architecture with native multi-tenancy, costing, supply chain, and built-in OIDC SSO and MFA.
+  *Website: [idempiere.org](https://idempiere.org/) · GitHub: [idempiere/idempiere](https://github.com/idempiere/idempiere)*
+
+- **Apache OFBiz**
+  Apache-2.0 enterprise Java ERP framework providing an Entity Engine, Service Engine, general ledger, fixed assets, warehousing, MRP, and REST/SOAP APIs for bespoke system builds.
+  *Website: [ofbiz.apache.org](https://ofbiz.apache.org/) · GitHub: [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework)*
+
+- **Krayin CRM**
+  MIT-licensed CRM built on Laravel and Vue.js for managing leads, contacts, quotes, sales pipelines, custom attributes, and email parsing.
+  *GitHub: [krayin/laravel-crm](https://github.com/krayin/laravel-crm)*
+
+- **InvenTree**
+  Open-source Python and Django inventory, parts, and stock management system with BOM tracking, REST API, and an official Model Context Protocol plugin.
+  *Website: [inventree.org](https://inventree.org/) · GitHub: [inventree/InvenTree](https://github.com/inventree/InvenTree)*
 
 ## Sample Models & Datasets
 
@@ -1816,6 +1883,9 @@ Use the [Suggest a resource form](https://github.com/awesome-aeco/Awesome-AECO/i
 ## Contribute
 
 Contributions welcome! Read the [contribution guidelines](https://github.com/awesome-aeco/Awesome-AECO/blob/main/contributing.md) first.
+
+- **Support the list:** If this directory saved you time, [star `awesome-aeco/Awesome-AECO` on GitHub](https://github.com/awesome-aeco/Awesome-AECO) and share it with your team.
+- **Featured in Awesome AECO badge:** If your project is listed, embed the [Featured in Awesome AECO badge](https://github.com/awesome-aeco/Awesome-AECO/tree/main/badges) in your README so visitors can discover related open-source AECO tools.
 
 ## License
 

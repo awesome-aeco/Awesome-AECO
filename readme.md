@@ -1459,7 +1459,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [dnoe/xerlint](https://github.com/dnoe/xerlint)*
 
 - **SAM Scheduler**
-  SAM Scheduler opens, edits and saves XER schedule files. Trace the critical path, check float, compare two updates to see which activity moved the finish, and save a new XER.
+  Free, open-source project scheduling for construction, on Windows and macOS or in the browser. Covers the critical path, resources and costs, progress and delay analysis; opens and saves XER, MSPDI XML, MPX and Excel, and includes an MCP server for AI agents.
   *Website: [samandsain.com](https://samandsain.com/sam-schedule) · GitHub: [SamandSain/sam-scheduler](https://github.com/SamandSain/sam-scheduler)*
 
 - **Equipment Availability Calculator**

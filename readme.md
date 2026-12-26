@@ -984,6 +984,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Model Context Protocol server and Unreal Editor plugin enabling AI assistants to build, light, and automate scenes in Unreal Engine 5.
   *GitHub: [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp)*
 
+- **GetFacade**
+  Redesigns a building exterior on its own photo with real manufacturer products, then prices it and documents it in a PDF album.
+  *Website: [getfacade.ai](https://getfacade.ai/)*
+
 ## Construction Automation & Robotics
 
 - **ROS 2 (Robot Operating System)**

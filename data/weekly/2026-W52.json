@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W52",
- "generated_at": "2026-12-26T19:28:57Z",
+ "generated_at": "2026-12-26T19:32:56Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -157,6 +157,12 @@
    "name": "ArchSight AIOS",
    "category": "AI & Automation for AECO",
    "stars": 39,
+   "archived": false
+  },
+  "atesen-tool-sets-for-bluebeam-revu": {
+   "name": "Atesen Tool Sets for Bluebeam Revu",
+   "category": "Cost Estimation & Quantity Takeoff",
+   "stars": null,
    "archived": false
   },
   "atlas-cmms": {
@@ -723,6 +729,12 @@
    "stars": 19,
    "archived": false
   },
+  "drawform": {
+   "name": "Drawform",
+   "category": "Cost Estimation & Quantity Takeoff",
+   "stars": null,
+   "archived": false
+  },
   "drive-it": {
    "name": "Drive It",
    "category": "Revit Plugins & Extensions",
@@ -924,6 +936,12 @@
   "form347": {
    "name": "Form347",
    "category": "Project Management & Scheduling",
+   "stars": null,
+   "archived": false
+  },
+  "framingblueprint": {
+   "name": "FramingBlueprint",
+   "category": "Cost Estimation & Quantity Takeoff",
    "stars": null,
    "archived": false
   },
@@ -1137,6 +1155,12 @@
    "stars": 441,
    "archived": false
   },
+  "houtvergelijker": {
+   "name": "Houtvergelijker",
+   "category": "Cost Estimation & Quantity Takeoff",
+   "stars": null,
+   "archived": false
+  },
   "hvac-sizing-tools": {
    "name": "HVAC Sizing Tools",
    "category": "Cost Estimation & Quantity Takeoff",
@@ -1302,7 +1326,7 @@
   "iobroker": {
    "name": "ioBroker",
    "category": "IoT & Smart Buildings",
-   "stars": 1398,
+   "stars": 1399,
    "archived": false
   },
   "iso-19650-revit-sheet-naming-templates-qa-cli": {
@@ -1749,6 +1773,12 @@
    "stars": 624,
    "archived": false
   },
+  "p6-import-check": {
+   "name": "P6 Import Check",
+   "category": "Project Management & Scheduling",
+   "stars": null,
+   "archived": false
+  },
   "p6xer-mcp-server": {
    "name": "p6xer-mcp-server",
    "category": "Project Management & Scheduling",
@@ -1843,6 +1873,12 @@
    "name": "pprepair",
    "category": "GIS & Mapping",
    "stars": 63,
+   "archived": false
+  },
+  "preconstruct-ai": {
+   "name": "PreConstruct AI",
+   "category": "Cost Estimation & Quantity Takeoff",
+   "stars": null,
    "archived": false
   },
   "prepair": {

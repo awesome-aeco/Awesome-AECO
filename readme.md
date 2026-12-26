@@ -1490,6 +1490,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free printable checklist from ScopeOps by Venward for recording proposed scope changes, documenting acceptance of the exact version, and reconciling billing separately. It gives construction project teams a blank checklist and a clearly fictional worked example of a variation that changes a delivery date without changing the fee.
   *Website: [scopeops.venward.io](https://scopeops.venward.io/scopeops/#scope-variation-checklist)*
 
+- **P6 Import Check**
+  Browser-based check that compares an activity update spreadsheet with a Primavera P6 export (XLSX, CSV or XER) taken after the import, and lists each status, date, percent and duration that P6 does not hold as sent. Files are read in the browser and are not uploaded.
+  *Website: [p6check.atesensoftware.com](https://p6check.atesensoftware.com/)*
+
 - **Form347**
   Fills the U.S. Department of Labor WH-347 weekly certified payroll form for Davis-Bacon construction contracts from a QuickBooks Online, Gusto, CSV or Excel payroll export. It checks overtime, wage determination rates, fringe credit and apprentices in the browser before writing the PDF.
   *Website: [wh347.atesensoftware.com](https://wh347.atesensoftware.com/)*

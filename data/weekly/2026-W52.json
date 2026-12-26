@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W52",
- "generated_at": "2026-12-26T19:32:56Z",
+ "generated_at": "2026-12-26T19:38:15Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -117,6 +117,12 @@
    "stars": 216,
    "archived": false
   },
+  "apache-ofbiz": {
+   "name": "Apache OFBiz",
+   "category": "Open-Source ERP & Business Operations",
+   "stars": 1192,
+   "archived": false
+  },
   "aps-aec-data-model-mcp": {
    "name": "APS AEC Data Model MCP",
    "category": "AI & Automation for AECO",
@@ -175,6 +181,12 @@
    "name": "au-construction-ai-estimator",
    "category": "Cost Estimation & Quantity Takeoff",
    "stars": 0,
+   "archived": false
+  },
+  "aureus-erp": {
+   "name": "Aureus ERP",
+   "category": "Open-Source ERP & Business Operations",
+   "stars": 12554,
    "archived": false
   },
   "autocad-mcp": {
@@ -378,7 +390,7 @@
   "blender-skills": {
    "name": "Blender Skills",
    "category": "ArchViz & Rendering",
-   "stars": 7670,
+   "stars": 7671,
    "archived": false
   },
   "blendergis": {
@@ -711,6 +723,12 @@
    "stars": null,
    "archived": false
   },
+  "dolibarr": {
+   "name": "Dolibarr",
+   "category": "Open-Source ERP & Business Operations",
+   "stars": 8014,
+   "archived": false
+  },
   "dooza-free-pdf-takeoff-tool": {
    "name": "Dooza Free PDF Takeoff Tool",
    "category": "Cost Estimation & Quantity Takeoff",
@@ -883,6 +901,12 @@
    "name": "Equipment Availability Calculator",
    "category": "Project Management & Scheduling",
    "stars": null,
+   "archived": false
+  },
+  "erpnext": {
+   "name": "ERPNext",
+   "category": "Open-Source ERP & Business Operations",
+   "stars": 42514,
    "archived": false
   },
   "estimatorsuite": {
@@ -1116,7 +1140,7 @@
   "home-assistant": {
    "name": "Home Assistant",
    "category": "IoT & Smart Buildings",
-   "stars": 93292,
+   "stars": 93293,
    "archived": false
   },
   "honeybee-energy": {
@@ -1183,6 +1207,12 @@
    "name": "HYWE",
    "category": "Parametric & Computational Design",
    "stars": 13,
+   "archived": false
+  },
+  "idempiere": {
+   "name": "iDempiere",
+   "category": "Open-Source ERP & Business Operations",
+   "stars": 688,
    "archived": false
   },
   "idfkit-mcp": {
@@ -1323,6 +1353,12 @@
    "stars": 76,
    "archived": false
   },
+  "inventree": {
+   "name": "InvenTree",
+   "category": "Open-Source ERP & Business Operations",
+   "stars": 8264,
+   "archived": false
+  },
   "iobroker": {
    "name": "ioBroker",
    "category": "IoT & Smart Buildings",
@@ -1347,10 +1383,28 @@
    "stars": 3300,
    "archived": false
   },
+  "kanboard": {
+   "name": "Kanboard",
+   "category": "Project Management & Scheduling",
+   "stars": 10028,
+   "archived": false
+  },
+  "kaneo": {
+   "name": "Kaneo",
+   "category": "Project Management & Scheduling",
+   "stars": 10189,
+   "archived": false
+  },
   "kit-ifc-examples": {
    "name": "KIT IFC Examples",
    "category": "Sample Models & Datasets",
    "stars": null,
+   "archived": false
+  },
+  "krayin-crm": {
+   "name": "Krayin CRM",
+   "category": "Open-Source ERP & Business Operations",
+   "stars": 24433,
    "archived": false
   },
   "ladybug-tools": {
@@ -1369,6 +1423,12 @@
    "name": "LCAx",
    "category": "Energy & Sustainability",
    "stars": 79,
+   "archived": false
+  },
+  "leantime": {
+   "name": "Leantime",
+   "category": "Project Management & Scheduling",
+   "stars": 12264,
    "archived": false
   },
   "level-commercial-building-value-trade-expenditure-calculator": {
@@ -1788,7 +1848,7 @@
   "pascal-editor": {
    "name": "Pascal Editor",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 26911,
+   "stars": 26912,
    "archived": false
   },
   "pdal": {
@@ -1819,6 +1879,12 @@
    "name": "PlanDL",
    "category": "CAD (Computer-Aided Design)",
    "stars": 1,
+   "archived": false
+  },
+  "plane": {
+   "name": "Plane",
+   "category": "Project Management & Scheduling",
+   "stars": 64703,
    "archived": false
   },
   "planispan": {
@@ -1999,6 +2065,12 @@
    "name": "RCC4All",
    "category": "BIM (Building Information Modeling)",
    "stars": 5,
+   "archived": false
+  },
+  "redmine": {
+   "name": "Redmine",
+   "category": "Project Management & Scheduling",
+   "stars": 6124,
    "archived": false
   },
   "revit-add-in-manager": {
@@ -2307,6 +2379,12 @@
    "stars": null,
    "archived": false
   },
+  "taiga": {
+   "name": "Taiga",
+   "category": "Project Management & Scheduling",
+   "stars": 859,
+   "archived": false
+  },
   "takeoffcraft": {
    "name": "TakeoffCraft",
    "category": "Cost Estimation & Quantity Takeoff",
@@ -2373,6 +2451,12 @@
    "stars": 16,
    "archived": false
   },
+  "tryton": {
+   "name": "Tryton",
+   "category": "Open-Source ERP & Business Operations",
+   "stars": 252,
+   "archived": false
+  },
   "union-mcp-bim-server": {
    "name": "UNION MCP BIM Server",
    "category": "AI & Automation for AECO",
@@ -2395,6 +2479,12 @@
    "name": "val3dity",
    "category": "GIS & Mapping",
    "stars": 114,
+   "archived": false
+  },
+  "vikunja": {
+   "name": "Vikunja",
+   "category": "Project Management & Scheduling",
+   "stars": 6484,
    "archived": false
   },
   "voxelization-toolkit": {
@@ -2431,6 +2521,12 @@
    "name": "Vynoriq XER Viewer",
    "category": "Project Management & Scheduling",
    "stars": 1,
+   "archived": false
+  },
+  "wekan": {
+   "name": "WeKan",
+   "category": "Project Management & Scheduling",
+   "stars": 21203,
    "archived": false
   },
   "wntr": {

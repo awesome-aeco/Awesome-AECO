@@ -1643,6 +1643,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **FramingBlueprint**
   Free browser-local carpentry and deck framing calculators for stair stringers, roof rafters, deck joists, deck beams, and board feet, with 1/16-inch framing-square SVG blueprints and IRC R311.7 and AWC DCA-6 presets.
   *Website: [framingblueprint.com](https://framingblueprint.com/)*
+
 - **Steel Weight Calculator**
   Free browser calculator for structural steel weights: IPE, HEA, HEB and UPN sections by length and quantity, plus plates and flat bars, with a running list, total tonnage and CSV export. Uses nominal EN section values and is MIT licensed.
   *Website: [ultratechai.github.io](https://ultratechai.github.io/steel-weight-calculator/) · GitHub: [ultratechai/steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator)*

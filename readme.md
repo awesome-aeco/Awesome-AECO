@@ -1620,6 +1620,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Pour Sheet Batch calculates concrete volumes and material costs for multiple driveways from CSV, JSON or formatted notes. Estimators can specify separate thicknesses for the slab and flared apron, flag incomplete rows for follow-up and print an estimate for each job.
   *Website: [pour-sheet.s4791239.chatgpt.site](https://pour-sheet.s4791239.chatgpt.site/batch/)*
 
+- **PreConstruct AI**
+  Takeoff and estimating from PDF drawing sets for drywall, concrete and wood framing subcontractors, with the sheet and the arithmetic shown beside each quantity read from the drawings. Paid software; the calculators on the site are free.
+  *Website: [preconstructai.com](https://preconstructai.com/)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

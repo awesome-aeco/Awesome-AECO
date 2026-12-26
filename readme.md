@@ -1620,6 +1620,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Pour Sheet Batch calculates concrete volumes and material costs for multiple driveways from CSV, JSON or formatted notes. Estimators can specify separate thicknesses for the slab and flared apron, flag incomplete rows for follow-up and print an estimate for each job.
   *Website: [pour-sheet.s4791239.chatgpt.site](https://pour-sheet.s4791239.chatgpt.site/batch/)*
 
+- **Atesen Tool Sets for Bluebeam Revu**
+  Paid Tool Chest files (.btx) for electrical, mechanical/HVAC, and fire protection plus plumbing takeoff in Bluebeam Revu 20 and 21. The count, length and area tools carry a trade, system, CSI cost code and waste allowance, so the Markups list summary groups quantities by trade.
+  *Website: [atesensoftware.com](https://atesensoftware.com/bluebeam-tool-sets/)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**

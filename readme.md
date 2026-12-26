@@ -1478,6 +1478,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free printable checklist from ScopeOps by Venward for recording proposed scope changes, documenting acceptance of the exact version, and reconciling billing separately. It gives construction project teams a blank checklist and a clearly fictional worked example of a variation that changes a delivery date without changing the fee.
   *Website: [scopeops.venward.io](https://scopeops.venward.io/scopeops/#scope-variation-checklist)*
 
+- **Form347**
+  Fills the U.S. Department of Labor WH-347 weekly certified payroll form for Davis-Bacon construction contracts from a QuickBooks Online, Gusto, CSV or Excel payroll export. It checks overtime, wage determination rates, fringe credit and apprentices in the browser before writing the PDF.
+  *Website: [wh347.atesensoftware.com](https://wh347.atesensoftware.com/)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

@@ -1819,6 +1819,42 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source dataset of simulation-ready OpenUSD (`simready_usd`) 3D assets with physics and packaging metadata, covering building systems, appliances, equipment, and props for digital twins, rendering, and robotics simulation. Licensed CC BY 4.0.
   *Website: [huggingface.co](https://huggingface.co/datasets/nvidia/simready-assets)*
 
+- **Zero-To-CAD 1M**
+  One million synthetic, executable parametric CAD construction sequences from Autodesk AI Lab for text-to-3D and image-to-3D CAD generation. Licensed Apache 2.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/ADSKAILab/Zero-To-CAD-1m)*
+
+- **FloorPlanCAD**
+  Architectural CAD floor plan dataset of 5,308 samples packaged in FiftyOne format for symbol spotting and object detection on drawings. Licensed CC BY-SA 4.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/Voxel51/FloorPlanCAD)*
+
+- **sand3d-cad**
+  Dataset of 24,495 3D objects written as short Python programs paired with their generated OpenUSD files for code-driven 3D and CAD modeling. Licensed CC BY 4.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/Sandflow/sand3d-cad)*
+
+- **Parametric CAD Generation Dataset (FreeCAD)**
+  Dataset of parametric CAD parts built for FreeCAD generation and benchmarking, pairing part identifiers with per-row CAD assets. Licensed Apache 2.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/gnucleus-ai/cad-gen-freecad)*
+
+- **Drone Building Scans**
+  Drone photogrammetry test datasets for two commercial buildings in the Minneapolis suburbs, including full image sets with GPS, solved camera poses, and finished 3D models. Licensed CC BY 4.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/Matt1up/drone-building-scans)*
+
+- **Lithuania 0.5 m Compact LiDAR Tiles (TLI1)**
+  Nationwide 0.5 m resolution LiDAR elevation and relief tiles derived from official Lithuanian open geospatial data (`Lidar_DR_LT` 2025). Licensed CC BY 4.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/JonassSp/tenai-lithuania-lidar)*
+
+- **World buildings**
+  Global 3D building dataset covering every building with a known height and its published source attributes, rebuilt from Overture Maps releases. Licensed ODbL 1.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/milleleaf/world-buildings)*
+
+- **Floorplan Image Dataset**
+  Curated dataset of architectural floorplan images for visual retrieval and computer-vision research. Licensed MIT.
+  *Website: [huggingface.co](https://huggingface.co/datasets/JoaoMigSilva/floorplans)*
+
+- **Construction Safety Dataset (Roboflow 100)**
+  Real-world construction site object detection dataset for PPE and site safety vision models, formatted for YOLO training and evaluation. Licensed CC BY 4.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/LibreYOLO/construction-safety-gsnvb)*
+
 ## FAQ
 
 ### What is AECO?

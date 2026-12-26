@@ -1,30 +1,22 @@
 # Awesome AECO — Weekly Movers & Shakers
 
-*Generated: `2026-12-26T20:48:58Z` · Entries: **435** · GitHub Repos: **369** · Categories: **18***
+*Generated: `2026-12-26T20:52:49Z` · Entries: **444** · GitHub Repos: **369** · Categories: **18***
 
 ## Fastest-Growing Repositories
 
 1. **[freecad-mcp](https://github.com/neka-nat/freecad-mcp)** (`+3,658` stars → `3,890` total) — *CAD (Computer-Aided Design)* · Python · MIT
    Model Context Protocol server enabling AI assistants to inspect, create, and automate 3D CAD models in FreeCAD.
-2. **[Blender MCP](https://github.com/ahujasid/mcp-for-blender)** (`+10` stars → `41,576` total) — *ArchViz & Rendering* · Python · GPL-3.0
-   Model Context Protocol server and Blender addon enabling AI assistants to inspect, model, shade, and render 3D scenes in Blender.
-3. **[Pascal Editor](https://github.com/pascalorg/editor)** (`+3` stars → `26,915` total) — *CAD (Computer-Aided Design)* · TypeScript · MIT
-   Open-source, local-first 3D building editor built with React Three Fiber and WebGPU. Runs in the browser or from the CLI, and connects AI agents through MCP.
-4. **[Blender Skills](https://github.com/EL4CTEO/blender-skills)** (`+2` stars → `7,673` total) — *ArchViz & Rendering* · Python · MIT
-   Collection of AI agent skills for Blender modeling, geometry nodes, materials, and rendering workflows across Claude Code, Codex, and Gemini CLI.
-5. **[AutoCAD MCP](https://github.com/U-C4N/Autocad-MCP)** (`+2` stars → `721` total) — *AI & Automation for AECO* · Python · MIT
-   Model Context Protocol server for AutoCAD providing over 240 tools to draw, edit, and read DWG and DXF drawings via live COM automation or headless `ezdxf`.
-6. **[Vikunja](https://github.com/go-vikunja/vikunja)** (`+2` stars → `6,486` total) — *Project Management & Scheduling* · Go · AGPL-3.0
-   Go and Vue task management platform supporting list, Kanban, table, and Gantt views with dependency arrows, CalDAV sync, free OIDC/LDAP authentication, and a built-in MCP server.
-7. **[ERPNext](https://github.com/frappe/erpnext)** (`+2` stars → `42,516` total) — *Open-Source ERP & Business Operations* · Python · GPL-3.0
-   Full-suite GPL-3.0 ERP built on the MIT-licensed Frappe Framework, unifying general ledger accounting, procurement, MRP, HR, timesheets, project billing, auto-generated REST APIs, and regional e-invoicing compliance.
-8. **[xeokit BIM Viewer](https://github.com/xeokit/xeokit-bim-viewer)** (`+1` stars → `578` total) — *BIM (Building Information Modeling)* · JavaScript · AGPL-3.0
-   Bundled BIM Viewer built on top of xeokit SDK with features like measurements, tree view explorer, annotations, slicing, first-person navigation.
-9. **[FreeCAD](https://github.com/FreeCAD/FreeCAD)** (`+1` stars → `37,001` total) — *CAD (Computer-Aided Design)* · C++ · LGPL-2.1
-   Free, open-source parametric 3D CAD modeler with a modular architecture. Includes an Arch Workbench for BIM and supports exporting to IFC, DWG, and STEP.
-10. **[CGAL](https://github.com/CGAL/cgal)** (`+1` stars → `6,171` total) — *CAD (Computer-Aided Design)* · C++ · —
-   Computational Geometry Algorithms Library providing C++ data structures and algorithms for meshes, triangulations, boolean operations, and surface reconstruction.
+2. **[Home Assistant](https://github.com/home-assistant/core)** (`+1` stars → `93,295` total) — *IoT & Smart Buildings* · Python · Apache-2.0
+   Platform for smart home automation and IoT device integration with a focus on local control and privacy.
 
 ## Newly Added Entries
 
-- **[NVIDIA SimReady Assets](https://huggingface.co/datasets/nvidia/simready-assets)** (*Sample Models & Datasets*): Open-source dataset of simulation-ready OpenUSD (`simready_usd`) 3D assets with physics and packaging metadata, covering building systems, appliances, equipment, and props for digital twins, rendering, and robotics simulation. Licensed CC BY 4.0.
+- **[Zero-To-CAD 1M](https://huggingface.co/datasets/ADSKAILab/Zero-To-CAD-1m)** (*Sample Models & Datasets*): One million synthetic, executable parametric CAD construction sequences from Autodesk AI Lab for text-to-3D and image-to-3D CAD generation. Licensed Apache 2.0.
+- **[FloorPlanCAD](https://huggingface.co/datasets/Voxel51/FloorPlanCAD)** (*Sample Models & Datasets*): Architectural CAD floor plan dataset of 5,308 samples packaged in FiftyOne format for symbol spotting and object detection on drawings. Licensed CC BY-SA 4.0.
+- **[sand3d-cad](https://huggingface.co/datasets/Sandflow/sand3d-cad)** (*Sample Models & Datasets*): Dataset of 24,495 3D objects written as short Python programs paired with their generated OpenUSD files for code-driven 3D and CAD modeling. Licensed CC BY 4.0.
+- **[Parametric CAD Generation Dataset (FreeCAD)](https://huggingface.co/datasets/gnucleus-ai/cad-gen-freecad)** (*Sample Models & Datasets*): Dataset of parametric CAD parts built for FreeCAD generation and benchmarking, pairing part identifiers with per-row CAD assets. Licensed Apache 2.0.
+- **[Drone Building Scans](https://huggingface.co/datasets/Matt1up/drone-building-scans)** (*Sample Models & Datasets*): Drone photogrammetry test datasets for two commercial buildings in the Minneapolis suburbs, including full image sets with GPS, solved camera poses, and finished 3D models. Licensed CC BY 4.0.
+- **[Lithuania 0.5 m Compact LiDAR Tiles (TLI1)](https://huggingface.co/datasets/JonassSp/tenai-lithuania-lidar)** (*Sample Models & Datasets*): Nationwide 0.5 m resolution LiDAR elevation and relief tiles derived from official Lithuanian open geospatial data (`Lidar_DR_LT` 2025). Licensed CC BY 4.0.
+- **[World buildings](https://huggingface.co/datasets/milleleaf/world-buildings)** (*Sample Models & Datasets*): Global 3D building dataset covering every building with a known height and its published source attributes, rebuilt from Overture Maps releases. Licensed ODbL 1.0.
+- **[Floorplan Image Dataset](https://huggingface.co/datasets/JoaoMigSilva/floorplans)** (*Sample Models & Datasets*): Curated dataset of architectural floorplan images for visual retrieval and computer-vision research. Licensed MIT.
+- **[Construction Safety Dataset (Roboflow 100)](https://huggingface.co/datasets/LibreYOLO/construction-safety-gsnvb)** (*Sample Models & Datasets*): Real-world construction site object detection dataset for PPE and site safety vision models, formatted for YOLO training and evaluation. Licensed CC BY 4.0.

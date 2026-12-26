@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W52",
- "generated_at": "2026-12-26T20:48:58Z",
+ "generated_at": "2026-12-26T20:52:49Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -633,6 +633,12 @@
    "stars": null,
    "archived": false
   },
+  "construction-safety-dataset-roboflow-100": {
+   "name": "Construction Safety Dataset (Roboflow 100)",
+   "category": "Sample Models & Datasets",
+   "stars": null,
+   "archived": false
+  },
   "construction-schedule-dataset-cambridge": {
    "name": "Construction Schedule Dataset (Cambridge)",
    "category": "Sample Models & Datasets",
@@ -757,6 +763,12 @@
    "name": "Drive It",
    "category": "Revit Plugins & Extensions",
    "stars": 0,
+   "archived": false
+  },
+  "drone-building-scans": {
+   "name": "Drone Building Scans",
+   "category": "Sample Models & Datasets",
+   "stars": null,
    "archived": false
   },
   "dronedb": {
@@ -939,10 +951,22 @@
    "stars": null,
    "archived": false
   },
+  "floorplan-image-dataset": {
+   "name": "Floorplan Image Dataset",
+   "category": "Sample Models & Datasets",
+   "stars": null,
+   "archived": false
+  },
   "floorplan-to-3d": {
    "name": "floorplan-to-3d",
    "category": "AI & Automation for AECO",
    "stars": 50,
+   "archived": false
+  },
+  "floorplancad": {
+   "name": "FloorPlanCAD",
+   "category": "Sample Models & Datasets",
+   "stars": null,
    "archived": false
   },
   "flopy": {
@@ -1140,7 +1164,7 @@
   "home-assistant": {
    "name": "Home Assistant",
    "category": "IoT & Smart Buildings",
-   "stars": 93294,
+   "stars": 93295,
    "archived": false
   },
   "honeybee-energy": {
@@ -1459,6 +1483,12 @@
    "name": "LibrePlan",
    "category": "Project Management & Scheduling",
    "stars": 363,
+   "archived": false
+  },
+  "lithuania-0-5-m-compact-lidar-tiles-tli1": {
+   "name": "Lithuania 0.5 m Compact LiDAR Tiles (TLI1)",
+   "category": "Sample Models & Datasets",
+   "stars": null,
    "archived": false
   },
   "livingbim": {
@@ -1851,6 +1881,12 @@
    "stars": 14,
    "archived": false
   },
+  "parametric-cad-generation-dataset-freecad": {
+   "name": "Parametric CAD Generation Dataset (FreeCAD)",
+   "category": "Sample Models & Datasets",
+   "stars": null,
+   "archived": false
+  },
   "pascal-editor": {
    "name": "Pascal Editor",
    "category": "CAD (Computer-Aided Design)",
@@ -2229,6 +2265,12 @@
    "stars": 5,
    "archived": false
   },
+  "sand3d-cad": {
+   "name": "sand3d-cad",
+   "category": "Sample Models & Datasets",
+   "stars": null,
+   "archived": false
+  },
   "scan-to-bim": {
    "name": "Scan-to-BIM",
    "category": "AI & Automation for AECO",
@@ -2547,6 +2589,12 @@
    "stars": 0,
    "archived": false
   },
+  "world-buildings": {
+   "name": "World buildings",
+   "category": "Sample Models & Datasets",
+   "stars": null,
+   "archived": false
+  },
   "xbim-toolkit": {
    "name": "xBIM Toolkit",
    "category": "BIM (Building Information Modeling)",
@@ -2593,6 +2641,12 @@
    "name": "Zea 4D Schedule Viewer",
    "category": "Project Management & Scheduling",
    "stars": 4,
+   "archived": false
+  },
+  "zero-to-cad-1m": {
+   "name": "Zero-To-CAD 1M",
+   "category": "Sample Models & Datasets",
+   "stars": null,
    "archived": false
   },
   "zexus": {

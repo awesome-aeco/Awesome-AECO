@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
   "tool_schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
-  "generated_at": "2026-12-26T20:48:58Z",
+  "generated_at": "2026-12-26T20:52:49Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 435,
+    "total_entries": 444,
     "categories": 18,
     "github_repos": 369,
     "enriched_repos": 369,
@@ -757,8 +757,8 @@
         "homepage": "https://xeokit.github.io/xeokit-sdk/examples/bimviewer.html",
         "license_url": "https://github.com/xeokit/xeokit-bim-viewer/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 577,
-        "stars_delta": 1
+        "stars_prev": 578,
+        "stars_delta": 0
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -2423,7 +2423,7 @@
         "full_name": "permitzip/mutinybim",
         "stars": 241,
         "forks": 80,
-        "open_issues": 486,
+        "open_issues": 481,
         "language": "TypeScript",
         "license": "Apache-2.0",
         "topics": [
@@ -2437,7 +2437,7 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2026-12-26T20:46:13Z",
+        "pushed_at": "2026-12-26T20:52:18Z",
         "default_branch": "main",
         "homepage": "https://mutinybim.com",
         "license_url": "https://github.com/permitzip/mutinybim/blob/main/LICENSE",
@@ -2704,7 +2704,7 @@
         "full_name": "FreeCAD/FreeCAD",
         "stars": 37001,
         "forks": 6682,
-        "open_issues": 4110,
+        "open_issues": 4111,
         "language": "C++",
         "license": "LGPL-2.1",
         "topics": [
@@ -2731,8 +2731,8 @@
         "homepage": "https://www.freecad.org",
         "license_url": "https://github.com/FreeCAD/FreeCAD/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 37000,
-        "stars_delta": 1
+        "stars_prev": 37001,
+        "stars_delta": 0
       },
       "license": "LGPL-2.1",
       "license_spdx": "LGPL-2.1",
@@ -3067,7 +3067,7 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2026-12-26T20:46:27Z",
+        "pushed_at": "2026-12-26T20:50:23Z",
         "default_branch": "main",
         "homepage": "https://archlang.uk/",
         "license_url": "https://github.com/ChanMeng666/archlang/blob/main/LICENSE",
@@ -3292,8 +3292,8 @@
         "homepage": "https://editor.pascal.app",
         "license_url": "https://github.com/pascalorg/editor/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 26912,
-        "stars_delta": 3
+        "stars_prev": 26915,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -3320,7 +3320,7 @@
         "full_name": "HakanSeven12/OpenCADStudio",
         "stars": 4777,
         "forks": 631,
-        "open_issues": 41,
+        "open_issues": 42,
         "language": "Rust",
         "license": "GPL-3.0",
         "topics": [
@@ -3351,8 +3351,8 @@
         "homepage": null,
         "license_url": "https://github.com/HakanSeven12/OpenCADStudio/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 4778,
-        "stars_delta": -1
+        "stars_prev": 4777,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -3392,8 +3392,8 @@
         "homepage": "https://savannah.gnu.org/projects/libredwg/",
         "license_url": "https://github.com/LibreDWG/libredwg/blob/master/COPYING",
         "error": null,
-        "stars_prev": 1744,
-        "stars_delta": -1
+        "stars_prev": 1743,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -4659,8 +4659,8 @@
         "homepage": "https://github.com/CGAL/cgal#readme",
         "license_url": "https://github.com/CGAL/cgal/blob/main/LICENSE.md",
         "error": null,
-        "stars_prev": 6170,
-        "stars_delta": 1
+        "stars_prev": 6171,
+        "stars_delta": 0
       },
       "license": null,
       "license_spdx": null,
@@ -6495,8 +6495,8 @@
         "homepage": "https://energyplus.net",
         "license_url": "https://github.com/NatLabRockies/EnergyPlus/blob/develop/LICENSE.txt",
         "error": null,
-        "stars_prev": 1651,
-        "stars_delta": 1
+        "stars_prev": 1652,
+        "stars_delta": 0
       },
       "license": "BSD-style (EnergyPlus licence)",
       "license_spdx": null,
@@ -6696,8 +6696,8 @@
         "homepage": "https://openfoam.org",
         "license_url": "https://github.com/OpenFOAM/OpenFOAM-dev/blob/master/COPYING",
         "error": null,
-        "stars_prev": 2402,
-        "stars_delta": 1
+        "stars_prev": 2403,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0-or-later",
@@ -6825,8 +6825,8 @@
         "homepage": "https://bim2sim.github.io/bim2sim/",
         "license_url": "https://github.com/BIM2SIM/bim2sim/blob/development/LICENSE",
         "error": null,
-        "stars_prev": 105,
-        "stars_delta": 1
+        "stars_prev": 106,
+        "stars_delta": 0
       },
       "license": "LGPL-3.0",
       "license_spdx": "LGPL-3.0",
@@ -7133,8 +7133,8 @@
         "homepage": "http://www.xcengineering.xyz/html_files/software.html",
         "license_url": "https://github.com/xcfem/xc/blob/master/license.txt",
         "error": null,
-        "stars_prev": 402,
-        "stars_delta": 1
+        "stars_prev": 403,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -7440,8 +7440,8 @@
         "homepage": "https://sectionproperties.rtfd.io",
         "license_url": "https://github.com/robbievanleeuwen/section-properties/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 579,
-        "stars_delta": 1
+        "stars_prev": 580,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -7493,8 +7493,8 @@
         "homepage": "https://github.com/gem/oq-engine",
         "license_url": "https://github.com/gem/oq-engine/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 477,
-        "stars_delta": 1
+        "stars_prev": 478,
+        "stars_delta": 0
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -7547,8 +7547,8 @@
         "homepage": "https://geoeq.org",
         "license_url": "https://github.com/geoeq/geoeq/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 96,
-        "stars_delta": 1
+        "stars_prev": 97,
+        "stars_delta": 0
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -7582,8 +7582,8 @@
         "homepage": null,
         "license_url": "https://github.com/snakesonabrain/groundhog/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 143,
-        "stars_delta": 1
+        "stars_prev": 144,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -7662,8 +7662,8 @@
         "homepage": "https://cemsbv.github.io/pygef",
         "license_url": "https://github.com/cemsbv/pygef/blob/master/LICENSE.txt",
         "error": null,
-        "stars_prev": 36,
-        "stars_delta": 1
+        "stars_prev": 37,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -7865,8 +7865,8 @@
         "homepage": "https://www.pyswmm.org",
         "license_url": "https://github.com/pyswmm/pyswmm/blob/main/LICENSE.txt",
         "error": null,
-        "stars_prev": 391,
-        "stars_delta": 1
+        "stars_prev": 392,
+        "stars_delta": 0
       },
       "license": "BSD-2-Clause",
       "license_spdx": "BSD-2-Clause",
@@ -7946,8 +7946,8 @@
         "homepage": null,
         "license_url": "https://github.com/USEPA/WNTR/blob/main/LICENSE.md",
         "error": null,
-        "stars_prev": 487,
-        "stars_delta": 1
+        "stars_prev": 488,
+        "stars_delta": 0
       },
       "license": "BSD-3-Clause",
       "license_spdx": "BSD-3-Clause",
@@ -7985,8 +7985,8 @@
         "homepage": "https://modflow6.readthedocs.io/",
         "license_url": "https://github.com/MODFLOW-ORG/modflow6/blob/develop/LICENSE.md",
         "error": null,
-        "stars_prev": 395,
-        "stars_delta": 1
+        "stars_prev": 396,
+        "stars_delta": 0
       },
       "license": "CC0-1.0 (public domain)",
       "license_spdx": "CC0-1.0",
@@ -8024,8 +8024,8 @@
         "homepage": "https://flopy.readthedocs.io",
         "license_url": "https://github.com/modflowpy/flopy/blob/develop/LICENSE.md",
         "error": null,
-        "stars_prev": 653,
-        "stars_delta": 1
+        "stars_prev": 654,
+        "stars_delta": 0
       },
       "license": "CC0-1.0 (public domain)",
       "license_spdx": "CC0-1.0",
@@ -8944,8 +8944,8 @@
         "homepage": "https://petrasvestartas.github.io/compas_wood/",
         "license_url": "https://github.com/petrasvestartas/compas_wood/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 51,
-        "stars_delta": 1
+        "stars_prev": 52,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -9180,7 +9180,7 @@
           "wasm"
         ],
         "archived": false,
-        "pushed_at": "2026-12-26T20:39:49Z",
+        "pushed_at": "2026-12-26T20:49:57Z",
         "default_branch": "main",
         "homepage": "https://brepjs.dev",
         "license_url": "https://github.com/andymai/brepjs/blob/main/LICENSE",
@@ -9532,9 +9532,9 @@
       "tags": [],
       "github": {
         "full_name": "home-assistant/core",
-        "stars": 93294,
-        "forks": 39580,
-        "open_issues": 4154,
+        "stars": 93295,
+        "forks": 39581,
+        "open_issues": 4156,
         "language": "Python",
         "license": "Apache-2.0",
         "topics": [
@@ -9553,7 +9553,7 @@
         "homepage": "https://www.home-assistant.io",
         "license_url": "https://github.com/home-assistant/core/blob/dev/LICENSE.md",
         "error": null,
-        "stars_prev": 93293,
+        "stars_prev": 93294,
         "stars_delta": 1
       },
       "license": "Apache-2.0",
@@ -9728,8 +9728,8 @@
         "homepage": "https://thingsboard.io",
         "license_url": "https://github.com/thingsboard/thingsboard/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 22829,
-        "stars_delta": 1
+        "stars_prev": 22830,
+        "stars_delta": 0
       },
       "license": "BSL 1.1 (from v4.4.0)",
       "license_spdx": null,
@@ -10150,8 +10150,8 @@
         "homepage": null,
         "license_url": "https://github.com/node-opcua/node-opcua/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 1687,
-        "stars_delta": 1
+        "stars_prev": 1688,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -10641,8 +10641,8 @@
         "homepage": "https://www.mcp-for-blender.com/",
         "license_url": "https://github.com/ahujasid/mcp-for-blender/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 41566,
-        "stars_delta": 10
+        "stars_prev": 41576,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -10698,8 +10698,8 @@
         "homepage": null,
         "license_url": "https://github.com/EL4CTEO/blender-skills/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 7671,
-        "stars_delta": 2
+        "stars_prev": 7673,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -10741,8 +10741,8 @@
         "homepage": "https://enginewire.dev",
         "license_url": "https://github.com/ChiR24/Unreal_mcp/blob/dev/LICENSE",
         "error": null,
-        "stars_prev": 1153,
-        "stars_delta": 1
+        "stars_prev": 1154,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -12427,8 +12427,8 @@
         "homepage": "https://pypi.org/project/autocad-mcp-pro/",
         "license_url": "https://github.com/U-C4N/Autocad-MCP/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 719,
-        "stars_delta": 2
+        "stars_prev": 721,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -13165,8 +13165,8 @@
         "homepage": "https://playcanvas.com",
         "license_url": "https://github.com/playcanvas/engine/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 17621,
-        "stars_delta": -1
+        "stars_prev": 17620,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -13255,8 +13255,8 @@
         "homepage": "https://qgis.org",
         "license_url": "https://github.com/qgis/QGIS/blob/master/COPYING",
         "error": null,
-        "stars_prev": 15055,
-        "stars_delta": 1
+        "stars_prev": 15056,
+        "stars_delta": 0
       },
       "license": "GPL-2.0",
       "license_spdx": "GPL-2.0",
@@ -13302,8 +13302,8 @@
         "homepage": "https://cesium.com/cesiumjs/",
         "license_url": "https://github.com/CesiumGS/cesium/blob/main/LICENSE.md",
         "error": null,
-        "stars_prev": 16136,
-        "stars_delta": 1
+        "stars_prev": 16137,
+        "stars_delta": 0
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -13401,8 +13401,8 @@
         "homepage": null,
         "license_url": "https://github.com/domlysz/BlenderGIS/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 9948,
-        "stars_delta": 1
+        "stars_prev": 9949,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -14800,8 +14800,8 @@
         "homepage": "https://www.openproject.org",
         "license_url": "https://github.com/opf/openproject/blob/dev/LICENSE",
         "error": null,
-        "stars_prev": 18600,
-        "stars_delta": 1
+        "stars_prev": 18601,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -16312,8 +16312,8 @@
         "homepage": "https://vikunja.io",
         "license_url": "https://github.com/go-vikunja/vikunja/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 6484,
-        "stars_delta": 2
+        "stars_prev": 6486,
+        "stars_delta": 0
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -16430,8 +16430,8 @@
         "homepage": "http://plane.so",
         "license_url": "https://github.com/makeplane/plane/blob/preview/LICENSE.txt",
         "error": null,
-        "stars_prev": 64703,
-        "stars_delta": 1
+        "stars_prev": 64704,
+        "stars_delta": 0
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -17212,8 +17212,8 @@
         "homepage": "https://ingepresupuestos.com",
         "license_url": "https://github.com/ingelibre/ingepresupuestos/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 76,
-        "stars_delta": 1
+        "stars_prev": 77,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -17276,12 +17276,12 @@
         "full_name": "getcadcraft/takeoffcraft",
         "stars": 34,
         "forks": 17,
-        "open_issues": 2,
+        "open_issues": 3,
         "language": "JavaScript",
         "license": "Apache-2.0",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-26T19:35:17Z",
+        "pushed_at": "2026-12-26T20:49:25Z",
         "default_branch": "main",
         "homepage": "https://getcadcraft.com/apps/takeoffcraft",
         "license_url": "https://github.com/getcadcraft/takeoffcraft/blob/main/LICENSE",
@@ -18103,8 +18103,8 @@
         "homepage": "https://frappe.io/erpnext",
         "license_url": "https://github.com/frappe/erpnext/blob/develop/license.txt",
         "error": null,
-        "stars_prev": 42514,
-        "stars_delta": 2
+        "stars_prev": 42516,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -19166,6 +19166,186 @@
       "category": "Sample Models & Datasets",
       "description": "Open-source dataset of simulation-ready OpenUSD (`simready_usd`) 3D assets with physics and packaging metadata, covering building systems, appliances, equipment, and props for digital twins, rendering, and robotics simulation. Licensed CC BY 4.0.",
       "website": "https://huggingface.co/datasets/nvidia/simready-assets",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": false
+    },
+    {
+      "id": "zero-to-cad-1m",
+      "name": "Zero-To-CAD 1M",
+      "category": "Sample Models & Datasets",
+      "description": "One million synthetic, executable parametric CAD construction sequences from Autodesk AI Lab for text-to-3D and image-to-3D CAD generation. Licensed Apache 2.0.",
+      "website": "https://huggingface.co/datasets/ADSKAILab/Zero-To-CAD-1m",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [
+        "AI/LLM"
+      ],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": true
+    },
+    {
+      "id": "floorplancad",
+      "name": "FloorPlanCAD",
+      "category": "Sample Models & Datasets",
+      "description": "Architectural CAD floor plan dataset of 5,308 samples packaged in FiftyOne format for symbol spotting and object detection on drawings. Licensed CC BY-SA 4.0.",
+      "website": "https://huggingface.co/datasets/Voxel51/FloorPlanCAD",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": true
+    },
+    {
+      "id": "sand3d-cad",
+      "name": "sand3d-cad",
+      "category": "Sample Models & Datasets",
+      "description": "Dataset of 24,495 3D objects written as short Python programs paired with their generated OpenUSD files for code-driven 3D and CAD modeling. Licensed CC BY 4.0.",
+      "website": "https://huggingface.co/datasets/Sandflow/sand3d-cad",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": true
+    },
+    {
+      "id": "parametric-cad-generation-dataset-freecad",
+      "name": "Parametric CAD Generation Dataset (FreeCAD)",
+      "category": "Sample Models & Datasets",
+      "description": "Dataset of parametric CAD parts built for FreeCAD generation and benchmarking, pairing part identifiers with per-row CAD assets. Licensed Apache 2.0.",
+      "website": "https://huggingface.co/datasets/gnucleus-ai/cad-gen-freecad",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [
+        "FreeCAD"
+      ],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": true
+    },
+    {
+      "id": "drone-building-scans",
+      "name": "Drone Building Scans",
+      "category": "Sample Models & Datasets",
+      "description": "Drone photogrammetry test datasets for two commercial buildings in the Minneapolis suburbs, including full image sets with GPS, solved camera poses, and finished 3D models. Licensed CC BY 4.0.",
+      "website": "https://huggingface.co/datasets/Matt1up/drone-building-scans",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [
+        "Point Cloud"
+      ],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": true
+    },
+    {
+      "id": "lithuania-0-5-m-compact-lidar-tiles-tli1",
+      "name": "Lithuania 0.5 m Compact LiDAR Tiles (TLI1)",
+      "category": "Sample Models & Datasets",
+      "description": "Nationwide 0.5 m resolution LiDAR elevation and relief tiles derived from official Lithuanian open geospatial data (`Lidar_DR_LT` 2025). Licensed CC BY 4.0.",
+      "website": "https://huggingface.co/datasets/JonassSp/tenai-lithuania-lidar",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [
+        "Point Cloud",
+        "GIS"
+      ],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": true
+    },
+    {
+      "id": "world-buildings",
+      "name": "World buildings",
+      "category": "Sample Models & Datasets",
+      "description": "Global 3D building dataset covering every building with a known height and its published source attributes, rebuilt from Overture Maps releases. Licensed ODbL 1.0.",
+      "website": "https://huggingface.co/datasets/milleleaf/world-buildings",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": true
+    },
+    {
+      "id": "floorplan-image-dataset",
+      "name": "Floorplan Image Dataset",
+      "category": "Sample Models & Datasets",
+      "description": "Curated dataset of architectural floorplan images for visual retrieval and computer-vision research. Licensed MIT.",
+      "website": "https://huggingface.co/datasets/JoaoMigSilva/floorplans",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": true
+    },
+    {
+      "id": "construction-safety-dataset-roboflow-100",
+      "name": "Construction Safety Dataset (Roboflow 100)",
+      "category": "Sample Models & Datasets",
+      "description": "Real-world construction site object detection dataset for PPE and site safety vision models, formatted for YOLO training and evaluation. Licensed CC BY 4.0.",
+      "website": "https://huggingface.co/datasets/LibreYOLO/construction-safety-gsnvb",
       "github_url": null,
       "github_repo": null,
       "github_subpath": null,

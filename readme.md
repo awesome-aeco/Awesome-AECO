@@ -452,6 +452,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   MIT-licensed Python and JavaScript architectural signage specification toolkit with parametric DXF flange/mounting detail generator and viewing-distance letter-height calculator.
   *GitHub: [haloforgesigns-coder/signage-spec-kit](https://github.com/haloforgesigns-coder/signage-spec-kit)*
 
+- **Diaz Editor**
+  Desktop CAD for Windows and Linux aimed at self-employed builders and installers, with 2D and 3D floor plans, DXF import, and PDF and DXF export. Commercial one-time licence with a 14-day trial; files stay on the user's computer.
+  *Website: [diazatlas.com](https://diazatlas.com/)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
@@ -984,6 +988,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Model Context Protocol server and Unreal Editor plugin enabling AI assistants to build, light, and automate scenes in Unreal Engine 5.
   *GitHub: [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp)*
 
+- **GetFacade**
+  Redesigns a building exterior on its own photo with real manufacturer products, then prices it and documents it in a PDF album.
+  *Website: [getfacade.ai](https://getfacade.ai/)*
+
 ## Construction Automation & Robotics
 
 - **ROS 2 (Robot Operating System)**
@@ -1191,6 +1199,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **AWARE**
   Open-source (Apache-2.0) local-first Rust CLI and agentic workflow framework that wraps AECO software APIs and desktop sidecars into composable plain-text `.app` and `.flo` workflows for terminal AI agents.
   *Website: [aware-aeco.com](https://aware-aeco.com/) · GitHub: [aware-aeco/aware](https://github.com/aware-aeco/aware)*
+
+- **TensorNode MCP server**
+  Read-only MCP server that analyses beams, calculates section properties and looks up structural design modules. Free to use without an account; the source is not published.
+  *Website: [tensornodehq.com](https://tensornodehq.com/agents/)*
 
 ## Digital Twins
 
@@ -1459,7 +1471,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [dnoe/xerlint](https://github.com/dnoe/xerlint)*
 
 - **SAM Scheduler**
-  SAM Scheduler opens, edits and saves XER schedule files. Trace the critical path, check float, compare two updates to see which activity moved the finish, and save a new XER.
+  Free, open-source project scheduling for construction, on Windows and macOS or in the browser. Covers the critical path, resources and costs, progress and delay analysis; opens and saves XER, MSPDI XML, MPX and Excel, and includes an MCP server for AI agents.
   *Website: [samandsain.com](https://samandsain.com/sam-schedule) · GitHub: [SamandSain/sam-scheduler](https://github.com/SamandSain/sam-scheduler)*
 
 - **Equipment Availability Calculator**
@@ -1477,6 +1489,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **ScopeOps printable scope variation checklist**
   Free printable checklist from ScopeOps by Venward for recording proposed scope changes, documenting acceptance of the exact version, and reconciling billing separately. It gives construction project teams a blank checklist and a clearly fictional worked example of a variation that changes a delivery date without changing the fee.
   *Website: [scopeops.venward.io](https://scopeops.venward.io/scopeops/#scope-variation-checklist)*
+
+- **P6 Import Check**
+  Browser-based check that compares an activity update spreadsheet with a Primavera P6 export (XLSX, CSV or XER) taken after the import, and lists each status, date, percent and duration that P6 does not hold as sent. Files are read in the browser and are not uploaded.
+  *Website: [p6check.atesensoftware.com](https://p6check.atesensoftware.com/)*
+
+- **Form347**
+  Fills the U.S. Department of Labor WH-347 weekly certified payroll form for Davis-Bacon construction contracts from a QuickBooks Online, Gusto, CSV or Excel payroll export. It checks overtime, wage determination rates, fringe credit and apprentices in the browser before writing the PDF.
+  *Website: [wh347.atesensoftware.com](https://wh347.atesensoftware.com/)*
 
 ## Cost Estimation & Quantity Takeoff
 
@@ -1623,6 +1643,13 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Drawform**
   Browser-based and MCP-accessible progress billing checker for US construction Schedules of Values and AIA-style G702/G703 pay applications. Audits overbilling, retainage, stored-material headroom, and draw roll-forwards in integer cents with printable and CSV exports (independent tool, not affiliated with AIA).
   *Website: [usedrawform.com](https://usedrawform.com/)*
+- **FramingBlueprint**
+  Free browser-local carpentry and deck framing calculators for stair stringers, roof rafters, deck joists, deck beams, and board feet, with 1/16-inch framing-square SVG blueprints and IRC R311.7 and AWC DCA-6 presets.
+  *Website: [framingblueprint.com](https://framingblueprint.com/)*
+
+- **Steel Weight Calculator**
+  Free browser calculator for structural steel weights: IPE, HEA, HEB and UPN sections by length and quantity, plus plates and flat bars, with a running list, total tonnage and CSV export. Uses nominal EN section values and is MIT licensed.
+  *Website: [ultratechai.github.io](https://ultratechai.github.io/steel-weight-calculator/) · GitHub: [ultratechai/steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator)*
 
 ## Sample Models & Datasets
 
@@ -1701,6 +1728,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Workgrade Construction v1**
   Eighteen synthetic estimating cases in JSON test how AI handles conflicting specifications, missing bid items and change orders that require written approval. Licensed CC BY 4.0.
   *Website: [workgrade.org](https://workgrade.org/datasets/business-tasks/) · GitHub: [WorkgradeAI/workgrade-benchmarks](https://github.com/WorkgradeAI/workgrade-benchmarks)*
+
+- **Structural Model Checks**
+  Twelve small beam, frame, truss and column problems with exact answers (23 values in CSV), for verifying a SAP2000, ETABS or OpenSees setup before modelling a building, with a Python 2D frame solver and notes on common mismatches. Licensed MIT.
+  *GitHub: [sharifpr-ir/structural-model-checks](https://github.com/sharifpr-ir/structural-model-checks)*
 
 ## FAQ
 

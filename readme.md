@@ -1641,8 +1641,9 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *Website: [pour-sheet.s4791239.chatgpt.site](https://pour-sheet.s4791239.chatgpt.site/batch/)*
 
 - **Houtvergelijker**
-  Timber price comparison and cutting plan tool for the Netherlands and Belgium. Compares daily prices from more than 250 timber merchants and calculates metric cutting plans and timber lists for beams, battens and sheet material; there is a free tier, and full job costing is a paid plan.
+  Timber price comparison and cutting plan tool for the Netherlands and Belgium. Compares daily prices from more than 220 timber merchants and calculates metric cutting plans and timber lists for beams, battens and sheet material; there is a free tier, and full job costing is a paid plan.
   *Website: [houtvergelijker.nl](https://houtvergelijker.nl/en/)*
+
 - **PreConstruct AI**
   Takeoff and estimating from PDF drawing sets for drywall, concrete and wood framing subcontractors, with the sheet and the arithmetic shown beside each quantity read from the drawings. Paid software; the calculators on the site are free.
   *Website: [preconstructai.com](https://preconstructai.com/)*

@@ -1192,6 +1192,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source (Apache-2.0) local-first Rust CLI and agentic workflow framework that wraps AECO software APIs and desktop sidecars into composable plain-text `.app` and `.flo` workflows for terminal AI agents.
   *Website: [aware-aeco.com](https://aware-aeco.com/) · GitHub: [aware-aeco/aware](https://github.com/aware-aeco/aware)*
 
+- **MartLLM MCP**
+  MCP server and paid API for the image, video, music and speech models AECO teams already use for renders, walkthrough clips and narration; every job is priced before it runs and refuses above a ceiling, so a batch of visuals can be budgeted.
+  *GitHub: [AL-Global-Org/martllm-mcp-local](https://github.com/AL-Global-Org/martllm-mcp-local)*
+
 ## Digital Twins
 
 - **iTwin.js**

@@ -1699,6 +1699,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser calculator for structural steel weights: IPE, HEA, HEB and UPN sections by length and quantity, plus plates and flat bars, with a running list, total tonnage and CSV export. Uses nominal EN section values and is MIT licensed.
   *Website: [ultratechai.github.io](https://ultratechai.github.io/steel-weight-calculator/) · GitHub: [ultratechai/steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator)*
 
+- **APD paint coverage calculator**
+  Free browser-based paint quantity estimator for renovation and maintenance projects, using measured surface area, excluded openings, coats, product coverage in square metres per litre and a waste allowance to calculate litres. The tool runs locally in the browser with documented assumptions; this is a self-submission by the APD publisher.
+  *Website: [advanced-painting-and-decorating-ptyltd.github.io](https://advanced-painting-and-decorating-ptyltd.github.io/paint-coverage-calculator/calculator.html) · GitHub: [Advanced-Painting-And-Decorating-PtyLtd/paint-coverage-calculator](https://github.com/Advanced-Painting-And-Decorating-PtyLtd/paint-coverage-calculator)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**

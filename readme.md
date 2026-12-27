@@ -1533,6 +1533,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Minimalist MIT-licensed Kanban board backed by PHP and optional SQLite, featuring automation rules and a JSON-RPC API.
   *Website: [kanboard.org](https://kanboard.org/) · GitHub: [kanboard/kanboard](https://github.com/kanboard/kanboard)*
 
+- **Schedule Viewer**
+  Free browser viewer for Microsoft Project (.mpp, .xml) and Primavera P6 (.xer) schedules, with a Gantt chart, search and filters, and a compare of two versions. Files are read in the browser and not uploaded; an Excel and PDF export is paid.
+  *Website: [schedules.bukharilabs.com](https://schedules.bukharilabs.com/)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

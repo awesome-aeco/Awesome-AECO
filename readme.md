@@ -1699,6 +1699,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser calculator for structural steel weights: IPE, HEA, HEB and UPN sections by length and quantity, plus plates and flat bars, with a running list, total tonnage and CSV export. Uses nominal EN section values and is MIT licensed.
   *Website: [ultratechai.github.io](https://ultratechai.github.io/steel-weight-calculator/) · GitHub: [ultratechai/steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator)*
 
+- **BuildQuivo**
+  Free web calculators for construction and garden quantities (51 calculators and 41 guides) with metric and US units, no signup, and visible formulas with worked examples. Disclosure: I am the site owner.
+  *Website: [buildquivo.com](https://buildquivo.com/)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**

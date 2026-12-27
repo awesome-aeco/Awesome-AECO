@@ -1855,6 +1855,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Real-world construction site object detection dataset for PPE and site safety vision models, formatted for YOLO training and evaluation. Licensed CC BY 4.0.
   *Website: [huggingface.co](https://huggingface.co/datasets/LibreYOLO/construction-safety-gsnvb)*
 
+- **Horrd 3D Model Dataset**
+  Architectural visualisers can filter GLB models of furniture, lighting and building entrances by dimensions in millimetres, triangle count and file size. The CSV and JSON tables and the models are licensed CC0 1.0.
+  *Website: [horrd.com](https://horrd.com/models/data/)*
+
 ## FAQ
 
 ### What is AECO?

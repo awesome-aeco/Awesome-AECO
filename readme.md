@@ -1699,6 +1699,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser calculator for structural steel weights: IPE, HEA, HEB and UPN sections by length and quantity, plus plates and flat bars, with a running list, total tonnage and CSV export. Uses nominal EN section values and is MIT licensed.
   *Website: [ultratechai.github.io](https://ultratechai.github.io/steel-weight-calculator/) · GitHub: [ultratechai/steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator)*
 
+- **RoofEstimateCalc**
+  Browser-local US roofing geometry, pitch, shingle bundle, metal panel, tile, rafter/truss, ASCE 7-22 roof load, and SMACNA gutter sizing calculators with live 2D SVG diagrams, contractor Bill of Materials (BOM) outputs, and client-side PDF-1.4 estimate exports. All 20 calculators run free without signup or server uploads.
+  *Website: [roofestimatecalc.com](https://roofestimatecalc.com/)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**

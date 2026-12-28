@@ -273,6 +273,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   iPhone app that scans rooms with the LiDAR sensor and turns them into floor plans with approximate dimensions, without an account. Scanning and single-room PDFs are free, while DXF and IFC4 export are one-time purchases.
   *Website: [floorprint.pages.dev](https://floorprint.pages.dev/floorprint/en/)*
 
+- **OpenConstructionDesign**
+  Open-source CAD-BIM editor for Windows, macOS and Linux that reads and writes IFC. AI agents can connect to it over MCP.
+  *Website: [openconstructiondesign.com](https://openconstructiondesign.com/) · GitHub: [datadrivenconstruction/OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**

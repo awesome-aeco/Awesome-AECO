@@ -128,5 +128,115 @@
     "framework": "Python / Dynamo / PyTorch",
     "commit_sha": null,
     "license_spdx": null
+  },
+  {
+    "impl_id": "3dfier-official",
+    "paper_id": "3dfier-2021",
+    "tool_id": "3dfier",
+    "repo_url": "https://github.com/tudelft3d/3dfier",
+    "is_official": true,
+    "framework": "C++ / GDAL / CGAL",
+    "commit_sha": "1.5.0",
+    "license_spdx": "GPL-3.0"
+  },
+  {
+    "impl_id": "3dcitydb-official",
+    "paper_id": "3dcitydb-2018",
+    "tool_id": null,
+    "repo_url": "https://github.com/3dcitydb/3dcitydb",
+    "is_official": true,
+    "framework": "Java / PostgreSQL / PostGIS",
+    "commit_sha": "5.2.0",
+    "license_spdx": "Apache-2.0"
+  },
+  {
+    "impl_id": "boptest-official",
+    "paper_id": "boptest-2021",
+    "tool_id": null,
+    "repo_url": "https://github.com/ibpsa/project1-boptest",
+    "is_official": true,
+    "framework": "Python / Modelica / Docker",
+    "commit_sha": "v0.1.0",
+    "license_spdx": "BSD-3-Clause"
+  },
+  {
+    "impl_id": "bdg2-official",
+    "paper_id": "bdg2-2020",
+    "tool_id": null,
+    "repo_url": "https://github.com/buds-lab/building-data-genome-project-2",
+    "is_official": true,
+    "framework": "Python / Jupyter",
+    "commit_sha": null,
+    "license_spdx": "CC-BY-4.0"
+  },
+  {
+    "impl_id": "cea-official",
+    "paper_id": "cea-2016",
+    "tool_id": null,
+    "repo_url": "https://github.com/architecture-building-systems/CityEnergyAnalyst",
+    "is_official": true,
+    "framework": "Python / GeoPandas",
+    "commit_sha": "v4.0.0-beta.5",
+    "license_spdx": "MIT"
+  },
+  {
+    "impl_id": "physxai-official",
+    "paper_id": "physxai-2025",
+    "tool_id": null,
+    "repo_url": "https://github.com/RWTH-EBC/physXAI",
+    "is_official": true,
+    "framework": "Python",
+    "commit_sha": null,
+    "license_spdx": "BSD-3-Clause"
+  },
+  {
+    "impl_id": "ifc2graph-official",
+    "paper_id": "ifc2graph-2026",
+    "tool_id": null,
+    "repo_url": "https://pypi.org/project/ifc2graph/",
+    "is_official": true,
+    "framework": "Python / IfcOpenShell / Neo4j",
+    "commit_sha": null,
+    "license_spdx": "Apache-2.0"
+  },
+  {
+    "impl_id": "roomformer-official",
+    "paper_id": "roomformer-2023",
+    "tool_id": null,
+    "repo_url": "https://github.com/ywyue/RoomFormer",
+    "is_official": true,
+    "framework": "PyTorch",
+    "commit_sha": null,
+    "license_spdx": "MIT"
+  },
+  {
+    "impl_id": "houselayout3d-official",
+    "paper_id": "houselayout3d-2025",
+    "tool_id": null,
+    "repo_url": "https://github.com/HouseLayout3D/houselayout3d",
+    "is_official": true,
+    "framework": "Python",
+    "commit_sha": "248d268bb089ce8bf903524f93128370c8fec361",
+    "license_spdx": null
+  },
+  {
+    "impl_id": "bimscript-official",
+    "paper_id": "bimscript-2026",
+    "tool_id": null,
+    "repo_url": "https://github.com/BIMScriptWorld/BIMScript",
+    "is_official": true,
+    "framework": "Python / CUDA / pyRevit",
+    "commit_sha": null,
+    "license_spdx": "MIT"
+  },
+  {
+    "impl_id": "ishigaki-ids-bench-official",
+    "paper_id": "ishigaki-ids-bench-2026",
+    "tool_id": null,
+    "repo_url": "https://github.com/onestruction/Ishigaki-IDS-Bench",
+    "is_official": true,
+    "framework": "Python / IDSAuditTool",
+    "commit_sha": null,
+    "license_spdx": "Apache-2.0"
   }
 ]

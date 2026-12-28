@@ -11,12 +11,22 @@
     "oa_status": "gold",
     "summary_1s": "COMPAS is a modular, platform-agnostic Python computational framework providing unified geometry kernels, extensible data structures, and interoperability plugins connecting Rhino, Grasshopper, Blender, robotics, FEA, and IFC workflows.",
     "authors": [
-      { "name": "Tom Van Mele", "orcid": null, "openalex_author_id": null }
+      {
+        "name": "Tom Van Mele",
+        "orcid": null,
+        "openalex_author_id": null
+      }
     ],
-    "tool_ids": ["compas"],
+    "tool_ids": [
+      "compas"
+    ],
     "dataset_ids": [],
-    "task_ids": ["floorplan-graph-layout"],
-    "method_ids": ["computational-geometry"]
+    "task_ids": [
+      "floorplan-graph-layout"
+    ],
+    "method_ids": [
+      "computational-geometry"
+    ]
   },
   {
     "paper_id": "bim2sim-2021",
@@ -30,12 +40,22 @@
     "oa_status": "green",
     "summary_1s": "Maps IFC building models into multi-domain simulation models targeting building performance simulation (BPS), HVAC, CFD, and life cycle assessment (LCA).",
     "authors": [
-      { "name": "David Jansen", "orcid": null, "openalex_author_id": null }
+      {
+        "name": "David Jansen",
+        "orcid": null,
+        "openalex_author_id": null
+      }
     ],
-    "tool_ids": ["bim2sim"],
+    "tool_ids": [
+      "bim2sim"
+    ],
     "dataset_ids": [],
-    "task_ids": ["bim-energy-rl"],
-    "method_ids": ["ifc-to-modelica"]
+    "task_ids": [
+      "bim-energy-rl"
+    ],
+    "method_ids": [
+      "ifc-to-modelica"
+    ]
   },
   {
     "paper_id": "sinergym-2024",
@@ -49,12 +69,22 @@
     "oa_status": "green",
     "summary_1s": "Wraps EnergyPlus building simulations behind a standardized Gymnasium API with 87 preconfigured building, weather, and control scenarios to train and evaluate reinforcement learning HVAC controllers.",
     "authors": [
-      { "name": "Javier Jiménez-Raboso", "orcid": null, "openalex_author_id": null }
+      {
+        "name": "Javier Jiménez-Raboso",
+        "orcid": null,
+        "openalex_author_id": null
+      }
     ],
-    "tool_ids": ["sinergym"],
+    "tool_ids": [
+      "sinergym"
+    ],
     "dataset_ids": [],
-    "task_ids": ["bim-energy-rl"],
-    "method_ids": ["reinforcement-learning"]
+    "task_ids": [
+      "bim-energy-rl"
+    ],
+    "method_ids": [
+      "reinforcement-learning"
+    ]
   },
   {
     "paper_id": "gni-bim-dataset-2026",
@@ -68,12 +98,22 @@
     "oa_status": "gold",
     "summary_1s": "Packages 223 parsed IFC2x3 and IFC4 models totaling 290,877 element instances across 42 IfcElement subclasses alongside a CSV index of 35 external online IFC collections.",
     "authors": [
-      { "name": "Zijian Wang", "orcid": null, "openalex_author_id": null }
+      {
+        "name": "Zijian Wang",
+        "orcid": null,
+        "openalex_author_id": null
+      }
     ],
-    "tool_ids": ["gni-bim-dataset"],
+    "tool_ids": [
+      "gni-bim-dataset"
+    ],
     "dataset_ids": [],
-    "task_ids": ["ifc-model-editing"],
-    "method_ids": ["ifc-corpus"]
+    "task_ids": [
+      "ifc-model-editing"
+    ],
+    "method_ids": [
+      "ifc-corpus"
+    ]
   },
   {
     "paper_id": "bimcompnet-2025",
@@ -87,12 +127,24 @@
     "oa_status": "unknown",
     "summary_1s": "Introduces a multimodal dataset of building components across 87 IFC classes in mesh, image, point cloud, voxel, and graph representations.",
     "authors": [
-      { "name": "Mingsong Yang", "orcid": null, "openalex_author_id": null }
+      {
+        "name": "Mingsong Yang",
+        "orcid": null,
+        "openalex_author_id": null
+      }
     ],
-    "tool_ids": ["bimcompnet"],
-    "dataset_ids": ["bimcompnet"],
-    "task_ids": ["scan-to-bim-geometry"],
-    "method_ids": ["multimodal-geometric-dl"]
+    "tool_ids": [
+      "bimcompnet"
+    ],
+    "dataset_ids": [
+      "bimcompnet"
+    ],
+    "task_ids": [
+      "scan-to-bim-geometry"
+    ],
+    "method_ids": [
+      "multimodal-geometric-dl"
+    ]
   },
   {
     "paper_id": "sagc-a68-2023",
@@ -106,13 +158,29 @@
     "oa_status": "green",
     "summary_1s": "Provides space-access graphs extracted from 68 apartment building models for graph deep learning classification of rooms and architectural elements.",
     "authors": [
-      { "name": "Amir Ziaee", "orcid": null, "openalex_author_id": null },
-      { "name": "Matthias Standfest", "orcid": null, "openalex_author_id": null }
+      {
+        "name": "Amir Ziaee",
+        "orcid": null,
+        "openalex_author_id": null
+      },
+      {
+        "name": "Matthias Standfest",
+        "orcid": null,
+        "openalex_author_id": null
+      }
     ],
-    "tool_ids": ["sagc-a68"],
-    "dataset_ids": ["sagc-a68"],
-    "task_ids": ["floorplan-graph-layout"],
-    "method_ids": ["graph-neural-network"]
+    "tool_ids": [
+      "sagc-a68"
+    ],
+    "dataset_ids": [
+      "sagc-a68"
+    ],
+    "task_ids": [
+      "floorplan-graph-layout"
+    ],
+    "method_ids": [
+      "graph-neural-network"
+    ]
   },
   {
     "paper_id": "swiss-dwellings-msd-2024",
@@ -126,13 +194,29 @@
     "oa_status": "green",
     "summary_1s": "Derived from Swiss Dwellings (v3.0.0), MSD provides 5,372 cleaned multi-apartment floor plans linking coordinate-aware rasters, structural wall masks, vector geometries, and access graphs.",
     "authors": [
-      { "name": "Casper van Engelenburg", "orcid": null, "openalex_author_id": null },
-      { "name": "Matthias Standfest", "orcid": null, "openalex_author_id": null }
+      {
+        "name": "Casper van Engelenburg",
+        "orcid": null,
+        "openalex_author_id": null
+      },
+      {
+        "name": "Matthias Standfest",
+        "orcid": null,
+        "openalex_author_id": null
+      }
     ],
-    "tool_ids": ["swiss-dwellings"],
-    "dataset_ids": ["swiss-dwellings"],
-    "task_ids": ["floorplan-graph-layout"],
-    "method_ids": ["graph-conditioned-generation"]
+    "tool_ids": [
+      "swiss-dwellings"
+    ],
+    "dataset_ids": [
+      "swiss-dwellings"
+    ],
+    "task_ids": [
+      "floorplan-graph-layout"
+    ],
+    "method_ids": [
+      "graph-conditioned-generation"
+    ]
   },
   {
     "paper_id": "ifc-bench-2026",
@@ -146,12 +230,24 @@
     "oa_status": "green",
     "summary_1s": "Pairs curated multi-discipline IFC building models with natural-language comprehension, spatial reasoning, and extraction question-answer pairs to evaluate agentic BIM information extraction.",
     "authors": [
-      { "name": "Sylvain Hellin", "orcid": null, "openalex_author_id": null }
+      {
+        "name": "Sylvain Hellin",
+        "orcid": null,
+        "openalex_author_id": null
+      }
     ],
-    "tool_ids": ["ifc-bench"],
-    "dataset_ids": ["ifc-bench"],
-    "task_ids": ["ifc-model-editing"],
-    "method_ids": ["codeact-bim-agent"]
+    "tool_ids": [
+      "ifc-bench"
+    ],
+    "dataset_ids": [
+      "ifc-bench"
+    ],
+    "task_ids": [
+      "ifc-model-editing"
+    ],
+    "method_ids": [
+      "codeact-bim-agent"
+    ]
   },
   {
     "paper_id": "bim-edit-2026",
@@ -165,10 +261,19 @@
     "oa_status": "green",
     "summary_1s": "Evaluates LLM coding agents across 324 direct, spatial, and topological natural-language IFC editing tasks using a three-axis scorer covering geometric, semantic, and topological consistency.",
     "authors": [],
-    "tool_ids": ["bim-edit"],
-    "dataset_ids": ["bim-edit"],
-    "task_ids": ["ifc-model-editing", "ifc-ids-compliance"],
-    "method_ids": ["llm-ifc-agent"]
+    "tool_ids": [
+      "bim-edit"
+    ],
+    "dataset_ids": [
+      "bim-edit"
+    ],
+    "task_ids": [
+      "ifc-model-editing",
+      "ifc-ids-compliance"
+    ],
+    "method_ids": [
+      "llm-ifc-agent"
+    ]
   },
   {
     "paper_id": "ifcgym-2026",
@@ -182,10 +287,19 @@
     "oa_status": "green",
     "summary_1s": "Provides a transactional IfcOpenShell sandbox with four verifiable checkers and element-local helper tools to train dependency-aware IFC editing agents, paired with the 1,990-task IfcEditBench suite.",
     "authors": [],
-    "tool_ids": ["ifceditbench"],
-    "dataset_ids": ["ifceditbench"],
-    "task_ids": ["ifc-model-editing", "ifc-ids-compliance"],
-    "method_ids": ["grpo-ifc-agent"]
+    "tool_ids": [
+      "ifceditbench"
+    ],
+    "dataset_ids": [
+      "ifceditbench"
+    ],
+    "task_ids": [
+      "ifc-model-editing",
+      "ifc-ids-compliance"
+    ],
+    "method_ids": [
+      "grpo-ifc-agent"
+    ]
   },
   {
     "paper_id": "cloud2bim-2025",
@@ -199,12 +313,22 @@
     "oa_status": "green",
     "summary_1s": "Converts indoor .e57 and .xyz laser-scan point clouds directly into IFC building models using density-histogram slab segmentation, non-orthogonal wall detection, opening extraction, and room zoning.",
     "authors": [
-      { "name": "Václav Nežerka", "orcid": null, "openalex_author_id": null }
+      {
+        "name": "Václav Nežerka",
+        "orcid": null,
+        "openalex_author_id": null
+      }
     ],
-    "tool_ids": ["cloud2bim"],
+    "tool_ids": [
+      "cloud2bim"
+    ],
     "dataset_ids": [],
-    "task_ids": ["scan-to-bim-geometry"],
-    "method_ids": ["density-histogram-scan2bim"]
+    "task_ids": [
+      "scan-to-bim-geometry"
+    ],
+    "method_ids": [
+      "density-histogram-scan2bim"
+    ]
   },
   {
     "paper_id": "mcp4ifc-2025",
@@ -220,8 +344,12 @@
     "authors": [],
     "tool_ids": [],
     "dataset_ids": [],
-    "task_ids": ["ifc-model-editing"],
-    "method_ids": ["mcp-ifc-agent"]
+    "task_ids": [
+      "ifc-model-editing"
+    ],
+    "method_ids": [
+      "mcp-ifc-agent"
+    ]
   },
   {
     "paper_id": "housediffusion-2023",
@@ -235,12 +363,22 @@
     "oa_status": "green",
     "summary_1s": "Generates vector residential floor plan polygons conditioned on bubble/access graphs by combining discrete and continuous denoising diffusion with relational attention over room corners.",
     "authors": [
-      { "name": "Mohammad Amin Shabani", "orcid": null, "openalex_author_id": null }
+      {
+        "name": "Mohammad Amin Shabani",
+        "orcid": null,
+        "openalex_author_id": null
+      }
     ],
     "tool_ids": [],
-    "dataset_ids": ["swiss-dwellings"],
-    "task_ids": ["floorplan-graph-layout"],
-    "method_ids": ["discrete-continuous-diffusion"]
+    "dataset_ids": [
+      "swiss-dwellings"
+    ],
+    "task_ids": [
+      "floorplan-graph-layout"
+    ],
+    "method_ids": [
+      "discrete-continuous-diffusion"
+    ]
   },
   {
     "paper_id": "generative-aibim-2025",
@@ -256,7 +394,249 @@
     "authors": [],
     "tool_ids": [],
     "dataset_ids": [],
-    "task_ids": ["floorplan-graph-layout"],
-    "method_ids": ["physics-conditional-diffusion"]
+    "task_ids": [
+      "floorplan-graph-layout"
+    ],
+    "method_ids": [
+      "physics-conditional-diffusion"
+    ]
+  },
+  {
+    "paper_id": "3dfier-2021",
+    "doi": "10.21105/joss.02866",
+    "arxiv_id": null,
+    "openalex_id": null,
+    "title": "3dfier: automatic reconstruction of 3D city models",
+    "venue": "Journal of Open Source Software",
+    "year": 2021,
+    "pub_date": "2021-01-01",
+    "oa_status": "gold",
+    "summary_1s": "3dfier automatically lifts 2D GIS planar-partition polygons to 3D semantic city models (including CityJSON and OBJ) using classified LAS/LAZ LiDAR point clouds and YAML-configured elevation rules.",
+    "authors": [],
+    "tool_ids": [
+      "3dfier"
+    ],
+    "dataset_ids": [],
+    "task_ids": [
+      "scan-to-bim-geometry"
+    ],
+    "method_ids": [
+      "lidar-city-reconstruction"
+    ]
+  },
+  {
+    "paper_id": "3dcitydb-2018",
+    "doi": "10.1186/s40965-018-0046-7",
+    "arxiv_id": null,
+    "openalex_id": null,
+    "title": "3DCityDB - a 3D geodatabase solution for the management, analysis, and visualization of semantic 3D city models based on CityGML",
+    "venue": "Open Geospatial Data, Software and Standards",
+    "year": 2018,
+    "pub_date": "2018-01-01",
+    "oa_status": "gold",
+    "summary_1s": "3DCityDB is an open-source PostgreSQL/PostGIS geodatabase suite for storing, querying, visualizing, and exporting CityGML-based semantic 3D city models at municipal and national scale.",
+    "authors": [],
+    "tool_ids": [],
+    "dataset_ids": [],
+    "task_ids": [
+      "scan-to-bim-geometry"
+    ],
+    "method_ids": [
+      "citygml-geodatabase"
+    ]
+  },
+  {
+    "paper_id": "boptest-2021",
+    "doi": "10.1080/19401493.2021.1986574",
+    "arxiv_id": null,
+    "openalex_id": null,
+    "title": "Building optimization testing framework (BOPTEST) for simulation-based benchmarking of control strategies in buildings",
+    "venue": "Journal of Building Performance Simulation",
+    "year": 2021,
+    "pub_date": "2021-10-27",
+    "oa_status": "unknown",
+    "summary_1s": "BOPTEST provides standardized simulation-based building control test cases and evaluation APIs to benchmark model predictive control (MPC), rule-based control, and reinforcement learning controllers.",
+    "authors": [],
+    "tool_ids": [],
+    "dataset_ids": [],
+    "task_ids": [
+      "bim-energy-rl"
+    ],
+    "method_ids": [
+      "building-control-benchmark"
+    ]
+  },
+  {
+    "paper_id": "bdg2-2020",
+    "doi": "10.1038/s41597-020-00712-x",
+    "arxiv_id": "2006.02273",
+    "openalex_id": null,
+    "title": "The Building Data Genome Project 2, energy meter data from the ASHRAE Great Energy Predictor III competition",
+    "venue": "Scientific Data",
+    "year": 2020,
+    "pub_date": "2020-10-01",
+    "oa_status": "gold",
+    "summary_1s": "BDG2 aggregates two years of hourly whole-building energy meter data from 1,636 non-residential buildings across electricity, chilled water, steam, hot water, gas, water, irrigation, and solar meters.",
+    "authors": [],
+    "tool_ids": [],
+    "dataset_ids": [
+      "bdg2"
+    ],
+    "task_ids": [
+      "bim-energy-rl"
+    ],
+    "method_ids": [
+      "building-energy-corpus"
+    ]
+  },
+  {
+    "paper_id": "cea-2016",
+    "doi": "10.5281/zenodo.598221",
+    "arxiv_id": null,
+    "openalex_id": null,
+    "title": "CityEnergyAnalyst",
+    "venue": "Energy and Buildings / Zenodo",
+    "year": 2016,
+    "pub_date": "2016-01-01",
+    "oa_status": "gold",
+    "summary_1s": "City Energy Analyst (CEA) is an open-source Python framework for urban building energy modeling, demand simulation, radiation analysis, and district energy network optimization.",
+    "authors": [],
+    "tool_ids": [],
+    "dataset_ids": [],
+    "task_ids": [
+      "bim-energy-rl"
+    ],
+    "method_ids": [
+      "urban-energy-modeling"
+    ]
+  },
+  {
+    "paper_id": "physxai-2025",
+    "doi": "10.1016/j.buildenv.2025.113640",
+    "arxiv_id": null,
+    "openalex_id": null,
+    "title": "Monotonic physics-constrained neural networks for model predictive control of building energy systems",
+    "venue": "Building and Environment",
+    "year": 2025,
+    "pub_date": "2025-01-01",
+    "oa_status": "unknown",
+    "summary_1s": "physXAI implements monotonic physics-constrained neural networks for data-driven model predictive control of building energy systems, demonstrated on the BOPTEST BESTEST Hydronic Heat Pump test case.",
+    "authors": [],
+    "tool_ids": [],
+    "dataset_ids": [],
+    "task_ids": [
+      "bim-energy-rl"
+    ],
+    "method_ids": [
+      "physics-constrained-mpc"
+    ]
+  },
+  {
+    "paper_id": "ifc2graph-2026",
+    "doi": null,
+    "arxiv_id": "2605.13236",
+    "openalex_id": null,
+    "title": "Natural language querying of IFC models through complementary relational and graph representations",
+    "venue": "Automation in Construction",
+    "year": 2026,
+    "pub_date": "2026-05-13",
+    "oa_status": "green",
+    "summary_1s": "ifc2graph extracts elements and spaces from IFC files, performs geometric clash/adjacency detection, and exports the resulting topology to Neo4j to support hybrid SQL-plus-graph natural-language querying (IfcLLM).",
+    "authors": [],
+    "tool_ids": [],
+    "dataset_ids": [],
+    "task_ids": [
+      "ifc-model-editing"
+    ],
+    "method_ids": [
+      "ifc-graph-rag"
+    ]
+  },
+  {
+    "paper_id": "roomformer-2023",
+    "doi": null,
+    "arxiv_id": "2211.15658",
+    "openalex_id": null,
+    "title": "RoomFormer: Two-level Queries for Single-stage Floorplan Reconstruction",
+    "venue": "CVPR 2023",
+    "year": 2023,
+    "pub_date": "2023-03-28",
+    "oa_status": "green",
+    "summary_1s": "RoomFormer uses a Transformer with hierarchical two-level queries for rooms and corners to reconstruct vectorized floorplan polygons and optional semantic room/opening labels directly from top-down point-cloud density maps.",
+    "authors": [],
+    "tool_ids": [],
+    "dataset_ids": [],
+    "task_ids": [
+      "scan-to-bim-geometry",
+      "floorplan-graph-layout"
+    ],
+    "method_ids": [
+      "two-level-query-transformer"
+    ]
+  },
+  {
+    "paper_id": "houselayout3d-2025",
+    "doi": null,
+    "arxiv_id": "2512.02450",
+    "openalex_id": null,
+    "title": "HouseLayout3D: A Benchmark and Training-Free Baseline for 3D Layout Estimation in the Wild",
+    "venue": "NeurIPS 2025",
+    "year": 2025,
+    "pub_date": "2025-12-02",
+    "oa_status": "green",
+    "summary_1s": "HouseLayout3D introduces a real-world multi-floor 3D layout benchmark of 16 buildings (33 levels, 317 rooms, 292 doors, 379 windows, 34 staircases) and MultiFloor3D, a training-free baseline for multi-level layout estimation.",
+    "authors": [],
+    "tool_ids": [],
+    "dataset_ids": [],
+    "task_ids": [
+      "scan-to-bim-geometry"
+    ],
+    "method_ids": [
+      "multifloor-layout-estimation"
+    ]
+  },
+  {
+    "paper_id": "bimscript-2026",
+    "doi": "10.48550/arXiv.2608.21447",
+    "arxiv_id": "2608.21447",
+    "openalex_id": null,
+    "title": "BIMScript: Material-Aware Structured Scene Programs for BIM Ingestion",
+    "venue": "arXiv",
+    "year": 2026,
+    "pub_date": "2026-08-19",
+    "oa_status": "green",
+    "summary_1s": "BIMScript reconstructs indoor point clouds and egocentric keyframes into structured wall/door/window programs enriched with material and condition tokens that ingest directly into Revit and IFC4 via a pyRevit add-in.",
+    "authors": [],
+    "tool_ids": [],
+    "dataset_ids": [],
+    "task_ids": [
+      "scan-to-bim-geometry"
+    ],
+    "method_ids": [
+      "scene-program-scan2bim"
+    ]
+  },
+  {
+    "paper_id": "ishigaki-ids-bench-2026",
+    "doi": "10.57967/hf/8873",
+    "arxiv_id": "2605.22079",
+    "openalex_id": null,
+    "title": "Ishigaki-IDS-Bench: A Benchmark for Generating Information Delivery Specification from BIM Information Requirements",
+    "venue": "CIKM / arXiv",
+    "year": 2026,
+    "pub_date": "2026-05-01",
+    "oa_status": "green",
+    "summary_1s": "Ishigaki-IDS-Bench evaluates LLMs on generating IDS 1.0-compliant XML from 166 bilingual English/Japanese BIM requirement examples (83 scenarios) using IDSAuditTool validation and facet-level agreement scoring.",
+    "authors": [],
+    "tool_ids": [],
+    "dataset_ids": [
+      "ishigaki-ids-bench"
+    ],
+    "task_ids": [
+      "ifc-ids-compliance"
+    ],
+    "method_ids": [
+      "ids-generation-benchmark"
+    ]
   }
 ]

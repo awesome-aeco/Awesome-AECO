@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T00:10:06Z",
+  "generated_at": "2026-12-24T00:34:11Z",
   "license": "CC0-1.0",
   "count": 5,
   "tasks": [
@@ -12,6 +12,26 @@
       "primary_metric": "3D-IoU",
       "metric_direction": "max",
       "evaluations": [
+        {
+          "eval_id": "bimscript-f1-5cm",
+          "paper_id": "bimscript-2026",
+          "impl_id": "bimscript-official",
+          "task_id": "scan-to-bim-geometry",
+          "dataset_id": "bimcompnet",
+          "metric_name": "F1@5cm (BIMScript+ 60k)",
+          "metric_value": 0.576,
+          "metric_unit": "ratio",
+          "split": "1,000-scene held-out test split",
+          "schema_target": "IFC4",
+          "hardware_runtime": "1.12 s/scene",
+          "verification_tier": "author_reported",
+          "pub_date": "2026-08-19",
+          "verified_date": "2026-12-24",
+          "eval_commit": null,
+          "paper_title": "BIMScript: Material-Aware Structured Scene Programs for BIM Ingestion",
+          "paper_doi": "10.48550/arXiv.2608.21447",
+          "paper_arxiv_id": "2608.21447"
+        },
         {
           "eval_id": "bimcompnet-seed",
           "paper_id": "bimcompnet-2025",
@@ -41,7 +61,28 @@
       "definition": "Check IFC models against Information Delivery Specification (IDS), building codes, and semantic/geometric quality rules.",
       "primary_metric": "F1",
       "metric_direction": "max",
-      "evaluations": []
+      "evaluations": [
+        {
+          "eval_id": "ishigaki-ids-bench-seed",
+          "paper_id": "ishigaki-ids-bench-2026",
+          "impl_id": "ishigaki-ids-bench-official",
+          "task_id": "ifc-ids-compliance",
+          "dataset_id": "ishigaki-ids-bench",
+          "metric_name": "facet_f1_macro",
+          "metric_value": null,
+          "metric_unit": "ratio",
+          "split": "166 examples (IFC2X3/IFC4/IFC4X3)",
+          "schema_target": "IDS 1.0",
+          "hardware_runtime": "IDSAuditTool two-stage protocol",
+          "verification_tier": "author_reported",
+          "pub_date": "2026-05-01",
+          "verified_date": "2026-12-24",
+          "eval_commit": null,
+          "paper_title": "Ishigaki-IDS-Bench: A Benchmark for Generating Information Delivery Specification from BIM Information Requirements",
+          "paper_doi": "10.57967/hf/8873",
+          "paper_arxiv_id": "2605.22079"
+        }
+      ]
     },
     {
       "task_id": "floorplan-graph-layout",

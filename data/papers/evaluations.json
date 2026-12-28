@@ -100,5 +100,39 @@
     "pub_date": "2025-10-01",
     "verified_date": "2026-12-24",
     "eval_commit": null
+  },
+  {
+    "eval_id": "bimscript-f1-5cm",
+    "paper_id": "bimscript-2026",
+    "impl_id": "bimscript-official",
+    "task_id": "scan-to-bim-geometry",
+    "dataset_id": "bimcompnet",
+    "metric_name": "F1@5cm (BIMScript+ 60k)",
+    "metric_value": 0.576,
+    "metric_unit": "ratio",
+    "split": "1,000-scene held-out test split",
+    "schema_target": "IFC4",
+    "hardware_runtime": "1.12 s/scene",
+    "verification_tier": "author_reported",
+    "pub_date": "2026-08-19",
+    "verified_date": "2026-12-24",
+    "eval_commit": null
+  },
+  {
+    "eval_id": "ishigaki-ids-bench-seed",
+    "paper_id": "ishigaki-ids-bench-2026",
+    "impl_id": "ishigaki-ids-bench-official",
+    "task_id": "ifc-ids-compliance",
+    "dataset_id": "ishigaki-ids-bench",
+    "metric_name": "facet_f1_macro",
+    "metric_value": null,
+    "metric_unit": "ratio",
+    "split": "166 examples (IFC2X3/IFC4/IFC4X3)",
+    "schema_target": "IDS 1.0",
+    "hardware_runtime": "IDSAuditTool two-stage protocol",
+    "verification_tier": "author_reported",
+    "pub_date": "2026-05-01",
+    "verified_date": "2026-12-24",
+    "eval_commit": null
   }
 ]

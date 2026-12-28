@@ -817,6 +817,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   TypeScript library of window code checks for US projects: IRC R310 egress clear opening, California Title 24 (2025) window U-factor and SHGC limits by ZIP code, and U-factor, R-value and design-pressure unit conversions. Each value is tested against its source data file; MIT licensed.
   *Website: [nexwd.com](https://nexwd.com/en/tools) · GitHub: [aigoup/fenestration-code-tools](https://github.com/aigoup/fenestration-code-tools)*
 
+- **Dew Point Calculator**
+  Browser-based calculator that works out the dew point from air temperature and relative humidity, in °C or °F, and compares it with the temperature of a wall, window or pipe to show whether water can form there. Shows the formula and its source.
+  *Website: [traqxsoftware.com](https://traqxsoftware.com/dew-point-calculator)*
+
 ## Parametric & Computational Design
 
 - **Dynamo**

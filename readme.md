@@ -459,6 +459,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Desktop CAD for Windows and Linux aimed at self-employed builders and installers, with 2D and 3D floor plans, DXF import, and PDF and DXF export. Commercial one-time licence with a 14-day trial; files stay on the user's computer.
   *Website: [diazatlas.com](https://diazatlas.com/)*
 
+- **dxf-check**
+  Checks 2D DXF drawings of sheet-metal parts, such as steel connection plates and brackets, before laser or CNC cutting: open outlines, lines drawn twice, holes too small for the sheet, narrow webs and dimensions that don't match the drawn length. Runs in the browser without uploading the file, as a Python command and as an MCP server.
+  *Website: [tunasahin.com](https://tunasahin.com/projects/dxf-check/) · GitHub: [tunassahin/dxf-check](https://github.com/tunassahin/dxf-check)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
@@ -766,6 +770,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **ecverify**
   Python library and CLI for clause-cited Eurocode structural and geotechnical verification (EN 1990, 1992, 1993, 1995, 1997, 1998) with National Annex presets and HTML/SVG calculation reports.
   *GitHub: [arbersofta2-debug/ecverify](https://github.com/arbersofta2-debug/ecverify)*
+
+- **energie-batiment-fr**
+  Python library and MCP server covering French building regulations: décret tertiaire, décret BACS, CEE déstratification (BAT-TH-142), DPE location and regulatory deadlines (MIT). Useful for French compliance energy workflows and for AI agents that need to run these calculations.
+  *GitHub: [joseph262626/energie-batiment-fr](https://github.com/joseph262626/energie-batiment-fr)*
 
 ## Energy & Sustainability
 
@@ -1537,6 +1545,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Minimalist MIT-licensed Kanban board backed by PHP and optional SQLite, featuring automation rules and a JSON-RPC API.
   *Website: [kanboard.org](https://kanboard.org/) · GitHub: [kanboard/kanboard](https://github.com/kanboard/kanboard)*
 
+- **SteelFlow Weld Reports**
+  Free browser tool that builds a weld log, visual (VT) and NDT reports, a repair list and a welder list from entered or pasted welds, and flags missing data, welder certificates not valid on the welding day and dates out of order before anyone signs. The data stays in the browser.
+  *Website: [ultratechai.net](https://ultratechai.net/steelflow/weld-reports/)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**
@@ -1703,6 +1715,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser calculator for structural steel weights: IPE, HEA, HEB and UPN sections by length and quantity, plus plates and flat bars, with a running list, total tonnage and CSV export. Uses nominal EN section values and is MIT licensed.
   *Website: [ultratechai.github.io](https://ultratechai.github.io/steel-weight-calculator/) · GitHub: [ultratechai/steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator)*
 
+- **InvoiceVan**
+  Residential contractors can turn a site message into a line-item estimate using their own rates, then carry the work through to a PDF invoice and payment receipt.
+  *Website: [invoicevan.com](https://invoicevan.com)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**
@@ -1858,6 +1874,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Construction Safety Dataset (Roboflow 100)**
   Real-world construction site object detection dataset for PPE and site safety vision models, formatted for YOLO training and evaluation. Licensed CC BY 4.0.
   *Website: [huggingface.co](https://huggingface.co/datasets/LibreYOLO/construction-safety-gsnvb)*
+
+- **Horrd 3D Model Dataset**
+  Architectural visualisers can filter GLB models of furniture, lighting and building entrances by dimensions in millimetres, triangle count and file size. The CSV and JSON tables and the models are licensed CC0 1.0.
+  *Website: [horrd.com](https://horrd.com/models/data/)*
 
 ## FAQ
 

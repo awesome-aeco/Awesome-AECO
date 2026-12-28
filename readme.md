@@ -1722,6 +1722,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Strukt**
   Compares amounts awarded for 22 types of public works in France since 2024. The French-language site provides sample sizes, median amounts and quartiles excluding VAT, with CSV downloads.
   *Website: [struktpro.fr](https://struktpro.fr/prix-travaux-publics)*
+
 - **InvoiceVan**
   Residential contractors can turn a site message into a line-item estimate using their own rates, then carry the work through to a PDF invoice and payment receipt.
   *Website: [invoicevan.com](https://invoicevan.com)*

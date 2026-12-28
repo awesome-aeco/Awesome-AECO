@@ -33,7 +33,8 @@
       "note": null,
       "bytes": 141965,
       "sha256": "96e7103812b15b65eb1fd7802d36b9962833485dce5ead4f440bbf529530881d",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingSMART/Certification-datasets/IFC%204.3.2.0%20%28IFC%204.3%20ADD2%29/Simple-Scene/Building-Architecture.ifc"
     },
     {
       "id": "bsi-simple-scene-ifc4x3-structural",
@@ -59,7 +60,8 @@
       "note": null,
       "bytes": 185139,
       "sha256": "db64895488aad4eab082c8292f5632145b0fc864c0642d4fe667404882bacf27",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingSMART/Certification-datasets/IFC%204.3.2.0%20%28IFC%204.3%20ADD2%29/Simple-Scene/Building-Structural.ifc"
     },
     {
       "id": "bsi-simple-scene-ifc4x3-hvac",
@@ -85,7 +87,8 @@
       "note": null,
       "bytes": 111304,
       "sha256": "22891586f153793d098811caec8a510cd404f6c2f1979fb329eeeebc3f475642",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingSMART/Certification-datasets/IFC%204.3.2.0%20%28IFC%204.3%20ADD2%29/Simple-Scene/Building-Hvac.ifc"
     },
     {
       "id": "bsi-simple-scene-ifc4x3-bridge",
@@ -111,7 +114,8 @@
       "note": null,
       "bytes": 1739554,
       "sha256": "97e84cb93e07bfbedbc1bdc57aef161f4998e09accd77175dd0561af2ab4ffab",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingSMART/Certification-datasets/IFC%204.3.2.0%20%28IFC%204.3%20ADD2%29/Simple-Scene/Infra-Bridge.ifc"
     },
     {
       "id": "bsi-simple-scene-ifc4x3-road",
@@ -137,7 +141,8 @@
       "note": null,
       "bytes": 263708,
       "sha256": "a3cb29433d7176bd31ff7535a596b5d7cd4eb7f2fb0eb6eee451612063c1f167",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingSMART/Certification-datasets/IFC%204.3.2.0%20%28IFC%204.3%20ADD2%29/Simple-Scene/Infra-Road.ifc"
     },
     {
       "id": "bsi-simple-scene-ifc4x3-rail",
@@ -163,7 +168,8 @@
       "note": null,
       "bytes": 161670,
       "sha256": "c9073051e17796b8b59f96cf268207f4011c08eedeaa791774480c33e9defbb3",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingSMART/Certification-datasets/IFC%204.3.2.0%20%28IFC%204.3%20ADD2%29/Simple-Scene/Infra-Rail.ifc"
     },
     {
       "id": "bsi-simple-scene-ifc4-architecture",
@@ -190,7 +196,8 @@
       "note": null,
       "bytes": 142325,
       "sha256": "8790a1e193e82b8e7e7f337ec2633cd40f2120590317a1443503a25b079e2e80",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingSMART/Certification-datasets/IFC%204.0.2.1%20%28IFC%204%20ADD2%20TC1%29/Simple-Scene/Building-Architecture.ifc"
     },
     {
       "id": "bsi-simple-scene-ifc2x3-architecture",
@@ -216,7 +223,8 @@
       "note": null,
       "bytes": 92542,
       "sha256": "c4db65ba847f6b369a95d6c54fa11f4750cbe6d59f021934e8923d8d578e5885",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingSMART/Certification-datasets/IFC%202.3.0.1%20%28IFC%202x3%20TC1%29/Simple-Scene/Building-Architecture.ifc"
     },
     {
       "id": "duplex-architecture",
@@ -243,7 +251,8 @@
       "note": "Stored with Git LFS; use the media URL.",
       "bytes": 2380763,
       "sha256": "b347a2c8aa8fff6db896a4417a9c50c22ac0ccd7c5cfc22b99b8d29336c606ed",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingsmart-community/Community-Sample-Test-Files/IFC%202.3.0.1%20%28IFC%202x3%29/Duplex%20Apartment/Duplex_A_20110907.ifc"
     },
     {
       "id": "duplex-mep",
@@ -269,7 +278,8 @@
       "note": "Stored with Git LFS; use the media URL.",
       "bytes": 17871432,
       "sha256": "13976a8e223f177a6d7123679e4b02e750cd90c13f7bb20c593be125d9407119",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingsmart-community/Community-Sample-Test-Files/IFC%202.3.0.1%20%28IFC%202x3%29/Duplex%20Apartment/Duplex_MEP_20110907.ifc"
     },
     {
       "id": "clinic-architectural",
@@ -295,7 +305,8 @@
       "note": "Stored with Git LFS; use the media URL.",
       "bytes": 13003205,
       "sha256": "2ac970ce065ecac4e0c9e5f453a257169e90d0067f419b7e33533a64ef837880",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingsmart-community/Community-Sample-Test-Files/IFC%202.3.0.1%20%28IFC%202x3%29/Medical-Dental%20Clinic/Clinic_Architectural.ifc"
     },
     {
       "id": "clinic-hvac",
@@ -321,7 +332,8 @@
       "note": "Stored with Git LFS; use the media URL.",
       "bytes": 26914597,
       "sha256": "39c88a79f48fbe56da86afb0fb3ebd188f8930df3df7dbfbd9ecaa535aaeab9b",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingsmart-community/Community-Sample-Test-Files/IFC%202.3.0.1%20%28IFC%202x3%29/Medical-Dental%20Clinic/Clinic_HVAC.ifc"
     },
     {
       "id": "chesapeake-bridge-tunnel",
@@ -348,7 +360,8 @@
       "note": "Synthetic, georeferenced to EPSG:6594. Folder LICENSE is MIT; the parent repo README says contributions are CC BY 4.0. Stored with Git LFS.",
       "bytes": 26280215,
       "sha256": "b7fcf20aa8f977aa66ea38e0d11ef982967103f76312841d9fe0ccd5f5d1158f",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingsmart-community/Community-Sample-Test-Files/IFC%204.3.2.0%20%28IFC%204.3%29/Chesapeake%20Bay%20Bridge-Tunnel%20IFC%20Model/chesapeake_bay_bridge_tunnel_4x3.ifc"
     },
     {
       "id": "kit-ac20-fzk-haus",
@@ -591,7 +604,8 @@
       "note": null,
       "bytes": 11199,
       "sha256": "a06efab0d1fba998c7476f7aac0d784fe4b5990df9527ba44279f5b8580ef878",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingSMART/ifc-gherkin-rules/test/files/ALS/als005/pass-als005-alignment_representation.ifc"
     },
     {
       "id": "gherkin-als005-fail",
@@ -617,7 +631,8 @@
       "note": null,
       "bytes": 6465,
       "sha256": "f15a524d240d60098815067fcaf22c4062a54b80b8c300434a654baaab15c75a",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingSMART/ifc-gherkin-rules/test/files/ALS/als005/fail-als005-scenario02-horizontal_only.ifc"
     },
     {
       "id": "bcf3-minimum-information",
@@ -695,7 +710,8 @@
       "note": null,
       "bytes": 1523,
       "sha256": "e3dd6ff324a26326130d4b17d9ff1c5d898f4374b74d3dae7c950a41b530340d",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/ThatOpen/engine_components/resources/specs.ids"
     },
     {
       "id": "thatopen-topics-bcf",
@@ -721,7 +737,8 @@
       "note": null,
       "bytes": 41005,
       "sha256": "e9c7d7a2ea941678746c68a34df1a98b40eaad6d1d94a26de6b2a7cba09b43d6",
-      "verified_at": "2026-11-30"
+      "verified_at": "2026-11-30",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/ThatOpen/engine_components/resources/topics.bcf"
     },
     {
       "id": "p6xer-warehouse-fitout-baseline",
@@ -745,7 +762,8 @@
       "note": "Small warehouse fit-out, 20 activities, none started, 22 relationships, data date 2027-01-04. The baseline for the update below. DCMA results on this pair are compared with PyP6Xer in docs/dcma-comparison.md. Synthetic: not a P6 export.",
       "bytes": 6968,
       "sha256": "5c5c4fb1d05f591c5565b2f3626c148c21ae989d840265dc638eab5307afb0ac",
-      "verified_at": "2026-12-10"
+      "verified_at": "2026-12-10",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/awesome-aeco/p6xer-mcp-server/examples/warehouse-fitout-baseline.xer"
     },
     {
       "id": "p6xer-warehouse-fitout-update",
@@ -769,7 +787,8 @@
       "note": "The same project later: 5 complete, 2 in progress, 13 not started, data date 2027-03-01. Compare with the baseline. Synthetic: not a P6 export.",
       "bytes": 7218,
       "sha256": "5d018367fa630115fe1c6d890f971f631d256dd941abf2de21774652193fbd49",
-      "verified_at": "2026-12-10"
+      "verified_at": "2026-12-10",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/awesome-aeco/p6xer-mcp-server/examples/warehouse-fitout-update.xer"
     },
     {
       "id": "p6xer-holiday-calendar",
@@ -793,7 +812,8 @@
       "note": "Three calendars (five-day and six-day with three holidays, seven-day), mixed calendar links with lag 0. H100 and H110 show one day of float although they drive the path: the five-day successor cannot start on the six-day predecessor's Saturday, so the predecessor could finish one six-day working day later. Synthetic: not a P6 export.",
       "bytes": 4473,
       "sha256": "fb26ac5143189206cb03120df734dc3bc2967fe2a2ad15e407a1a877890f61e1",
-      "verified_at": "2026-12-10"
+      "verified_at": "2026-12-10",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/awesome-aeco/p6xer-mcp-server/examples/samples/holiday-calendar.xer"
     },
     {
       "id": "p6xer-relationship-types",
@@ -817,7 +837,8 @@
       "note": "All four relationship types (X120 to X130 has an SS and an FF link), a lead, positive lags, two hard constraints, an LOE activity, one activity with no successor path to speak of, baseline (target) dates one week earlier than forecast for incomplete work. Synthetic: not a P6 export.",
       "bytes": 4019,
       "sha256": "d97b8e70957ebf54fb23a17ab7015fb50775a42bb5177a45d879e47822ed949e",
-      "verified_at": "2026-12-10"
+      "verified_at": "2026-12-10",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/awesome-aeco/p6xer-mcp-server/examples/samples/relationship-types.xer"
     },
     {
       "id": "p6xer-resource-loaded",
@@ -841,7 +862,8 @@
       "note": "Four resources (labour, equipment, material), twelve assignments, two complete, one at 60%, data date 2027-02-08. Synthetic: not a P6 export.",
       "bytes": 3673,
       "sha256": "75f837ad3c9427a40cd781f250568b52698774ce89fdcdb6bcc183f1609ffd93",
-      "verified_at": "2026-12-10"
+      "verified_at": "2026-12-10",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/awesome-aeco/p6xer-mcp-server/examples/samples/resource-loaded.xer"
     },
     {
       "id": "p6xer-two-projects",
@@ -865,7 +887,8 @@
       "note": "Two projects in one file with different data dates; filters by project must not mix them. Synthetic: not a P6 export.",
       "bytes": 3147,
       "sha256": "4514e468c7656d038cbde3687efd1646699ae8bebc5e58d687d189a0c79b7643",
-      "verified_at": "2026-12-10"
+      "verified_at": "2026-12-10",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/awesome-aeco/p6xer-mcp-server/examples/samples/two-projects.xer"
     },
     {
       "id": "p6xer-update-integrity",
@@ -889,7 +912,8 @@
       "note": "One progressed update (data date 2027-02-01, retained logic) with one example of each integrity defect. Synthetic: not a P6 export.",
       "bytes": 5792,
       "sha256": "6309d7d5db29f13a04db2234e06b049f207e352542faf86b11a5913f38092404",
-      "verified_at": "2026-12-10"
+      "verified_at": "2026-12-10",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/awesome-aeco/p6xer-mcp-server/examples/samples/update-integrity.xer"
     },
     {
       "id": "p6xer-series-update-1",
@@ -913,7 +937,8 @@
       "note": "Baseline. One of four monthly updates of one project with known causes of slip; results in tests/expected/series.json. Synthetic: not a P6 export.",
       "bytes": 3188,
       "sha256": "dc9dc03304008ba9ae03e299e4146a9cf15588b9bc9a8691170599565881cb8a",
-      "verified_at": "2026-12-10"
+      "verified_at": "2026-12-10",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/awesome-aeco/p6xer-mcp-server/examples/series/update-1.xer"
     },
     {
       "id": "p6xer-series-update-2",
@@ -937,7 +962,8 @@
       "note": "Procure steel grows from 30 to 38 days on the driving path. One of four monthly updates of one project with known causes of slip; results in tests/expected/series.json. Synthetic: not a P6 export.",
       "bytes": 3283,
       "sha256": "2c3079c0a938a22323206a6daefad8823b680b89a1ed480665c65265c30d537c",
-      "verified_at": "2026-12-10"
+      "verified_at": "2026-12-10",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/awesome-aeco/p6xer-mcp-server/examples/series/update-2.xer"
     },
     {
       "id": "p6xer-series-update-3",
@@ -961,7 +987,8 @@
       "note": "Services grow from 12 to 25 days, gain a link to Erect structure; Commissioning prep joins the path, so the driving path moves. One of four monthly updates of one project with known causes of slip; results in tests/expected/series.json. Synthetic: not a P6 export.",
       "bytes": 3592,
       "sha256": "c36c30297b75933a288e14e1ee3ed15e34f40fdd9935f642777ef58239f8997d",
-      "verified_at": "2026-12-10"
+      "verified_at": "2026-12-10",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/awesome-aeco/p6xer-mcp-server/examples/series/update-3.xer"
     },
     {
       "id": "p6xer-series-update-4",
@@ -985,7 +1012,8 @@
       "note": "Services finish 3 days late; Erect structure and Fit-out each win back 3 days. One of four monthly updates of one project with known causes of slip; results in tests/expected/series.json. Synthetic: not a P6 export.",
       "bytes": 3642,
       "sha256": "414da8c4c4dbae21a4be45ece5cc0c457da0e5e9ee68374a1463aed8f5bccbe5",
-      "verified_at": "2026-12-10"
+      "verified_at": "2026-12-10",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/awesome-aeco/p6xer-mcp-server/examples/series/update-4.xer"
     },
     {
       "id": "bsi-ifc4-construction-scheduling-task",
@@ -1009,7 +1037,408 @@
       "note": "Official buildingSMART IFC4 specification example containing IfcWorkSchedule, IfcTask, and IfcRelAssignsToControl links for 4D scheduling.",
       "bytes": 18874,
       "sha256": "abbb30934dd36ea1370d7464300cd5a33c85ebd438ab10ed2fd258823514fb7d",
-      "verified_at": "2026-12-14"
+      "verified_at": "2026-12-14",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingSMART/IFC4.x-specification-models/models/construction-scheduling/construction-scheduling-task/construction-scheduling-task.ifc"
+    },
+    {
+      "id": "cityjson-twobuildings",
+      "name": "Two Buildings (CityJSON 2.0)",
+      "source_entry": "CityJSON",
+      "repository": "https://github.com/cityjson/website",
+      "commit": "7b7c78508df9149d35bd911f2f8e279eaff23bbb",
+      "path": "tutorials/files/twobuildings.city.json",
+      "url_pinned": "https://raw.githubusercontent.com/cityjson/website/7b7c78508df9149d35bd911f2f8e279eaff23bbb/tutorials/files/twobuildings.city.json",
+      "url_landing": "https://github.com/cityjson/website/tree/7b7c78508df9149d35bd911f2f8e279eaff23bbb/tutorials/files",
+      "format": "cityjson",
+      "schema": "CityJSON 2.0",
+      "discipline": "city",
+      "licence": "MIT",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "CityJSON contributors, MIT (github.com/cityjson/website).",
+      "expected_result": "pass",
+      "used_in": [],
+      "note": "Official CityJSON tutorial dataset with two LoD2 buildings for schema validation and CityJSON-to-glTF/3D conversions.",
+      "bytes": 48488,
+      "sha256": "a713f41252f1a1430698160f697123e70db81476a83b5ec1921c61cc6a9bd51c",
+      "verified_at": "2026-12-27",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/cityjson/website/tutorials/files/twobuildings.city.json"
+    },
+    {
+      "id": "cityjson-twobuildings-invalid",
+      "name": "Two Buildings Invalid (CityJSON 1.1)",
+      "source_entry": "CityJSON",
+      "repository": "https://github.com/cityjson/website",
+      "commit": "7b7c78508df9149d35bd911f2f8e279eaff23bbb",
+      "path": "tutorials/files/twobuildings_invalid.city.json",
+      "url_pinned": "https://raw.githubusercontent.com/cityjson/website/7b7c78508df9149d35bd911f2f8e279eaff23bbb/tutorials/files/twobuildings_invalid.city.json",
+      "url_landing": "https://github.com/cityjson/website/tree/7b7c78508df9149d35bd911f2f8e279eaff23bbb/tutorials/files",
+      "format": "cityjson",
+      "schema": "CityJSON 1.1",
+      "discipline": "city",
+      "licence": "MIT",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "CityJSON contributors, MIT (github.com/cityjson/website).",
+      "expected_result": "fail",
+      "used_in": [],
+      "note": "Intentional invalid CityJSON tutorial fixture for testing val3dity and cjio validation workflows.",
+      "bytes": 78592,
+      "sha256": "6752e51632511e73b185dccabb6056c3e8e600d5aae6637ca0f3023408edcec3",
+      "verified_at": "2026-12-27",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/cityjson/website/tutorials/files/twobuildings_invalid.city.json"
+    },
+    {
+      "id": "bim-whale-simple-wall",
+      "name": "BIM Whale Simple Wall (IFC2x3)",
+      "source_entry": null,
+      "repository": "https://github.com/andrewisen/bim-whale-ifc-samples",
+      "commit": "595fa90e3af7120d004fcb37a79d8657f1d1c9c2",
+      "path": "SimpleWall/IFC/SimpleWall.ifc",
+      "url_pinned": "https://raw.githubusercontent.com/andrewisen/bim-whale-ifc-samples/595fa90e3af7120d004fcb37a79d8657f1d1c9c2/SimpleWall/IFC/SimpleWall.ifc",
+      "url_landing": "https://github.com/andrewisen/bim-whale-ifc-samples/tree/595fa90e3af7120d004fcb37a79d8657f1d1c9c2/SimpleWall/IFC",
+      "format": "ifc",
+      "schema": "IFC2X3",
+      "discipline": "arch",
+      "licence": "MIT",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "Andrew Isen, MIT (github.com/andrewisen/bim-whale-ifc-samples).",
+      "expected_result": null,
+      "used_in": [],
+      "note": "Minimal 40 KB synthetic IFC2x3 single-wall model for fast parser and viewer smoke tests.",
+      "bytes": 39818,
+      "sha256": "a653f7accd6d7e6f9f03a6a9318b5379e5f4c3a9b8b0b2b192996d92fb35a41f",
+      "verified_at": "2026-12-27",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/andrewisen/bim-whale-ifc-samples/SimpleWall/IFC/SimpleWall.ifc"
+    },
+    {
+      "id": "bim-whale-tall-building",
+      "name": "BIM Whale Tall Building (IFC2x3)",
+      "source_entry": null,
+      "repository": "https://github.com/andrewisen/bim-whale-ifc-samples",
+      "commit": "595fa90e3af7120d004fcb37a79d8657f1d1c9c2",
+      "path": "TallBuilding/IFC/TallBuilding.ifc",
+      "url_pinned": "https://raw.githubusercontent.com/andrewisen/bim-whale-ifc-samples/595fa90e3af7120d004fcb37a79d8657f1d1c9c2/TallBuilding/IFC/TallBuilding.ifc",
+      "url_landing": "https://github.com/andrewisen/bim-whale-ifc-samples/tree/595fa90e3af7120d004fcb37a79d8657f1d1c9c2/TallBuilding/IFC",
+      "format": "ifc",
+      "schema": "IFC2X3",
+      "discipline": "arch",
+      "licence": "MIT",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "Andrew Isen, MIT (github.com/andrewisen/bim-whale-ifc-samples).",
+      "expected_result": null,
+      "used_in": [],
+      "note": "Synthetic multi-storey IFC2x3 tower model (616 KB) for spatial-hierarchy and storey-filtering benchmarks.",
+      "bytes": 616509,
+      "sha256": "9f180a7148bb7bcf43dd80800068553f1c8b189ebe0dc84b6c498061832960d1",
+      "verified_at": "2026-12-27",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/andrewisen/bim-whale-ifc-samples/TallBuilding/IFC/TallBuilding.ifc"
+    },
+    {
+      "id": "bim-whale-large-building",
+      "name": "BIM Whale Large Building (IFC2x3)",
+      "source_entry": null,
+      "repository": "https://github.com/andrewisen/bim-whale-ifc-samples",
+      "commit": "595fa90e3af7120d004fcb37a79d8657f1d1c9c2",
+      "path": "LargeBuilding/IFC/LargeBuilding.ifc",
+      "url_pinned": "https://raw.githubusercontent.com/andrewisen/bim-whale-ifc-samples/595fa90e3af7120d004fcb37a79d8657f1d1c9c2/LargeBuilding/IFC/LargeBuilding.ifc",
+      "url_landing": "https://github.com/andrewisen/bim-whale-ifc-samples/tree/595fa90e3af7120d004fcb37a79d8657f1d1c9c2/LargeBuilding/IFC",
+      "format": "ifc",
+      "schema": "IFC2X3",
+      "discipline": "arch",
+      "licence": "MIT",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "Andrew Isen, MIT (github.com/andrewisen/bim-whale-ifc-samples).",
+      "expected_result": null,
+      "used_in": [],
+      "note": "Synthetic IFC2x3 large building model (1.29 MB) for quantity takeoff and element-query testing.",
+      "bytes": 1292595,
+      "sha256": "102f8123f85eae5e237d7f6a9dcbc364bd5f1c0cfb94b40a7eeb2d7eac9bb725",
+      "verified_at": "2026-12-27",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/andrewisen/bim-whale-ifc-samples/LargeBuilding/IFC/LargeBuilding.ifc"
+    },
+    {
+      "id": "thatopen-school-structural",
+      "name": "School Structural Model (IFC4)",
+      "source_entry": "Open BIM Components",
+      "repository": "https://github.com/ThatOpen/engine_components",
+      "commit": "e240ca19664cb1be9fc08ad8dfdb600c6dec2cb6",
+      "path": "resources/ifc/school_str.ifc",
+      "url_pinned": "https://raw.githubusercontent.com/ThatOpen/engine_components/e240ca19664cb1be9fc08ad8dfdb600c6dec2cb6/resources/ifc/school_str.ifc",
+      "url_landing": "https://github.com/ThatOpen/engine_components/tree/e240ca19664cb1be9fc08ad8dfdb600c6dec2cb6/resources/ifc",
+      "format": "ifc",
+      "schema": "IFC4",
+      "discipline": "struct",
+      "licence": "MIT",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "That Open Company, MIT (github.com/ThatOpen/engine_components).",
+      "expected_result": null,
+      "used_in": [],
+      "note": "IFC4 ReferenceView_V1.2 structural school model (8.59 MB) used in That Open Engine tutorials.",
+      "bytes": 8593426,
+      "sha256": "82c3406c11cdf83a7ad00e2155bdcfdef50877e491e780623824161d8955b340",
+      "verified_at": "2026-12-27",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/ThatOpen/engine_components/resources/ifc/school_str.ifc"
+    },
+    {
+      "id": "clinic-structural",
+      "name": "Medical-Dental Clinic Structural (IFC2x3)",
+      "source_entry": "Community Sample Test Files",
+      "repository": "https://github.com/buildingsmart-community/Community-Sample-Test-Files",
+      "commit": "9246c02f479e39f928ce11545f89c9b53023a932",
+      "path": "IFC 2.3.0.1 (IFC 2x3)/Medical-Dental Clinic/Clinic_Structural.ifc",
+      "url_pinned": "https://media.githubusercontent.com/media/buildingsmart-community/Community-Sample-Test-Files/9246c02f479e39f928ce11545f89c9b53023a932/IFC%202.3.0.1%20%28IFC%202x3%29/Medical-Dental%20Clinic/Clinic_Structural.ifc",
+      "url_landing": "https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/9246c02f479e39f928ce11545f89c9b53023a932/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic",
+      "format": "ifc",
+      "schema": "IFC2X3",
+      "discipline": "struct",
+      "licence": "CC-BY-4.0",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "BSI (2020) Medical-Dental Test Files, buildingSMART International, CC BY 4.0.",
+      "expected_result": null,
+      "used_in": [],
+      "note": "Structural discipline model of the Medical-Dental Clinic (19.1 MB); pairs with Clinic_Architectural.ifc and Clinic_HVAC.ifc. Stored in Git LFS (uses media URL).",
+      "bytes": 19058175,
+      "sha256": "325287b375f154dc79504c4bbf67b40c501f458f23a8c4ba13b27171e00533d8",
+      "verified_at": "2026-12-27",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingsmart-community/Community-Sample-Test-Files/IFC%202.3.0.1%20%28IFC%202x3%29/Medical-Dental%20Clinic/Clinic_Structural.ifc"
+    },
+    {
+      "id": "clinic-electrical",
+      "name": "Medical-Dental Clinic Electrical (IFC2x3)",
+      "source_entry": "Community Sample Test Files",
+      "repository": "https://github.com/buildingsmart-community/Community-Sample-Test-Files",
+      "commit": "31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08",
+      "path": "IFC 2.3.0.1 (IFC 2x3)/Medical-Dental Clinic/Clinic_Electrical.ifc",
+      "url_pinned": "https://media.githubusercontent.com/media/buildingsmart-community/Community-Sample-Test-Files/31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08/IFC%202.3.0.1%20%28IFC%202x3%29/Medical-Dental%20Clinic/Clinic_Electrical.ifc",
+      "url_landing": "https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08/IFC%202.3.0.1%20%28IFC%202x3%29/Medical-Dental%20Clinic",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingsmart-community/Community-Sample-Test-Files/IFC%202.3.0.1%20%28IFC%202x3%29/Medical-Dental%20Clinic/Clinic_Electrical.ifc",
+      "format": "ifc",
+      "schema": "IFC2X3",
+      "discipline": "mep",
+      "licence": "CC-BY-4.0",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "BSI (2020) \"Medical-Dental Test Files,\" buildingSMART International, CC BY 4.0 (github.com/buildingsmart-community/Community-Sample-Test-Files).",
+      "expected_result": null,
+      "used_in": [],
+      "note": "Stored with Git LFS; use the media URL.",
+      "bytes": 6800204,
+      "sha256": "70c436de1f1e8a860acfba61b68da1c9243d18dcbbddb98b88b550a642d95d32",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "clinic-plumbing",
+      "name": "Medical-Dental Clinic Plumbing (IFC2x3)",
+      "source_entry": "Community Sample Test Files",
+      "repository": "https://github.com/buildingsmart-community/Community-Sample-Test-Files",
+      "commit": "31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08",
+      "path": "IFC 2.3.0.1 (IFC 2x3)/Medical-Dental Clinic/Clinic_Plumbing.ifc",
+      "url_pinned": "https://media.githubusercontent.com/media/buildingsmart-community/Community-Sample-Test-Files/31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08/IFC%202.3.0.1%20%28IFC%202x3%29/Medical-Dental%20Clinic/Clinic_Plumbing.ifc",
+      "url_landing": "https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08/IFC%202.3.0.1%20%28IFC%202x3%29/Medical-Dental%20Clinic",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingsmart-community/Community-Sample-Test-Files/IFC%202.3.0.1%20%28IFC%202x3%29/Medical-Dental%20Clinic/Clinic_Plumbing.ifc",
+      "format": "ifc",
+      "schema": "IFC2X3",
+      "discipline": "mep",
+      "licence": "CC-BY-4.0",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "BSI (2020) \"Medical-Dental Test Files,\" buildingSMART International, CC BY 4.0 (github.com/buildingsmart-community/Community-Sample-Test-Files).",
+      "expected_result": null,
+      "used_in": [],
+      "note": "Stored with Git LFS; use the media URL.",
+      "bytes": 55834520,
+      "sha256": "e662a8d0273694b745a313fc18ee8d4916db03453caa8f9d00d4d80b62bb6e23",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "duplex-electrical",
+      "name": "Duplex Apartment Electrical (IFC2x3)",
+      "source_entry": "Community Sample Test Files",
+      "repository": "https://github.com/buildingsmart-community/Community-Sample-Test-Files",
+      "commit": "31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08",
+      "path": "IFC 2.3.0.1 (IFC 2x3)/Duplex Apartment/Duplex_Electrical_20121207.ifc",
+      "url_pinned": "https://media.githubusercontent.com/media/buildingsmart-community/Community-Sample-Test-Files/31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08/IFC%202.3.0.1%20%28IFC%202x3%29/Duplex%20Apartment/Duplex_Electrical_20121207.ifc",
+      "url_landing": "https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08/IFC%202.3.0.1%20%28IFC%202x3%29/Duplex%20Apartment",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingsmart-community/Community-Sample-Test-Files/IFC%202.3.0.1%20%28IFC%202x3%29/Duplex%20Apartment/Duplex_Electrical_20121207.ifc",
+      "format": "ifc",
+      "schema": "IFC2X3",
+      "discipline": "mep",
+      "licence": "CC-BY-4.0",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "BSI (2020) \"Duplex Apartment Test Files,\" buildingSMART International, CC BY 4.0 (github.com/buildingsmart-community/Community-Sample-Test-Files).",
+      "expected_result": null,
+      "used_in": [],
+      "note": "Stored with Git LFS; use the media URL.",
+      "bytes": 1602758,
+      "sha256": "d47b014ed5b3428496683ee75e4664013f6df8237ea571b8d13f877cea0b7a94",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "duplex-plumbing",
+      "name": "Duplex Apartment Plumbing (IFC2x3)",
+      "source_entry": "Community Sample Test Files",
+      "repository": "https://github.com/buildingsmart-community/Community-Sample-Test-Files",
+      "commit": "31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08",
+      "path": "IFC 2.3.0.1 (IFC 2x3)/Duplex Apartment/Duplex_Plumbing_20121113.ifc",
+      "url_pinned": "https://media.githubusercontent.com/media/buildingsmart-community/Community-Sample-Test-Files/31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08/IFC%202.3.0.1%20%28IFC%202x3%29/Duplex%20Apartment/Duplex_Plumbing_20121113.ifc",
+      "url_landing": "https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08/IFC%202.3.0.1%20%28IFC%202x3%29/Duplex%20Apartment",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingsmart-community/Community-Sample-Test-Files/IFC%202.3.0.1%20%28IFC%202x3%29/Duplex%20Apartment/Duplex_Plumbing_20121113.ifc",
+      "format": "ifc",
+      "schema": "IFC2X3",
+      "discipline": "mep",
+      "licence": "CC-BY-4.0",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "BSI (2020) \"Duplex Apartment Test Files,\" buildingSMART International, CC BY 4.0 (github.com/buildingsmart-community/Community-Sample-Test-Files).",
+      "expected_result": null,
+      "used_in": [],
+      "note": "Stored with Git LFS; use the media URL.",
+      "bytes": 31556138,
+      "sha256": "abfaf5c0979b6b4b05182aec7ada8945374bdb414db76c763724d549b41b212b",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "molio-with-uris",
+      "name": "Molio Office with Classification URIs (IFC2x3)",
+      "source_entry": "Community Sample Test Files",
+      "repository": "https://github.com/buildingsmart-community/Community-Sample-Test-Files",
+      "commit": "31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08",
+      "path": "IFC 2.3.0.1 (IFC 2x3)/Molio/Molio_with_URIs.ifc",
+      "url_pinned": "https://media.githubusercontent.com/media/buildingsmart-community/Community-Sample-Test-Files/31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08/IFC%202.3.0.1%20%28IFC%202x3%29/Molio/Molio_with_URIs.ifc",
+      "url_landing": "https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/31eb1dd0a0406fb9ebf0ebd823b48e1ec95afc08/IFC%202.3.0.1%20%28IFC%202x3%29/Molio",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/buildingsmart-community/Community-Sample-Test-Files/IFC%202.3.0.1%20%28IFC%202x3%29/Molio/Molio_with_URIs.ifc",
+      "format": "ifc",
+      "schema": "IFC2X3",
+      "discipline": "arch",
+      "licence": "CC-BY-4.0",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "Molio DK / buildingSMART International, CC BY 4.0 (github.com/buildingsmart-community/Community-Sample-Test-Files).",
+      "expected_result": null,
+      "used_in": [],
+      "note": "Stored with Git LFS; use the media URL.",
+      "bytes": 73945142,
+      "sha256": "626654e3b62648d3f0499e17c04d4f087931f048ddf79410f6cb90e45004c086",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "digitalhub-fm-arc",
+      "name": "RWTH DigitalHub Architecture v2 (IFC4)",
+      "source_entry": null,
+      "repository": "https://github.com/RWTH-E3D/DigitalHub",
+      "commit": "36565d529b4dadeca625de2b793d7e16700171e9",
+      "path": "Version_2/DigitalHub_FM-ARC_v2.ifc",
+      "url_pinned": "https://raw.githubusercontent.com/RWTH-E3D/DigitalHub/36565d529b4dadeca625de2b793d7e16700171e9/Version_2/DigitalHub_FM-ARC_v2.ifc",
+      "url_landing": "https://github.com/RWTH-E3D/DigitalHub/tree/36565d529b4dadeca625de2b793d7e16700171e9/Version_2",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/RWTH-E3D/DigitalHub/Version_2/DigitalHub_FM-ARC_v2.ifc",
+      "format": "ifc",
+      "schema": "IFC4",
+      "discipline": "arch",
+      "licence": "MIT",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "RWTH Aachen E3D, MIT (github.com/RWTH-E3D/DigitalHub).",
+      "expected_result": null,
+      "used_in": [],
+      "note": null,
+      "bytes": 9022255,
+      "sha256": "19d7d02d53c2b88e86890ee236297b12bbb0f7748030cd32ff6a22762e9966bb",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "digitalhub-fm-hzg",
+      "name": "RWTH DigitalHub Heating v2 (IFC4)",
+      "source_entry": null,
+      "repository": "https://github.com/RWTH-E3D/DigitalHub",
+      "commit": "36565d529b4dadeca625de2b793d7e16700171e9",
+      "path": "Version_2/DigitalHub_FM-HZG_v2.ifc",
+      "url_pinned": "https://raw.githubusercontent.com/RWTH-E3D/DigitalHub/36565d529b4dadeca625de2b793d7e16700171e9/Version_2/DigitalHub_FM-HZG_v2.ifc",
+      "url_landing": "https://github.com/RWTH-E3D/DigitalHub/tree/36565d529b4dadeca625de2b793d7e16700171e9/Version_2",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/RWTH-E3D/DigitalHub/Version_2/DigitalHub_FM-HZG_v2.ifc",
+      "format": "ifc",
+      "schema": "IFC4",
+      "discipline": "mep",
+      "licence": "MIT",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "RWTH Aachen E3D, MIT (github.com/RWTH-E3D/DigitalHub).",
+      "expected_result": null,
+      "used_in": [],
+      "note": null,
+      "bytes": 20890415,
+      "sha256": "a5603e8f6aa4cbf63aece92f92f503e9a578702d8fe96a6d4661490f1843710d",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "digitalhub-fm-lft",
+      "name": "RWTH DigitalHub Ventilation v2 (IFC4)",
+      "source_entry": null,
+      "repository": "https://github.com/RWTH-E3D/DigitalHub",
+      "commit": "36565d529b4dadeca625de2b793d7e16700171e9",
+      "path": "Version_2/DigitalHub_FM-LFT_v2.ifc",
+      "url_pinned": "https://raw.githubusercontent.com/RWTH-E3D/DigitalHub/36565d529b4dadeca625de2b793d7e16700171e9/Version_2/DigitalHub_FM-LFT_v2.ifc",
+      "url_landing": "https://github.com/RWTH-E3D/DigitalHub/tree/36565d529b4dadeca625de2b793d7e16700171e9/Version_2",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/RWTH-E3D/DigitalHub/Version_2/DigitalHub_FM-LFT_v2.ifc",
+      "format": "ifc",
+      "schema": "IFC4",
+      "discipline": "mep",
+      "licence": "MIT",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "RWTH Aachen E3D, MIT (github.com/RWTH-E3D/DigitalHub).",
+      "expected_result": null,
+      "used_in": [],
+      "note": null,
+      "bytes": 12737833,
+      "sha256": "c0a1807875957c4154d45d14a3b5ed480dd3178a5bdc3262302a7eccf76d5cb1",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "digitalhub-fm-san",
+      "name": "RWTH DigitalHub Sanitary v2 (IFC4)",
+      "source_entry": null,
+      "repository": "https://github.com/RWTH-E3D/DigitalHub",
+      "commit": "36565d529b4dadeca625de2b793d7e16700171e9",
+      "path": "Version_2/DigitalHub_FM-SAN_v2.ifc",
+      "url_pinned": "https://raw.githubusercontent.com/RWTH-E3D/DigitalHub/36565d529b4dadeca625de2b793d7e16700171e9/Version_2/DigitalHub_FM-SAN_v2.ifc",
+      "url_landing": "https://github.com/RWTH-E3D/DigitalHub/tree/36565d529b4dadeca625de2b793d7e16700171e9/Version_2",
+      "url_mirror": "https://huggingface.co/datasets/awesome-aeco/aeco-sample-files/resolve/7a81046cb777df6c694b49db1de75ce21ed4a252/RWTH-E3D/DigitalHub/Version_2/DigitalHub_FM-SAN_v2.ifc",
+      "format": "ifc",
+      "schema": "IFC4",
+      "discipline": "mep",
+      "licence": "MIT",
+      "tier": "A",
+      "commercial_ok": true,
+      "derivatives_ok": true,
+      "attribution": "RWTH Aachen E3D, MIT (github.com/RWTH-E3D/DigitalHub).",
+      "expected_result": null,
+      "used_in": [],
+      "note": null,
+      "bytes": 25178864,
+      "sha256": "0b1d6b0abd8d4cc3f5f798c7581bed2b39b40110ba6348d5470bbef646cfed79",
+      "verified_at": "2026-12-28"
     }
   ]
 }

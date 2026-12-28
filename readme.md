@@ -871,6 +871,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Model Context Protocol server for AI-assisted architectural modeling in Rhino 8 across Claude, Codex, Gemini, and local LLM clients.
   *GitHub: [tanishqbhattad/rhino-mcp](https://github.com/tanishqbhattad/rhino-mcp)*
 
+- **Recessed Lighting Layout Calculator**
+  This browser tool draws a grid of recessed lights from room dimensions and a chosen number of rows and columns, helping designers compare wall offsets, fixture spacing and individual light coordinates on a ceiling plan. I am suggesting it on behalf of Airsurfer, the publisher.
+  *Website: [airsurferhome.com](https://airsurferhome.com/blogs/news/recessed-lighting-layout-calculator)*
+
 ## IoT & Smart Buildings
 
 - **Home Assistant**

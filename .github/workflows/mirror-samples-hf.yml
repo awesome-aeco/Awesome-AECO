@@ -1,0 +1,54 @@
+name: Mirror Tier A samples to Hugging Face
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "data/samples.json"
+      - "scripts/mirror_samples_hf.py"
+      - ".github/workflows/mirror-samples-hf.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: mirror-samples-hf
+  cancel-in-progress: true
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Stage sha256-verified Tier A sample files
+        run: python3 scripts/mirror_samples_hf.py --manifest data/samples.json --output-dir build/hf-samples
+
+      - name: Upload mirror to Hugging Face Hub
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_REPO_ID: awesome-aeco/aeco-sample-files
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "::notice::HF_TOKEN secret is not configured; skipping Hugging Face mirror upload."
+            exit 0
+          fi
+          pip install --quiet --no-cache-dir "huggingface_hub>=0.27.0"
+          python3 - << 'EOF'
+          import os
+          from huggingface_hub import HfApi
+
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          repo_id = os.environ["HF_REPO_ID"]
+          api.create_repo(repo_id=repo_id, repo_type="dataset", exist_ok=True)
+          info = api.upload_folder(
+              repo_id=repo_id,
+              repo_type="dataset",
+              folder_path="build/hf-samples",
+              commit_message="Sync sha256-verified Tier A sample files from awesome-aeco/Awesome-AECO",
+          )
+          print(f"Mirror commit URL: {info.commit_url}")
+          EOF

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T00:10:06Z",
+  "generated_at": "2026-12-24T00:34:11Z",
   "license": "CC0-1.0",
-  "count": 6,
+  "count": 9,
   "datasets": [
     {
       "dataset_id": "swiss-dwellings",
@@ -69,6 +69,39 @@
       "schema_target": "IFC4",
       "sample_ids": [],
       "catalog_id": "ifc-bench"
+    },
+    {
+      "dataset_id": "bdg2",
+      "name": "Building Data Genome Project 2 (BDG2)",
+      "doi": "10.6084/m9.figshare.13033847",
+      "repo_url": "https://github.com/buds-lab/building-data-genome-project-2",
+      "license_spdx": "CC-BY-4.0",
+      "modality": "timeseries",
+      "schema_target": "CSV / Energy Meters",
+      "sample_ids": [],
+      "catalog_id": null
+    },
+    {
+      "dataset_id": "ishigaki-ids-bench",
+      "name": "Ishigaki-IDS-Bench",
+      "doi": "10.57967/hf/8873",
+      "repo_url": "https://huggingface.co/datasets/ONESTRUCTION/Ishigaki-IDS-Bench",
+      "license_spdx": "CC-BY-4.0",
+      "modality": "ids",
+      "schema_target": "IDS 1.0 / IFC2X3 / IFC4 / IFC4X3",
+      "sample_ids": [],
+      "catalog_id": null
+    },
+    {
+      "dataset_id": "scaleddrawingbench-v0",
+      "name": "ScaledDrawingBench v0",
+      "doi": null,
+      "repo_url": "https://github.com/ajflow/pdf2takeoff",
+      "license_spdx": "CC-BY-4.0",
+      "modality": "floorplan",
+      "schema_target": "PDF / DXF",
+      "sample_ids": [],
+      "catalog_id": "pdf2takeoff"
     }
   ]
 }

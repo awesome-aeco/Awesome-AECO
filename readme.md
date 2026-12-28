@@ -459,6 +459,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Desktop CAD for Windows and Linux aimed at self-employed builders and installers, with 2D and 3D floor plans, DXF import, and PDF and DXF export. Commercial one-time licence with a 14-day trial; files stay on the user's computer.
   *Website: [diazatlas.com](https://diazatlas.com/)*
 
+- **dxf-check**
+  Checks 2D DXF drawings of sheet-metal parts, such as steel connection plates and brackets, before laser or CNC cutting: open outlines, lines drawn twice, holes too small for the sheet, narrow webs and dimensions that don't match the drawn length. Runs in the browser without uploading the file, as a Python command and as an MCP server.
+  *Website: [tunasahin.com](https://tunasahin.com/projects/dxf-check/) · GitHub: [tunassahin/dxf-check](https://github.com/tunassahin/dxf-check)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
@@ -767,6 +771,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Python library and CLI for clause-cited Eurocode structural and geotechnical verification (EN 1990, 1992, 1993, 1995, 1997, 1998) with National Annex presets and HTML/SVG calculation reports.
   *GitHub: [arbersofta2-debug/ecverify](https://github.com/arbersofta2-debug/ecverify)*
 
+- **energie-batiment-fr**
+  Python library and MCP server covering French building regulations: décret tertiaire, décret BACS, CEE déstratification (BAT-TH-142), DPE location and regulatory deadlines (MIT). Useful for French compliance energy workflows and for AI agents that need to run these calculations.
+  *GitHub: [joseph262626/energie-batiment-fr](https://github.com/joseph262626/energie-batiment-fr)*
+
 ## Energy & Sustainability
 
 - **Calc**
@@ -870,6 +878,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Rhino MCP**
   Model Context Protocol server for AI-assisted architectural modeling in Rhino 8 across Claude, Codex, Gemini, and local LLM clients.
   *GitHub: [tanishqbhattad/rhino-mcp](https://github.com/tanishqbhattad/rhino-mcp)*
+
+- **Recessed Lighting Layout Calculator**
+  This browser tool draws a grid of recessed lights from room dimensions and a chosen number of rows and columns, helping designers compare wall offsets, fixture spacing and individual light coordinates on a ceiling plan.
+  *Website: [airsurferhome.com](https://airsurferhome.com/blogs/news/recessed-lighting-layout-calculator)*
 
 ## IoT & Smart Buildings
 
@@ -1533,6 +1545,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Minimalist MIT-licensed Kanban board backed by PHP and optional SQLite, featuring automation rules and a JSON-RPC API.
   *Website: [kanboard.org](https://kanboard.org/) · GitHub: [kanboard/kanboard](https://github.com/kanboard/kanboard)*
 
+- **Schedule Viewer**
+  Free browser viewer for Microsoft Project (.mpp, .xml) and Primavera P6 (.xer) schedules, with a Gantt chart, search and filters, and a compare of two versions. Files are read in the browser and not uploaded; an Excel and PDF export is paid.
+  *Website: [schedules.bukharilabs.com](https://schedules.bukharilabs.com/)*
+
+- **SteelFlow Weld Reports**
+  Free browser tool that builds a weld log, visual (VT) and NDT reports, a repair list and a welder list from entered or pasted welds, and flags missing data, welder certificates not valid on the welding day and dates out of order before anyone signs. The data stays in the browser.
+  *Website: [ultratechai.net](https://ultratechai.net/steelflow/weld-reports/)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**
@@ -1702,6 +1722,9 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Strukt**
   Compares amounts awarded for 22 types of public works in France since 2024. The French-language site provides sample sizes, median amounts and quartiles excluding VAT, with CSV downloads.
   *Website: [struktpro.fr](https://struktpro.fr/prix-travaux-publics)*
+- **InvoiceVan**
+  Residential contractors can turn a site message into a line-item estimate using their own rates, then carry the work through to a PDF invoice and payment receipt.
+  *Website: [invoicevan.com](https://invoicevan.com)*
 
 ## Open-Source ERP & Business Operations
 
@@ -1858,6 +1881,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Construction Safety Dataset (Roboflow 100)**
   Real-world construction site object detection dataset for PPE and site safety vision models, formatted for YOLO training and evaluation. Licensed CC BY 4.0.
   *Website: [huggingface.co](https://huggingface.co/datasets/LibreYOLO/construction-safety-gsnvb)*
+
+- **Horrd 3D Model Dataset**
+  Architectural visualisers can filter GLB models of furniture, lighting and building entrances by dimensions in millimetres, triangle count and file size. The CSV and JSON tables and the models are licensed CC0 1.0.
+  *Website: [horrd.com](https://horrd.com/models/data/)*
 
 ## FAQ
 

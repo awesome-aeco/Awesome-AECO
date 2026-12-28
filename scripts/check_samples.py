@@ -32,6 +32,9 @@ TIERS = {"A", "B"}
 PINNED_RE = re.compile(
     r"^https://(raw\.githubusercontent\.com|media\.githubusercontent\.com/media)/[^/]+/[^/]+/[0-9a-f]{40}/"
 )
+MIRROR_RE = re.compile(
+    r"^https://huggingface\.co/datasets/awesome-aeco/aeco-sample-files/resolve/[0-9a-f]{40}/"
+)
 ENTRY_TITLE_RE = re.compile(r"^- \*\*(.+?)\*\*$", re.M)
 USER_AGENT = "awesome-aeco-samples-check"
 
@@ -61,6 +64,8 @@ def validate_record(s: dict, entries: set[str], seen: set[str]) -> list[str]:
         errs.append("url_pinned is not a raw/media GitHub URL pinned to a 40-char commit")
     elif s.get("commit") and s["commit"] not in s["url_pinned"]:
         errs.append("url_pinned does not contain `commit`")
+    if s.get("url_mirror") and not MIRROR_RE.match(s["url_mirror"]):
+        errs.append("url_mirror is not a Hugging Face /resolve/<40-char-sha>/ URL")
     if s.get("source_entry") and s["source_entry"] not in entries:
         errs.append(f"source_entry `{s['source_entry']}` is not an entry in readme.md")
     if not re.fullmatch(r"[0-9a-f]{64}", s.get("sha256", "")):

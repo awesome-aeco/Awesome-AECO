@@ -1533,6 +1533,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Minimalist MIT-licensed Kanban board backed by PHP and optional SQLite, featuring automation rules and a JSON-RPC API.
   *Website: [kanboard.org](https://kanboard.org/) · GitHub: [kanboard/kanboard](https://github.com/kanboard/kanboard)*
 
+- **SteelFlow Weld Reports**
+  Free browser tool that builds a weld log, visual (VT) and NDT reports, a repair list and a welder list from entered or pasted welds, and flags missing data, welder certificates not valid on the welding day and dates out of order before anyone signs. The data stays in the browser.
+  *Website: [ultratechai.net](https://ultratechai.net/steelflow/weld-reports/)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

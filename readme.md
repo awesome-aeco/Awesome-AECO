@@ -269,6 +269,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free (closed-source) architecture CAD and BIM app for macOS and Windows with a built-in command line and MCP server, so AI agents can model buildings and save IFC, DWG and PDF drawing sets. The agent guide, plugin and example files are MIT-licensed.
   *Website: [hypersevenlabs.com](https://hypersevenlabs.com/en/cad) · GitHub: [dongyoun/hyperseven-cad-mcp](https://github.com/dongyoun/hyperseven-cad-mcp)*
 
+- **Floorprint**
+  iPhone app that scans rooms with the LiDAR sensor and turns them into floor plans with approximate dimensions, without an account. Scanning and single-room PDFs are free, while DXF and IFC4 export are one-time purchases.
+  *Website: [floorprint.pages.dev](https://floorprint.pages.dev/floorprint/en/)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**

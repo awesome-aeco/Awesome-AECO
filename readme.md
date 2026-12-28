@@ -880,7 +880,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [tanishqbhattad/rhino-mcp](https://github.com/tanishqbhattad/rhino-mcp)*
 
 - **Recessed Lighting Layout Calculator**
-  This browser tool draws a grid of recessed lights from room dimensions and a chosen number of rows and columns, helping designers compare wall offsets, fixture spacing and individual light coordinates on a ceiling plan. I am suggesting it on behalf of Airsurfer, the publisher.
+  This browser tool draws a grid of recessed lights from room dimensions and a chosen number of rows and columns, helping designers compare wall offsets, fixture spacing and individual light coordinates on a ceiling plan.
   *Website: [airsurferhome.com](https://airsurferhome.com/blogs/news/recessed-lighting-layout-calculator)*
 
 ## IoT & Smart Buildings

@@ -1720,8 +1720,9 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *Website: [ultratechai.github.io](https://ultratechai.github.io/steel-weight-calculator/) · GitHub: [ultratechai/steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator)*
 
 - **BuildQuivo**
-  Free web calculators for construction and garden quantities (51 calculators and 41 guides) with metric and US units, no signup, and visible formulas with worked examples. Disclosure: I am the site owner.
+  Free web calculators for construction and garden quantities (51 calculators and 41 guides) with metric and US units, no signup, and visible formulas with worked examples.
   *Website: [buildquivo.com](https://buildquivo.com/)*
+
 - **RoofEstimateCalc**
   Browser-local US roofing geometry, pitch, shingle bundle, metal panel, tile, rafter/truss, ASCE 7-22 roof load, and SMACNA gutter sizing calculators with live 2D SVG diagrams, contractor Bill of Materials (BOM) outputs, and client-side PDF-1.4 estimate exports. All 20 calculators run free without signup or server uploads.
   *Website: [roofestimatecalc.com](https://roofestimatecalc.com/)*

@@ -1561,6 +1561,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser tool that builds a weld log, visual (VT) and NDT reports, a repair list and a welder list from entered or pasted welds, and flags missing data, welder certificates not valid on the welding day and dates out of order before anyone signs. The data stays in the browser.
   *Website: [ultratechai.net](https://ultratechai.net/steelflow/weld-reports/)*
 
+- **SubPermits**
+  Daily commercial building permits over $150,000 from the official building departments of 12 US cities, sorted into 12 subcontractor trades, with the contractor or owner named on the permit where the city publishes it. Paid service with CSV export, from $149 per month.
+  *Website: [subpermits.com](https://subpermits.com/)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**

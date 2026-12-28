@@ -1722,6 +1722,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **RoofEstimateCalc**
   Browser-local US roofing geometry, pitch, shingle bundle, metal panel, tile, rafter/truss, ASCE 7-22 roof load, and SMACNA gutter sizing calculators with live 2D SVG diagrams, contractor Bill of Materials (BOM) outputs, and client-side PDF-1.4 estimate exports. All 20 calculators run free without signup or server uploads.
   *Website: [roofestimatecalc.com](https://roofestimatecalc.com/)*
+
 - **APD paint coverage calculator**
   Free browser-based paint quantity estimator for renovation and maintenance projects, using measured surface area, excluded openings, coats, product coverage in square metres per litre and a waste allowance to calculate litres. The tool runs locally in the browser with documented assumptions.
   *Website: [advanced-painting-and-decorating-ptyltd.github.io](https://advanced-painting-and-decorating-ptyltd.github.io/paint-coverage-calculator/calculator.html) · GitHub: [Advanced-Painting-And-Decorating-PtyLtd/paint-coverage-calculator](https://github.com/Advanced-Painting-And-Decorating-PtyLtd/paint-coverage-calculator)*

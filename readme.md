@@ -269,6 +269,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free (closed-source) architecture CAD and BIM app for macOS and Windows with a built-in command line and MCP server, so AI agents can model buildings and save IFC, DWG and PDF drawing sets. The agent guide, plugin and example files are MIT-licensed.
   *Website: [hypersevenlabs.com](https://hypersevenlabs.com/en/cad) · GitHub: [dongyoun/hyperseven-cad-mcp](https://github.com/dongyoun/hyperseven-cad-mcp)*
 
+- **Floorprint**
+  iPhone app that scans rooms with the LiDAR sensor and turns them into floor plans with approximate dimensions, without an account. Scanning and single-room PDFs are free, while DXF and IFC4 export are one-time purchases.
+  *Website: [floorprint.pages.dev](https://floorprint.pages.dev/floorprint/en/)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
@@ -462,6 +466,9 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Thermal Engineering MCP Server**
   This MIT-licensed project compares flange drilling patterns and exports R12 DXF geometry and bolt-hole coordinates for mechanical retrofit surveys. Its companion browser workbench helps HVAC teams record casing dimensions and pipe offsets for replacement coils when original drawings are missing.
   *Website: [wxjnhr.com](https://www.wxjnhr.com/en/flange-match-dxf.html) · GitHub: [ltt2003m-hash/thermal-engineering-mcp](https://github.com/ltt2003m-hash/thermal-engineering-mcp)*
+- **dxf-check**
+  Checks 2D DXF drawings of sheet-metal parts, such as steel connection plates and brackets, before laser or CNC cutting: open outlines, lines drawn twice, holes too small for the sheet, narrow webs and dimensions that don't match the drawn length. Runs in the browser without uploading the file, as a Python command and as an MCP server.
+  *Website: [tunasahin.com](https://tunasahin.com/projects/dxf-check/) · GitHub: [tunassahin/dxf-check](https://github.com/tunassahin/dxf-check)*
 
 ## Revit Plugins & Extensions
 
@@ -771,6 +778,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Python library and CLI for clause-cited Eurocode structural and geotechnical verification (EN 1990, 1992, 1993, 1995, 1997, 1998) with National Annex presets and HTML/SVG calculation reports.
   *GitHub: [arbersofta2-debug/ecverify](https://github.com/arbersofta2-debug/ecverify)*
 
+- **energie-batiment-fr**
+  Python library and MCP server covering French building regulations: décret tertiaire, décret BACS, CEE déstratification (BAT-TH-142), DPE location and regulatory deadlines (MIT). Useful for French compliance energy workflows and for AI agents that need to run these calculations.
+  *GitHub: [joseph262626/energie-batiment-fr](https://github.com/joseph262626/energie-batiment-fr)*
+
 ## Energy & Sustainability
 
 - **Calc**
@@ -874,6 +885,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Rhino MCP**
   Model Context Protocol server for AI-assisted architectural modeling in Rhino 8 across Claude, Codex, Gemini, and local LLM clients.
   *GitHub: [tanishqbhattad/rhino-mcp](https://github.com/tanishqbhattad/rhino-mcp)*
+
+- **Recessed Lighting Layout Calculator**
+  This browser tool draws a grid of recessed lights from room dimensions and a chosen number of rows and columns, helping designers compare wall offsets, fixture spacing and individual light coordinates on a ceiling plan.
+  *Website: [airsurferhome.com](https://airsurferhome.com/blogs/news/recessed-lighting-layout-calculator)*
 
 ## IoT & Smart Buildings
 
@@ -1537,6 +1552,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Minimalist MIT-licensed Kanban board backed by PHP and optional SQLite, featuring automation rules and a JSON-RPC API.
   *Website: [kanboard.org](https://kanboard.org/) · GitHub: [kanboard/kanboard](https://github.com/kanboard/kanboard)*
 
+- **Schedule Viewer**
+  Free browser viewer for Microsoft Project (.mpp, .xml) and Primavera P6 (.xer) schedules, with a Gantt chart, search and filters, and a compare of two versions. Files are read in the browser and not uploaded; an Excel and PDF export is paid.
+  *Website: [schedules.bukharilabs.com](https://schedules.bukharilabs.com/)*
+
+- **SteelFlow Weld Reports**
+  Free browser tool that builds a weld log, visual (VT) and NDT reports, a repair list and a welder list from entered or pasted welds, and flags missing data, welder certificates not valid on the welding day and dates out of order before anyone signs. The data stays in the browser.
+  *Website: [ultratechai.net](https://ultratechai.net/steelflow/weld-reports/)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**
@@ -1703,6 +1726,26 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser calculator for structural steel weights: IPE, HEA, HEB and UPN sections by length and quantity, plus plates and flat bars, with a running list, total tonnage and CSV export. Uses nominal EN section values and is MIT licensed.
   *Website: [ultratechai.github.io](https://ultratechai.github.io/steel-weight-calculator/) · GitHub: [ultratechai/steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator)*
 
+- **BuildQuivo**
+  Free web calculators for construction and garden quantities (51 calculators and 41 guides) with metric and US units, no signup, and visible formulas with worked examples.
+  *Website: [buildquivo.com](https://buildquivo.com/)*
+
+- **RoofEstimateCalc**
+  Browser-local US roofing geometry, pitch, shingle bundle, metal panel, tile, rafter/truss, ASCE 7-22 roof load, and SMACNA gutter sizing calculators with live 2D SVG diagrams, contractor Bill of Materials (BOM) outputs, and client-side PDF-1.4 estimate exports. All 20 calculators run free without signup or server uploads.
+  *Website: [roofestimatecalc.com](https://roofestimatecalc.com/)*
+
+- **APD paint coverage calculator**
+  Free browser-based paint quantity estimator for renovation and maintenance projects, using measured surface area, excluded openings, coats, product coverage in square metres per litre and a waste allowance to calculate litres. The tool runs locally in the browser with documented assumptions.
+  *Website: [advanced-painting-and-decorating-ptyltd.github.io](https://advanced-painting-and-decorating-ptyltd.github.io/paint-coverage-calculator/calculator.html) · GitHub: [Advanced-Painting-And-Decorating-PtyLtd/paint-coverage-calculator](https://github.com/Advanced-Painting-And-Decorating-PtyLtd/paint-coverage-calculator)*
+
+- **Strukt**
+  Compares amounts awarded for 22 types of public works in France since 2024. The French-language site provides sample sizes, median amounts and quartiles excluding VAT, with CSV downloads.
+  *Website: [struktpro.fr](https://struktpro.fr/prix-travaux-publics)*
+
+- **InvoiceVan**
+  Residential contractors can turn a site message into a line-item estimate using their own rates, then carry the work through to a PDF invoice and payment receipt.
+  *Website: [invoicevan.com](https://invoicevan.com)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**
@@ -1858,6 +1901,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Construction Safety Dataset (Roboflow 100)**
   Real-world construction site object detection dataset for PPE and site safety vision models, formatted for YOLO training and evaluation. Licensed CC BY 4.0.
   *Website: [huggingface.co](https://huggingface.co/datasets/LibreYOLO/construction-safety-gsnvb)*
+
+- **Horrd 3D Model Dataset**
+  Architectural visualisers can filter GLB models of furniture, lighting and building entrances by dimensions in millimetres, triangle count and file size. The CSV and JSON tables and the models are licensed CC0 1.0.
+  *Website: [horrd.com](https://horrd.com/models/data/)*
 
 ## FAQ
 

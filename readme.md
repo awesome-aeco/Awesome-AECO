@@ -1720,8 +1720,9 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *Website: [ultratechai.github.io](https://ultratechai.github.io/steel-weight-calculator/) · GitHub: [ultratechai/steel-weight-calculator](https://github.com/ultratechai/steel-weight-calculator)*
 
 - **APD paint coverage calculator**
-  Free browser-based paint quantity estimator for renovation and maintenance projects, using measured surface area, excluded openings, coats, product coverage in square metres per litre and a waste allowance to calculate litres. The tool runs locally in the browser with documented assumptions; this is a self-submission by the APD publisher.
+  Free browser-based paint quantity estimator for renovation and maintenance projects, using measured surface area, excluded openings, coats, product coverage in square metres per litre and a waste allowance to calculate litres. The tool runs locally in the browser with documented assumptions.
   *Website: [advanced-painting-and-decorating-ptyltd.github.io](https://advanced-painting-and-decorating-ptyltd.github.io/paint-coverage-calculator/calculator.html) · GitHub: [Advanced-Painting-And-Decorating-PtyLtd/paint-coverage-calculator](https://github.com/Advanced-Painting-And-Decorating-PtyLtd/paint-coverage-calculator)*
+
 - **Strukt**
   Compares amounts awarded for 22 types of public works in France since 2024. The French-language site provides sample sizes, median amounts and quartiles excluding VAT, with CSV downloads.
   *Website: [struktpro.fr](https://struktpro.fr/prix-travaux-publics)*

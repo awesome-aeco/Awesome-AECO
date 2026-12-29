@@ -1752,7 +1752,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *Website: [homecostcalcpro.com](https://homecostcalcpro.com)*
 
 - **Concrete Quantity**
-  57 free concrete calculators for quantity takeoff and materials estimation for slabs, footings, walls, columns and stairs, with formulas, worked examples and imperial and metric units; no signup.
+  77 free concrete calculators for quantity takeoff and materials estimation for slabs, footings, walls, columns and stairs, with formulas, worked examples and imperial and metric units; no signup.
   *Website: [concretequantity.com](https://concretequantity.com)*
 
 ## Open-Source ERP & Business Operations

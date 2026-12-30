@@ -487,6 +487,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   This offline Python CLI checks ASCII DXF drawings for open contours and duplicate cuts before laser cutting, CNC routing or waterjet cutting.
   *GitHub: [1Elona/dxf-preflight](https://github.com/1Elona/dxf-preflight)*
 
+- **Caddis**
+  Free (closed-source) viewer and editor for DWG and DXF drawings in the browser and on iPhone, iPad and Android, with measurement, markup and PDF export. Also opens IFC, STEP and STL models, and reads files on the device without uploading them.
+  *Website: [getcaddis.com](https://www.getcaddis.com/)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

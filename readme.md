@@ -1787,6 +1787,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   77 free concrete calculators for quantity takeoff and materials estimation for slabs, footings, walls, columns and stairs, with formulas, worked examples and imperial and metric units; no signup.
   *Website: [concretequantity.com](https://concretequantity.com)*
 
+- **Bath Budget Lab**
+  Calculates shower wall and floor tile quantities from dimensions, openings, waste allowance and carton coverage. Compares measured area with the area billed in two installation quotes.
+  *Website: [bathbudgetlab.com](https://bathbudgetlab.com/cost-to-tile-a-shower/)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**

@@ -277,6 +277,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source CAD-BIM editor for Windows, macOS and Linux that reads and writes IFC. AI agents can connect to it over MCP.
   *Website: [openconstructiondesign.com](https://openconstructiondesign.com/) · GitHub: [datadrivenconstruction/OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign)*
 
+- **Muestro**
+  Open-source viewer for IFC, gbXML, CityGML, DWG, DXF and many other files, in the browser or as an app for macOS, Windows and Linux. Files are read on the device and not uploaded.
+  *Website: [nuance-dev.github.io/muestro](https://nuance-dev.github.io/muestro/) · GitHub: [nuance-dev/muestro](https://github.com/nuance-dev/muestro)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**

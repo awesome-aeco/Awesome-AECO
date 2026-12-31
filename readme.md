@@ -1799,6 +1799,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser calculator for estimators comparing material quotes by unit price and whole boxes before freight. For 1,500 flooring screws starting with no stock, switching from $25 per 500 to $19 per 400 cuts the unit price by 5% but raises the bill from $75 to $76, leaving 100 screws over.
   *Website: [order-split.prodbysilky.chatgpt.site](https://order-split.prodbysilky.chatgpt.site/price-check/)*
 
+- **PayAppCheck**
+  Makes and checks AIA-style G702/G703 construction pay applications in the browser: subcontractors can fill out and download PDF or Excel forms without an account, while general contractors and owners can upload a PDF, scan, or Excel file to recalculate every line and flag discrepancies. Free to make, download, and send, with paid extras; not affiliated with the AIA.
+  *Website: [payappcheck.com](https://payappcheck.com/)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**

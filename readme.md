@@ -487,6 +487,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   This offline Python CLI checks ASCII DXF drawings for open contours and duplicate cuts before laser cutting, CNC routing or waterjet cutting.
   *GitHub: [1Elona/dxf-preflight](https://github.com/1Elona/dxf-preflight)*
 
+- **Caddis**
+  Free (closed-source) viewer and editor for DWG and DXF drawings in the browser and on iPhone, iPad and Android, with measurement, markup and PDF export. Also opens IFC, STEP and STL models, and reads files on the device without uploading them.
+  *Website: [getcaddis.com](https://www.getcaddis.com/)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
@@ -1790,6 +1794,9 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Order Split Supplier Price Check**
   Free browser calculator for estimators comparing material quotes by unit price and whole boxes before freight. For 1,500 flooring screws starting with no stock, switching from $25 per 500 to $19 per 400 cuts the unit price by 5% but raises the bill from $75 to $76, leaving 100 screws over.
   *Website: [order-split.prodbysilky.chatgpt.site](https://order-split.prodbysilky.chatgpt.site/price-check/)*
+- **Bath Budget Lab**
+  Calculates shower wall and floor tile quantities from dimensions, openings, waste allowance and carton coverage. Compares measured area with the area billed in two installation quotes.
+  *Website: [bathbudgetlab.com](https://bathbudgetlab.com/cost-to-tile-a-shower/)*
 
 ## Open-Source ERP & Business Operations
 

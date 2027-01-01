@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W53",
- "generated_at": "2027-01-01T19:08:09Z",
+ "generated_at": "2027-01-01T19:13:32Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -357,6 +357,12 @@
    "stars": 60,
    "archived": false
   },
+  "bim-qa-evaluation-framework-ec3-2026": {
+   "name": "BIM-QA Evaluation Framework (EC3 2026)",
+   "category": "Sample Models & Datasets",
+   "stars": 0,
+   "archived": false
+  },
   "bim2sim": {
    "name": "bim2sim",
    "category": "Simulation & Analysis",
@@ -462,7 +468,7 @@
   "blendergis": {
    "name": "BlenderGIS",
    "category": "GIS & Mapping",
-   "stars": 10060,
+   "stars": 10061,
    "archived": false
   },
   "blendluxcore": {
@@ -655,6 +661,12 @@
    "name": "CloudCompare",
    "category": "GIS & Mapping",
    "stars": 4966,
+   "archived": false
+  },
+  "cobbie": {
+   "name": "Cobbie",
+   "category": "AI & Automation for AECO",
+   "stars": 6,
    "archived": false
   },
   "code-aster": {
@@ -2028,7 +2040,7 @@
   "openproject": {
    "name": "OpenProject",
    "category": "Project Management & Scheduling",
-   "stars": 18704,
+   "stars": 18705,
    "archived": false
   },
   "openquake-engine": {
@@ -2178,7 +2190,7 @@
   "plane": {
    "name": "Plane",
    "category": "Project Management & Scheduling",
-   "stars": 64907,
+   "stars": 64908,
    "archived": false
   },
   "planispan": {
@@ -2347,6 +2359,12 @@
    "name": "qto",
    "category": "Cost Estimation & Quantity Takeoff",
    "stars": 2,
+   "archived": false
+  },
+  "querying-bim-models-with-llm-agents-ecppm-2026": {
+   "name": "Querying BIM Models with LLM Agents (ECPPM 2026)",
+   "category": "AI & Automation for AECO",
+   "stars": 0,
    "archived": false
   },
   "radiance": {

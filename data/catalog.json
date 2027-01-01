@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
   "tool_schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
-  "generated_at": "2027-01-01T19:08:09Z",
+  "generated_at": "2027-01-01T19:13:32Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 506,
+    "total_entries": 509,
     "categories": 18,
-    "github_repos": 394,
-    "enriched_repos": 394,
+    "github_repos": 397,
+    "enriched_repos": 397,
     "archived_repos": 0,
     "profiled_entries": 9,
     "fetch_errors": 0
@@ -869,7 +869,7 @@
           "webgpu"
         ],
         "archived": false,
-        "pushed_at": "2027-01-01T19:07:34Z",
+        "pushed_at": "2027-01-01T19:10:02Z",
         "default_branch": "main",
         "homepage": "https://ifclite.dev",
         "license_url": "https://github.com/LTplus-AG/ifc-lite/blob/main/LICENSE",
@@ -2423,7 +2423,7 @@
         "full_name": "permitzip/mutinybim",
         "stars": 257,
         "forks": 85,
-        "open_issues": 159,
+        "open_issues": 157,
         "language": "TypeScript",
         "license": "Apache-2.0",
         "topics": [
@@ -2437,7 +2437,7 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2027-01-01T19:06:34Z",
+        "pushed_at": "2027-01-01T19:10:47Z",
         "default_branch": "main",
         "homepage": "https://mutinybim.com",
         "license_url": "https://github.com/permitzip/mutinybim/blob/main/LICENSE",
@@ -2514,7 +2514,7 @@
         "full_name": "amdghedy/openBIMstudio",
         "stars": 16,
         "forks": 4,
-        "open_issues": 61,
+        "open_issues": 62,
         "language": "JavaScript",
         "license": "MIT",
         "topics": [
@@ -2540,7 +2540,7 @@
           "webgl"
         ],
         "archived": false,
-        "pushed_at": "2027-01-01T19:05:57Z",
+        "pushed_at": "2027-01-01T19:09:45Z",
         "default_branch": "main",
         "homepage": "https://openbimstudio.amdghedy.workers.dev/",
         "license_url": "https://github.com/amdghedy/openBIMstudio/blob/main/LICENSE",
@@ -2852,8 +2852,8 @@
         "homepage": null,
         "license_url": "https://github.com/tumcms/Open-Infra-Platform/blob/development/LICENSE",
         "error": null,
-        "stars_prev": null,
-        "stars_delta": null
+        "stars_prev": 61,
+        "stars_delta": 0
       },
       "license": null,
       "license_spdx": null,
@@ -2861,7 +2861,7 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bim-examiner",
@@ -2889,8 +2889,8 @@
         "homepage": null,
         "license_url": "https://github.com/tumcms/BIM-Examiner/blob/main/LICENSE",
         "error": null,
-        "stars_prev": null,
-        "stars_delta": null
+        "stars_prev": 4,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -2898,7 +2898,7 @@
       "license_note": null,
       "license_source": "github",
       "profile": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "freecad",
@@ -2947,8 +2947,8 @@
         "homepage": "https://www.freecad.org",
         "license_url": "https://github.com/FreeCAD/FreeCAD/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 37237,
-        "stars_delta": 1
+        "stars_prev": 37238,
+        "stars_delta": 0
       },
       "license": "LGPL-2.1",
       "license_spdx": "LGPL-2.1",
@@ -3536,7 +3536,7 @@
         "full_name": "HakanSeven12/OpenCADStudio",
         "stars": 4881,
         "forks": 651,
-        "open_issues": 31,
+        "open_issues": 32,
         "language": "Rust",
         "license": "GPL-3.0",
         "topics": [
@@ -4316,7 +4316,7 @@
           "skp"
         ],
         "archived": false,
-        "pushed_at": "2027-01-01T19:07:42Z",
+        "pushed_at": "2027-01-01T19:08:30Z",
         "default_branch": "main",
         "homepage": "https://gyutae-kim.github.io/opencad-skp/",
         "license_url": "https://github.com/GyuTae-Kim/opencad-skp/blob/main/LICENSE",
@@ -8814,8 +8814,8 @@
         "homepage": null,
         "license_url": "https://github.com/tumcms/MomenTUM/blob/master/Licence.txt",
         "error": null,
-        "stars_prev": null,
-        "stars_delta": null
+        "stars_prev": 40,
+        "stars_delta": 0
       },
       "license": null,
       "license_spdx": null,
@@ -8823,7 +8823,7 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "calc",
@@ -9913,7 +9913,7 @@
         "full_name": "build123d/build123d",
         "stars": 4422,
         "forks": 431,
-        "open_issues": 193,
+        "open_issues": 191,
         "language": "Python",
         "license": "Apache-2.0",
         "topics": [
@@ -9927,7 +9927,7 @@
           "python"
         ],
         "archived": false,
-        "pushed_at": "2027-01-01T19:00:47Z",
+        "pushed_at": "2027-01-01T19:10:46Z",
         "default_branch": "main",
         "homepage": null,
         "license_url": "https://github.com/build123d/build123d/blob/main/LICENSE",
@@ -10153,8 +10153,8 @@
         "homepage": null,
         "license_url": "https://github.com/tumcms/IfcInfraToolKit/blob/main/LICENSE",
         "error": null,
-        "stars_prev": null,
-        "stars_delta": null
+        "stars_prev": 7,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -10162,7 +10162,7 @@
       "license_note": null,
       "license_source": "github",
       "profile": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "home-assistant",
@@ -10197,8 +10197,8 @@
         "homepage": "https://www.home-assistant.io",
         "license_url": "https://github.com/home-assistant/core/blob/dev/LICENSE.md",
         "error": null,
-        "stars_prev": 93512,
-        "stars_delta": 1
+        "stars_prev": 93513,
+        "stars_delta": 0
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -10576,7 +10576,7 @@
         "full_name": "open62541/open62541",
         "stars": 3316,
         "forks": 1507,
-        "open_issues": 561,
+        "open_issues": 562,
         "language": "C",
         "license": "MPL-2.0",
         "topics": [
@@ -13794,6 +13794,82 @@
       "is_new": false
     },
     {
+      "id": "cobbie",
+      "name": "Cobbie",
+      "category": "AI & Automation for AECO",
+      "description": "Multi-agent LLM system for code-based BIM information extraction from IFC models, featuring dynamic Python tool creation, MLflow-tracked evaluation and companion code for the IFC-Bench benchmark. Licensed CC BY 4.0.",
+      "website": null,
+      "github_url": "https://github.com/sylvainHellin/cobbie",
+      "github_repo": "sylvainHellin/cobbie",
+      "github_subpath": null,
+      "tags": [
+        "IFC",
+        "AI/LLM"
+      ],
+      "github": {
+        "full_name": "sylvainHellin/cobbie",
+        "stars": 6,
+        "forks": 1,
+        "open_issues": 1,
+        "language": "Python",
+        "license": null,
+        "topics": [],
+        "archived": false,
+        "pushed_at": "2026-10-21T06:10:32Z",
+        "default_branch": "main",
+        "homepage": null,
+        "license_url": "https://github.com/sylvainHellin/cobbie/blob/main/LICENSE",
+        "error": null,
+        "stars_prev": null,
+        "stars_delta": null
+      },
+      "license": null,
+      "license_spdx": null,
+      "license_url": "https://github.com/sylvainHellin/cobbie/blob/main/LICENSE",
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": true
+    },
+    {
+      "id": "querying-bim-models-with-llm-agents-ecppm-2026",
+      "name": "Querying BIM Models with LLM Agents (ECPPM 2026)",
+      "category": "AI & Automation for AECO",
+      "description": "Companion code for the ECPPM 2026 paper comparing how LLM agents extract information across four IFC data representations using a shared agent harness, BAML LLM-as-judge evaluation and statistical tests. Licensed MIT.",
+      "website": null,
+      "github_url": "https://github.com/sylvainHellin/ecppm-2026-du-hellin-fuchs-borrmann",
+      "github_repo": "sylvainHellin/ecppm-2026-du-hellin-fuchs-borrmann",
+      "github_subpath": null,
+      "tags": [
+        "IFC",
+        "AI/LLM"
+      ],
+      "github": {
+        "full_name": "sylvainHellin/ecppm-2026-du-hellin-fuchs-borrmann",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "MIT",
+        "topics": [],
+        "archived": false,
+        "pushed_at": "2026-09-29T15:31:46Z",
+        "default_branch": "main",
+        "homepage": null,
+        "license_url": "https://github.com/sylvainHellin/ecppm-2026-du-hellin-fuchs-borrmann/blob/main/LICENSE",
+        "error": null,
+        "stars_prev": null,
+        "stars_delta": null
+      },
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_url": "https://github.com/sylvainHellin/ecppm-2026-du-hellin-fuchs-borrmann/blob/main/LICENSE",
+      "license_note": null,
+      "license_source": "github",
+      "profile": null,
+      "is_new": true
+    },
+    {
       "id": "itwin-js",
       "name": "iTwin.js",
       "category": "Digital Twins",
@@ -14089,7 +14165,7 @@
       ],
       "github": {
         "full_name": "domlysz/BlenderGIS",
-        "stars": 10060,
+        "stars": 10061,
         "forks": 1582,
         "open_issues": 324,
         "language": "Python",
@@ -14122,7 +14198,7 @@
         "license_url": "https://github.com/domlysz/BlenderGIS/blob/master/LICENSE",
         "error": null,
         "stars_prev": 10060,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -15490,7 +15566,7 @@
       ],
       "github": {
         "full_name": "opf/openproject",
-        "stars": 18704,
+        "stars": 18705,
         "forks": 4039,
         "open_issues": 400,
         "language": "Ruby",
@@ -15524,7 +15600,7 @@
         "license_url": "https://github.com/opf/openproject/blob/dev/LICENSE",
         "error": null,
         "stars_prev": 18704,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -17131,8 +17207,8 @@
       ],
       "github": {
         "full_name": "makeplane/plane",
-        "stars": 64907,
-        "forks": 6871,
+        "stars": 64908,
+        "forks": 6872,
         "open_issues": 1427,
         "language": "TypeScript",
         "license": "AGPL-3.0",
@@ -17165,7 +17241,7 @@
         "license_url": "https://github.com/makeplane/plane/blob/preview/LICENSE.txt",
         "error": null,
         "stars_prev": 64907,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "AGPL-3.0",
       "license_spdx": "AGPL-3.0",
@@ -21215,6 +21291,43 @@
       "license_source": "github",
       "profile": null,
       "is_new": false
+    },
+    {
+      "id": "bim-qa-evaluation-framework-ec3-2026",
+      "name": "BIM-QA Evaluation Framework (EC3 2026)",
+      "category": "Sample Models & Datasets",
+      "description": "Supplementary materials and evaluation dataset for the EC3 2026 paper *Enabling Cross-Study Comparison: A Framework for Automated BIM-QA Evaluation*, containing BAML LLM-judge prompts, blind human and LLM ratings, and inter-criteria correlation matrices. Licensed MIT.",
+      "website": null,
+      "github_url": "https://github.com/sylvainHellin/ec3-2026-hellin-fuchs-nousias-borrmann",
+      "github_repo": "sylvainHellin/ec3-2026-hellin-fuchs-nousias-borrmann",
+      "github_subpath": null,
+      "tags": [
+        "AI/LLM"
+      ],
+      "github": {
+        "full_name": "sylvainHellin/ec3-2026-hellin-fuchs-nousias-borrmann",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "MIT",
+        "topics": [],
+        "archived": false,
+        "pushed_at": "2026-05-05T07:17:41Z",
+        "default_branch": "main",
+        "homepage": null,
+        "license_url": "https://github.com/sylvainHellin/ec3-2026-hellin-fuchs-nousias-borrmann/blob/main/LICENSE",
+        "error": null,
+        "stars_prev": null,
+        "stars_delta": null
+      },
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_url": "https://github.com/sylvainHellin/ec3-2026-hellin-fuchs-nousias-borrmann/blob/main/LICENSE",
+      "license_note": null,
+      "license_source": "github",
+      "profile": null,
+      "is_new": true
     }
   ]
 }

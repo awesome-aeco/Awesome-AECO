@@ -1283,6 +1283,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Production-ready Python 3.12+ GitHub template repository with pinned `uv.lock`, Astral multi-stage non-root Docker build, and optional extras for openBIM (`IfcOpenShell`), Primavera P6 (`PyP6Xer`), and MCP servers.
   *GitHub: [awesome-aeco/awesome-aeco-template](https://github.com/awesome-aeco/awesome-aeco-template)*
 
+- **Cobbie**
+  Multi-agent LLM system for code-based BIM information extraction from IFC models, featuring dynamic Python tool creation, MLflow-tracked evaluation and companion code for the IFC-Bench benchmark. Licensed CC BY 4.0.
+  *GitHub: [sylvainHellin/cobbie](https://github.com/sylvainHellin/cobbie)*
+
+- **Querying BIM Models with LLM Agents (ECPPM 2026)**
+  Companion code for the ECPPM 2026 paper comparing how LLM agents extract information across four IFC data representations using a shared agent harness, BAML LLM-as-judge evaluation and statistical tests. Licensed MIT.
+  *GitHub: [sylvainHellin/ecppm-2026-du-hellin-fuchs-borrmann](https://github.com/sylvainHellin/ecppm-2026-du-hellin-fuchs-borrmann)*
+
 ## Digital Twins
 
 - **iTwin.js**
@@ -2102,6 +2110,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **DrafterBench**
   Benchmark of 1,920 natural-language instructions for revising civil engineering drawings, paired with reference code and evaluation scripts. Licensed MIT.
   *GitHub: [Eason-Li-AIS/DrafterBench](https://github.com/Eason-Li-AIS/DrafterBench)*
+
+- **BIM-QA Evaluation Framework (EC3 2026)**
+  Supplementary materials and evaluation dataset for the EC3 2026 paper *Enabling Cross-Study Comparison: A Framework for Automated BIM-QA Evaluation*, containing BAML LLM-judge prompts, blind human and LLM ratings, and inter-criteria correlation matrices. Licensed MIT.
+  *GitHub: [sylvainHellin/ec3-2026-hellin-fuchs-nousias-borrmann](https://github.com/sylvainHellin/ec3-2026-hellin-fuchs-nousias-borrmann)*
 
 ## FAQ
 

@@ -1839,6 +1839,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser estimator for drywall quantity takeoff: from room dimensions, wall height and door/window openings it calculates sheets by size, joint compound, tape, screws, corner bead, primer, paint, framing, board weight and total cost, with waste, finish level, labor and tax inputs.
   *Website: [drywallcalculator.site](https://drywallcalculator.site)*
 
+- **BidTrellis field kit**
+  Free Excel workbook and fillable PDF checklist for comparing two revisions of a subcontractor quote. Estimators can record scope exclusions, price missing work and distinguish unpriced items from zero allowances before handoff.
+  *Website: [bidtrellis.skippingpenny32.chatgpt.site](https://bidtrellis.skippingpenny32.chatgpt.site/) · GitHub: [Amazon-Dev12345/bidtrellis-field-kit](https://github.com/Amazon-Dev12345/bidtrellis-field-kit)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**

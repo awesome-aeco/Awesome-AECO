@@ -495,6 +495,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free (closed-source) viewer and editor for DWG and DXF drawings in the browser and on iPhone, iPad and Android, with measurement, markup and PDF export. Also opens IFC, STEP and STL models, and reads files on the device without uploading them.
   *Website: [getcaddis.com](https://www.getcaddis.com/)*
 
+- **BenchUp**
+  BenchUp is a free, open-source 3D modeling app for woodworking and furniture design. Plan a shelf, table, cabinet, or workbench with exact measurements, wood joinery, and grain orientation before you build. Use it on Windows, macOS, Linux, or right in your desktop browser.
+  *Website: [benchup.io](https://benchup.io) · GitHub: [zerobuck3d/benchup](https://github.com/zerobuck3d/benchup)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

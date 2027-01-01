@@ -281,6 +281,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source viewer for IFC, gbXML, CityGML, DWG, DXF and many other files, in the browser or as an app for macOS, Windows and Linux. Files are read on the device and not uploaded.
   *Website: [nuance-dev.github.io](https://nuance-dev.github.io/muestro/) · GitHub: [nuance-dev/muestro](https://github.com/nuance-dev/muestro)*
 
+- **TUM Open Infra Platform**
+  Open-source C++ package for viewing and checking IFC data in civil engineering and infrastructure, complete with its own EXPRESS parser and C++ class generator.
+  *GitHub: [tumcms/Open-Infra-Platform](https://github.com/tumcms/Open-Infra-Platform)*
+
+- **BIM Examiner**
+  Web application for importing, viewing and evaluating IFC models in teaching and research workflows, built with FastAPI, React/Vite and PostgreSQL.
+  *GitHub: [tumcms/BIM-Examiner](https://github.com/tumcms/BIM-Examiner)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
@@ -807,6 +815,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Python library and MCP server covering French building regulations: décret tertiaire, décret BACS, CEE déstratification (BAT-TH-142), DPE location and regulatory deadlines (MIT). Useful for French compliance energy workflows and for AI agents that need to run these calculations.
   *GitHub: [joseph262626/energie-batiment-fr](https://github.com/joseph262626/energie-batiment-fr)*
 
+- **MomenTUM**
+  Java framework for agent-based pedestrian simulation in buildings and urban spaces, developed at TU Munich's Chair of Computational Modeling and Simulation.
+  *GitHub: [tumcms/MomenTUM](https://github.com/tumcms/MomenTUM)*
+
 ## Energy & Sustainability
 
 - **Calc**
@@ -922,6 +934,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **VA3dCAD Furniture**
   Generates parametric wardrobes in a browser or Node.js and exports IFC4 files. A movable shelf lets users compare face contact with solid overlap and test how a BIM viewer imports the resulting geometry.
   *Website: [alex2823612312.github.io](https://alex2823612312.github.io/va3dcad-furniture/) · GitHub: [ALEX2823612312/va3dcad-furniture](https://github.com/ALEX2823612312/va3dcad-furniture)*
+
+- **IfcInfraToolKit**
+  Prototype Dynamo node libraries for interactively creating and modifying IFC4x3 infrastructure models.
+  *GitHub: [tumcms/IfcInfraToolKit](https://github.com/tumcms/IfcInfraToolKit)*
 
 ## IoT & Smart Buildings
 

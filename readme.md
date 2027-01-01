@@ -279,7 +279,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 
 - **Muestro**
   Open-source viewer for IFC, gbXML, CityGML, DWG, DXF and many other files, in the browser or as an app for macOS, Windows and Linux. Files are read on the device and not uploaded.
-  *Website: [nuance-dev.github.io/muestro](https://nuance-dev.github.io/muestro/) · GitHub: [nuance-dev/muestro](https://github.com/nuance-dev/muestro)*
+  *Website: [nuance-dev.github.io](https://nuance-dev.github.io/muestro/) · GitHub: [nuance-dev/muestro](https://github.com/nuance-dev/muestro)*
 
 ## CAD (Computer-Aided Design)
 

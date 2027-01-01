@@ -915,6 +915,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   This browser tool draws a grid of recessed lights from room dimensions and a chosen number of rows and columns, helping designers compare wall offsets, fixture spacing and individual light coordinates on a ceiling plan.
   *Website: [airsurferhome.com](https://airsurferhome.com/blogs/news/recessed-lighting-layout-calculator)*
 
+- **VA3dCAD Furniture**
+  Generates parametric wardrobes in a browser or Node.js and exports IFC4 files. A movable shelf lets users compare face contact with solid overlap and test how a BIM viewer imports the resulting geometry.
+  *Website: [alex2823612312.github.io](https://alex2823612312.github.io/va3dcad-furniture/) · GitHub: [ALEX2823612312/va3dcad-furniture](https://github.com/ALEX2823612312/va3dcad-furniture)*
+
 ## IoT & Smart Buildings
 
 - **Home Assistant**

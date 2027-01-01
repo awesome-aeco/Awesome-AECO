@@ -1815,6 +1815,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser estimator for drywall quantity takeoff: from room dimensions, wall height and door/window openings it calculates sheets by size, joint compound, tape, screws, corner bead, primer, paint, framing, board weight and total cost, with waste, finish level, labor and tax inputs.
   *Website: [drywallcalculator.site](https://drywallcalculator.site)*
 
+- **Pool Volume Calculator**
+  Disclosure: I am Sarim, the owner. Free browser calculator for swimming-pool water quantity in US gallons, litres, Imperial gallons and m3, by pool shape and shallow/deep water depth, useful for pool construction, filling and chemical quantity estimates.
+  *Website: [poolvolumecalculator.site](https://poolvolumecalculator.site/)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**

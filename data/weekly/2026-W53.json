@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W53",
- "generated_at": "2027-01-01T19:05:18Z",
+ "generated_at": "2027-01-01T19:08:09Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -337,6 +337,12 @@
    "name": "BIM-Edit",
    "category": "Sample Models & Datasets",
    "stars": null,
+   "archived": false
+  },
+  "bim-examiner": {
+   "name": "BIM Examiner",
+   "category": "BIM (Building Information Modeling)",
+   "stars": 4,
    "archived": false
   },
   "bim-guard": {
@@ -1152,7 +1158,7 @@
   "freecad": {
    "name": "FreeCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 37237,
+   "stars": 37238,
    "archived": false
   },
   "freecad-ai": {
@@ -1320,7 +1326,7 @@
   "home-assistant": {
    "name": "Home Assistant",
    "category": "IoT & Smart Buildings",
-   "stars": 93512,
+   "stars": 93513,
    "archived": false
   },
   "homecostcalcpro": {
@@ -1501,6 +1507,12 @@
    "name": "IfcEditBench",
    "category": "Sample Models & Datasets",
    "stars": null,
+   "archived": false
+  },
+  "ifcinfratoolkit": {
+   "name": "IfcInfraToolKit",
+   "category": "Parametric & Computational Design",
+   "stars": 7,
    "archived": false
   },
   "ifclca": {
@@ -1795,6 +1807,12 @@
    "name": "Modified Swiss Dwellings (MSD)",
    "category": "Sample Models & Datasets",
    "stars": null,
+   "archived": false
+  },
+  "momentum": {
+   "name": "MomenTUM",
+   "category": "Simulation & Analysis",
+   "stars": 40,
    "archived": false
   },
   "moremoretools-carpentry-framing-calculators": {
@@ -2839,6 +2857,12 @@
    "name": "TU Wien Escape Route IFC Test Models",
    "category": "Sample Models & Datasets",
    "stars": null,
+   "archived": false
+  },
+  "tum-open-infra-platform": {
+   "name": "TUM Open Infra Platform",
+   "category": "BIM (Building Information Modeling)",
+   "stars": 61,
    "archived": false
   },
   "union-mcp-bim-server": {

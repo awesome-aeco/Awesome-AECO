@@ -1804,7 +1804,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *Website: [payappcheck.com](https://payappcheck.com/)*
 
 - **Drywall Calculator**
-  Free browser estimator for drywall quantity takeoff: from room dimensions, wall height and door/window openings it calculates sheets by size, joint compound, tape, screws, corner bead, primer, paint, framing, board weight and total cost, with waste, finish level, labor and tax inputs. Disclosure: I built and run this tool (owner: Sarim); it is a free website resource, not an open-source project, so please list it only if website-only resources fit the criteria.
+  Free browser estimator for drywall quantity takeoff: from room dimensions, wall height and door/window openings it calculates sheets by size, joint compound, tape, screws, corner bead, primer, paint, framing, board weight and total cost, with waste, finish level, labor and tax inputs.
   *Website: [drywallcalculator.site](https://drywallcalculator.site)*
 
 ## Open-Source ERP & Business Operations

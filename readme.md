@@ -2119,12 +2119,13 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Supplementary materials and evaluation dataset for the EC3 2026 paper *Enabling Cross-Study Comparison: A Framework for Automated BIM-QA Evaluation*, containing BAML LLM-judge prompts, blind human and LLM ratings, and inter-criteria correlation matrices. Licensed MIT.
   *GitHub: [sylvainHellin/ec3-2026-hellin-fuchs-nousias-borrmann](https://github.com/sylvainHellin/ec3-2026-hellin-fuchs-nousias-borrmann)*
 
-- **Squaremetry Floor Area Norm Benchmark**
-  Open-source benchmark dataset of 7 residential floor plans with deterministic expected floor areas across 9 international measurement standards (NEN 2580, Dutch Meetinstructie, WoFlV, DIN 277, Loi Carrez, Loi Boutin, ANSI Z765, RICS IPMS 3B, BOMA). Licensed MIT.
-  *GitHub: [Squaremetry/floor-area-norm-benchmark](https://github.com/Squaremetry/floor-area-norm-benchmark)*
 - **CSI MEP Submittal Reference CSV**
   Open reference CSV mapping Division 21, 22, 23, and 26 MEP submittal deliverables alongside a 22-column submittal register template and standard-library Python validator. Licensed CC BY 4.0.
   *Website: [submittalprep.com](https://submittalprep.com/guides/csi-divisions-mep-submittals) · GitHub: [submittalprep-open/csi-mep-submittal-reference-csv](https://github.com/submittalprep-open/csi-mep-submittal-reference-csv)*
+
+- **Squaremetry Floor Area Norm Benchmark**
+  Open-source benchmark dataset of 3 residential floor plans with deterministic expected floor areas across 6 national measurement standards (ANSI Z765, RICS GIA, NEN 2580 / BBMI Meetinstructie, WoFlV, Loi Carrez, and Loi Boutin). Licensed CC BY 4.0.
+  *GitHub: [Squaremetry/floor-area-norm-benchmark](https://github.com/Squaremetry/floor-area-norm-benchmark)*
 
 ## FAQ
 

@@ -1,8 +1,11 @@
 name: PR merged badge and content drafts
 
 on:
-  pull_request_target:
-    types: [closed]
+  push:
+    branches:
+      - main
+    paths:
+      - "readme.md"
 
 permissions:
   contents: read
@@ -10,13 +13,11 @@ permissions:
 
 jobs:
   on-merge:
-    if: github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout trusted main branch
+      - name: Checkout main branch
         uses: actions/checkout@v4
         with:
-          ref: main
           fetch-depth: 0
 
       - uses: actions/setup-python@v5
@@ -28,8 +29,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 scripts/pr_content_drafts.py \
-            --base "${{ github.event.pull_request.merge_commit_sha }}^1" \
-            --head "${{ github.event.pull_request.merge_commit_sha }}" \
+            --base "${{ github.event.before }}" \
+            --head "${{ github.sha }}" \
             --out-dir pr-artifacts
 
       - name: Comment Featured badge snippet on merged PR
@@ -37,15 +38,23 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh pr comment "${{ github.event.pull_request.number }}" \
-            --repo "${{ github.repository }}" \
-            --body-file pr-artifacts/badge_comment.md
+          pr_number=$(gh api \
+            -H "Accept: application/vnd.github+json" \
+            "repos/${{ github.repository }}/commits/${{ github.sha }}/pulls" \
+            --jq '[.[] | select(.merged_at != null)] | .[0].number // empty')
+          if [ -n "$pr_number" ]; then
+            gh pr comment "$pr_number" \
+              --repo "${{ github.repository }}" \
+              --body-file pr-artifacts/badge_comment.md
+          else
+            echo "No merged pull request associated with commit ${{ github.sha }}; skipping badge comment."
+          fi
 
       - name: Upload platform content drafts
         if: hashFiles('pr-artifacts/content_drafts.md') != ''
         uses: actions/upload-artifact@v4
         with:
-          name: pr-${{ github.event.pull_request.number }}-content-drafts
+          name: content-drafts-${{ github.sha }}
           path: |
             pr-artifacts/content_drafts.md
             pr-artifacts/new_entries.json

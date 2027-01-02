@@ -293,6 +293,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Rust library and command-line tool for reading, validating, editing and writing IFC data in STEP and ifcXML, keeping entities it does not recognize intact on round trip. Dual-licensed under AGPL-3.0-or-later or a commercial licence.
   *Website: [openbimrs.github.io](https://openbimrs.github.io/ifc/) · GitHub: [openbimrs/ifc](https://github.com/openbimrs/ifc)*
 
+- **Open BIM Suite**
+  Open-source desktop and browser viewer that opens IFC, Revit, SketchUp, Tekla, DWG/DXF, STEP and point cloud files, with measuring, sectioning, IFC export and export of plans and sections to DWG, DXF and PDF. Includes an MCP server that lets AI agents drive the desktop app.
+  *GitHub: [OpenAEC-Foundation/open-bim-suite](https://github.com/OpenAEC-Foundation/open-bim-suite)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**

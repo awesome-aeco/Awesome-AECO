@@ -289,6 +289,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Web application for importing, viewing and evaluating IFC models in teaching and research workflows, built with FastAPI, React/Vite and PostgreSQL.
   *GitHub: [tumcms/BIM-Examiner](https://github.com/tumcms/BIM-Examiner)*
 
+- **OpenBIM.rs IFC**
+  Rust library and command-line tool for reading, validating, editing and writing IFC data in STEP and ifcXML, keeping entities it does not recognize intact on round trip. Dual-licensed under AGPL-3.0-or-later or a commercial licence.
+  *Website: [openbimrs.github.io](https://openbimrs.github.io/ifc/) · GitHub: [openbimrs/ifc](https://github.com/openbimrs/ifc)*
+
+- **Open BIM Suite**
+  Open-source desktop and browser viewer that opens IFC, Revit, SketchUp, Tekla, DWG/DXF, STEP and point cloud files, with measuring, sectioning, IFC export and export of plans and sections to DWG, DXF and PDF. Includes an MCP server that lets AI agents drive the desktop app.
+  *GitHub: [OpenAEC-Foundation/open-bim-suite](https://github.com/OpenAEC-Foundation/open-bim-suite)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
@@ -510,6 +518,22 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **BenchUp**
   Free, open-source (MIT) 3D modeling app in Rust for woodworking, cabinetry, and furniture design on Windows, macOS, Linux, and in the browser. Supports exact dimensions, wood joinery, cut lists, material and labor estimates, SketchUp (.skp) import, and Wavefront (.obj) export.
   *Website: [benchup.io](https://benchup.io) · GitHub: [zerobuck3d/benchup](https://github.com/zerobuck3d/benchup)*
+
+- **acadrust**
+  Rust library for reading and writing DXF (ASCII and binary) and native DWG files from R12 to R2018 and later, without an installed CAD application.
+  *GitHub: [hakanaktt/acadrust](https://github.com/hakanaktt/acadrust)*
+
+- **springrep**
+  Exact boundary-representation (B-rep) geometry kernel in Rust with booleans, sweeps, fillets, exact measurement and STEP import and export, for building solid-modeling tools.
+  *Website: [springcraft-ai.github.io](https://springcraft-ai.github.io/springrep/) · GitHub: [springcraft-ai/springrep](https://github.com/springcraft-ai/springrep)*
+
+- **brep-conformance**
+  Conformance suite that runs generated test cases against B-rep geometry kernels, including Open CASCADE and several Rust kernels, and publishes accuracy and speed results. Maintained by the developers of springrep, one of the kernels tested.
+  *Website: [springcraft-ai.github.io](https://springcraft-ai.github.io/brep-conformance/) · GitHub: [springcraft-ai/brep-conformance](https://github.com/springcraft-ai/brep-conformance)*
+
+- **truck**
+  Modular CAD kernel in Rust that implements B-rep solids with NURBS geometry as a set of small crates, including meshing and WebGPU rendering.
+  *GitHub: [ricosjp/truck](https://github.com/ricosjp/truck)*
 
 ## Revit Plugins & Extensions
 
@@ -1451,6 +1475,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   TU Delft 3D Geoinformation tool for validation and automatic repair of planar partitions in 2D/3D city and cadastral models.
   *GitHub: [tudelft3d/pprepair](https://github.com/tudelft3d/pprepair)*
 
+- **Whitebox Next Gen**
+  Rust geospatial libraries and tools for terrain analysis, hydrology, LiDAR, raster and vector processing, with Python, R and QGIS front ends. Useful for site analysis, drainage and earthworks studies.
+  *Website: [whiteboxgeo.com](https://whiteboxgeo.com/) · GitHub: [jblindsay/whitebox_next_gen](https://github.com/jblindsay/whitebox_next_gen)*
+
+- **whitebox-wasm**
+  WebAssembly build of the Whitebox Next Gen libraries for reading and analyzing raster, vector and LiDAR data in the browser or Node.js, plus a WASI command-line runner for the terrain and hydrology tools.
+  *GitHub: [opengeos/whitebox-wasm](https://github.com/opengeos/whitebox-wasm)*
+
 ## Project Management & Scheduling
 
 - **OpenProject**
@@ -1928,7 +1960,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *Website: [zenodo.org](https://zenodo.org/records/19722012) · GitHub: [ZijianWang-ZW/GNI-BIM-Dataset](https://github.com/ZijianWang-ZW/GNI-BIM-Dataset)*
 
 - **IFC-Bench**
-  Benchmark of 1,027 questions over 37 IFC models for evaluating LLM-based information extraction from BIM. Licensed CC BY 4.0.
+  Benchmark of 1,026 questions over 31 IFC models, from a pool of 50, for evaluating LLM-based information extraction from BIM. Questions are licensed CC BY 4.0; each model keeps its own licence, including four under GPL-3.0.
   *Website: [huggingface.co](https://huggingface.co/datasets/ifc-bench/ifc-bench)*
 
 - **BIM-Edit**

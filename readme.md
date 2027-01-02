@@ -503,6 +503,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free (closed-source) viewer and editor for DWG and DXF drawings in the browser and on iPhone, iPad and Android, with measurement, markup and PDF export. Also opens IFC, STEP and STL models, and reads files on the device without uploading them.
   *Website: [getcaddis.com](https://www.getcaddis.com/)*
 
+- **VA3CAD**
+  Portable Windows x64 CAD editor that turns short English commands into editable furniture assemblies and mechanical parts. Its built-in parametric generators work offline and the editor exports STEP solids and STL meshes.
+  *Website: [alex2823612312.github.io](https://alex2823612312.github.io/VA3CAD/) · GitHub: [ALEX2823612312/VA3CAD](https://github.com/ALEX2823612312/VA3CAD)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

@@ -523,6 +523,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Rust library for reading and writing DXF (ASCII and binary) and native DWG files from R12 to R2018 and later, without an installed CAD application.
   *GitHub: [hakanaktt/acadrust](https://github.com/hakanaktt/acadrust)*
 
+- **springrep**
+  Exact boundary-representation (B-rep) geometry kernel in Rust with booleans, sweeps, fillets, exact measurement and STEP import and export, for building solid-modeling tools.
+  *Website: [springcraft-ai.github.io](https://springcraft-ai.github.io/springrep/) · GitHub: [springcraft-ai/springrep](https://github.com/springcraft-ai/springrep)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

@@ -1855,6 +1855,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free residential construction calculators for joist and header spans, concrete, stairs, roofing and materials. Span results name the IRC table used.
   *Website: [mybuildingcalculators.com](https://mybuildingcalculators.com/)*
 
+- **BidTrellis field kit**
+  Free Excel workbook and fillable PDF checklist for comparing two revisions of a subcontractor quote. Estimators can record scope exclusions, price missing work and distinguish unpriced items from zero allowances before handoff.
+  *Website: [bidtrellis.skippingpenny32.chatgpt.site](https://bidtrellis.skippingpenny32.chatgpt.site/) · GitHub: [Amazon-Dev12345/bidtrellis-field-kit](https://github.com/Amazon-Dev12345/bidtrellis-field-kit)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**

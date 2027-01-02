@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W53",
- "generated_at": "2027-01-02T09:57:52Z",
+ "generated_at": "2027-01-02T10:04:44Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -405,6 +405,12 @@
    "stars": 21,
    "archived": false
   },
+  "bimifc": {
+   "name": "bimifc",
+   "category": "BIM (Building Information Modeling)",
+   "stars": 26,
+   "archived": false
+  },
   "bimlyte": {
    "name": "Bimlyte",
    "category": "BIM (Building Information Modeling)",
@@ -474,7 +480,7 @@
   "blender-mcp": {
    "name": "Blender MCP",
    "category": "ArchViz & Rendering",
-   "stars": 43183,
+   "stars": 43184,
    "archived": false
   },
   "blender-skills": {
@@ -517,6 +523,12 @@
    "name": "brepjs",
    "category": "Parametric & Computational Design",
    "stars": 169,
+   "archived": false
+  },
+  "brepkit": {
+   "name": "brepkit",
+   "category": "CAD (Computer-Aided Design)",
+   "stars": 50,
    "archived": false
   },
   "brick-schema": {
@@ -835,6 +847,12 @@
    "name": "CSI MEP Submittal Reference CSV",
    "category": "Sample Models & Datasets",
    "stars": 0,
+   "archived": false
+  },
+  "curvo": {
+   "name": "curvo",
+   "category": "CAD (Computer-Aided Design)",
+   "stars": 222,
    "archived": false
   },
   "d2p-components": {
@@ -1863,6 +1881,12 @@
    "stars": 40,
    "archived": false
   },
+  "monstertruck": {
+   "name": "monstertruck",
+   "category": "CAD (Computer-Aided Design)",
+   "stars": 48,
+   "archived": false
+  },
   "moremoretools-carpentry-framing-calculators": {
    "name": "MoreMoreTools Carpentry & Framing Calculators",
    "category": "Cost Estimation & Quantity Takeoff",
@@ -2202,7 +2226,7 @@
   "pascal-editor": {
    "name": "Pascal Editor",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 27179,
+   "stars": 27180,
    "archived": false
   },
   "payappcheck": {
@@ -2244,7 +2268,7 @@
   "plane": {
    "name": "Plane",
    "category": "Project Management & Scheduling",
-   "stars": 64929,
+   "stars": 64930,
    "archived": false
   },
   "planispan": {

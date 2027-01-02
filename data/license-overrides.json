@@ -278,5 +278,37 @@
     "spdx": "MIT OR Apache-2.0",
     "url": "https://github.com/jblindsay/whitebox_next_gen/blob/main/Cargo.toml",
     "checked": "2027-01-02"
+  },
+  "springrep": {
+    "license": "MIT / Apache-2.0",
+    "spdx": "MIT OR Apache-2.0",
+    "url": "https://github.com/springcraft-ai/springrep/blob/main/Cargo.toml",
+    "checked": "2027-01-02"
+  },
+  "brep-conformance": {
+    "license": "MIT / Apache-2.0",
+    "spdx": "MIT OR Apache-2.0",
+    "url": "https://github.com/springcraft-ai/brep-conformance#overview",
+    "checked": "2027-01-02"
+  },
+  "whitebox-wasm": {
+    "license": "MIT / Apache-2.0",
+    "spdx": "MIT OR Apache-2.0",
+    "url": "https://github.com/opengeos/whitebox-wasm",
+    "checked": "2027-01-02"
+  },
+  "openbim-rs-ifc": {
+    "license": "AGPL-3.0 or commercial",
+    "spdx": "AGPL-3.0-or-later",
+    "url": "https://github.com/openbimrs/ifc/blob/main/Cargo.toml",
+    "note": "Dual-licensed under AGPL-3.0-or-later or a separate commercial licence (LicenseRef-Commercial).",
+    "checked": "2027-01-02"
+  },
+  "bimifc": {
+    "license": "MPL-2.0",
+    "spdx": "MPL-2.0",
+    "url": "https://crates.io/crates/bimifc-parser",
+    "note": "No root LICENSE file is present in the GitHub repository; published crates declare MPL-2.0 on crates.io.",
+    "checked": "2027-01-02"
   }
 }

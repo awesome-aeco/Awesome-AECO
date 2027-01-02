@@ -297,6 +297,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Desktop and browser viewer that opens IFC, Revit, SketchUp, Tekla, DWG/DXF, STEP and point cloud files, with measuring, sectioning, IFC export and export of plans and sections to DWG, DXF and PDF. Includes an MCP server that lets AI agents drive the desktop app; its own source is LGPL-3.0-or-later, while desktop builds include proprietary Revit and Inventor libraries and the browser version includes the proprietary Inventor library.
   *GitHub: [OpenAEC-Foundation/open-bim-suite](https://github.com/OpenAEC-Foundation/open-bim-suite)*
 
+- **bimifc**
+  Pure-Rust IFC4 (STEP) and IFC5 (IFCX) parser and geometry processor with lazy decoding, SIMD-accelerated scanning, a Leptos and Bevy web viewer (WebGPU/WebGL2), and a Ratatui terminal 3D viewer. Published on crates.io under MPL-2.0.
+  *Website: [bimifc.de](https://bimifc.de/) · GitHub: [holg/bimifc](https://github.com/holg/bimifc)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
@@ -534,6 +538,18 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **truck**
   Modular CAD kernel in Rust that implements B-rep solids with NURBS geometry as a set of small crates, including meshing and WebGPU rendering.
   *GitHub: [ricosjp/truck](https://github.com/ricosjp/truck)*
+
+- **monstertruck**
+  Refactored, feature-expanded fork of the truck Rust CAD kernel providing modular crates for geometry, topology, meshing, rendering, and I/O.
+  *GitHub: [virtualritz/monstertruck](https://github.com/virtualritz/monstertruck)*
+
+- **curvo**
+  NURBS curve and surface modeling library for Rust supporting interpolation, extrude, loft, sweep, revolve, closest-point queries, intersections, and arc-length division.
+  *GitHub: [mattatz/curvo](https://github.com/mattatz/curvo)*
+
+- **brepkit**
+  Exact-geometry solid modeling kernel in Rust that compiles to WebAssembly (with a 2D sketch solver crate, `brepkit-sketch`) and can back brepjs in place of Open CASCADE. Licensed under AGPL-3.0.
+  *GitHub: [andymai/brepkit](https://github.com/andymai/brepkit)*
 
 ## Revit Plugins & Extensions
 

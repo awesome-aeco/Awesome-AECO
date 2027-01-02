@@ -1475,6 +1475,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   TU Delft 3D Geoinformation tool for validation and automatic repair of planar partitions in 2D/3D city and cadastral models.
   *GitHub: [tudelft3d/pprepair](https://github.com/tudelft3d/pprepair)*
 
+- **Whitebox Next Gen**
+  Rust geospatial libraries and tools for terrain analysis, hydrology, LiDAR, raster and vector processing, with Python, R and QGIS front ends. Useful for site analysis, drainage and earthworks studies.
+  *Website: [whiteboxgeo.com](https://whiteboxgeo.com/) · GitHub: [jblindsay/whitebox_next_gen](https://github.com/jblindsay/whitebox_next_gen)*
+
 ## Project Management & Scheduling
 
 - **OpenProject**

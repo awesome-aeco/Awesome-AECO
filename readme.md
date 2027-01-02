@@ -294,7 +294,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *Website: [openbimrs.github.io](https://openbimrs.github.io/ifc/) · GitHub: [openbimrs/ifc](https://github.com/openbimrs/ifc)*
 
 - **Open BIM Suite**
-  Open-source desktop and browser viewer that opens IFC, Revit, SketchUp, Tekla, DWG/DXF, STEP and point cloud files, with measuring, sectioning, IFC export and export of plans and sections to DWG, DXF and PDF. Includes an MCP server that lets AI agents drive the desktop app.
+  Desktop and browser viewer that opens IFC, Revit, SketchUp, Tekla, DWG/DXF, STEP and point cloud files, with measuring, sectioning, IFC export and export of plans and sections to DWG, DXF and PDF. Includes an MCP server that lets AI agents drive the desktop app; its own source is LGPL-3.0-or-later, while desktop builds include proprietary Revit and Inventor libraries and the browser version includes the proprietary Inventor library.
   *GitHub: [OpenAEC-Foundation/open-bim-suite](https://github.com/OpenAEC-Foundation/open-bim-suite)*
 
 ## CAD (Computer-Aided Design)

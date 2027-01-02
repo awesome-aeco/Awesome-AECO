@@ -265,5 +265,18 @@
     "url": "https://github.com/WorkgradeAI/workgrade-benchmarks/blob/main/LICENSE-DATASET",
     "note": "CC BY 4.0 covers the 18 construction cases and MIT covers the code. The dataset notice specifies attribution to Workgrade Benchmarks and includes guidance on model training.",
     "checked": "2026-12-14"
+  },
+  "open-bim-suite": {
+    "license": "LGPL-3.0 (with proprietary libraries)",
+    "spdx": "LGPL-3.0-or-later",
+    "url": "https://github.com/OpenAEC-Foundation/open-bim-suite#license",
+    "note": "The viewer's own source is LGPL-3.0-or-later, but desktop builds bundle proprietary OpenAEC Revit (revit-dll) and Inventor (inventor-dll) libraries, and the browser version bundles the proprietary Inventor library.",
+    "checked": "2027-01-02"
+  },
+  "whitebox-next-gen": {
+    "license": "MIT / Apache-2.0",
+    "spdx": "MIT OR Apache-2.0",
+    "url": "https://github.com/jblindsay/whitebox_next_gen/blob/main/Cargo.toml",
+    "checked": "2027-01-02"
   }
 }

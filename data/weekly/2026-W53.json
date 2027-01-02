@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W53",
- "generated_at": "2027-01-02T09:49:35Z",
+ "generated_at": "2027-01-02T09:57:52Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -474,13 +474,13 @@
   "blender-mcp": {
    "name": "Blender MCP",
    "category": "ArchViz & Rendering",
-   "stars": 43182,
+   "stars": 43183,
    "archived": false
   },
   "blender-skills": {
    "name": "Blender Skills",
    "category": "ArchViz & Rendering",
-   "stars": 8907,
+   "stars": 8909,
    "archived": false
   },
   "blendergis": {
@@ -1206,7 +1206,7 @@
   "freecad": {
    "name": "FreeCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 37258,
+   "stars": 37259,
    "archived": false
   },
   "freecad-ai": {
@@ -1374,7 +1374,7 @@
   "home-assistant": {
    "name": "Home Assistant",
    "category": "IoT & Smart Buildings",
-   "stars": 93540,
+   "stars": 93541,
    "archived": false
   },
   "homecostcalcpro": {
@@ -1962,7 +1962,7 @@
   "open-cad-studio": {
    "name": "Open CAD Studio",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 4887,
+   "stars": 4888,
    "archived": false
   },
   "open-calc-studio": {

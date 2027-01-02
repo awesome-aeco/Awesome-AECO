@@ -1479,6 +1479,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Rust geospatial libraries and tools for terrain analysis, hydrology, LiDAR, raster and vector processing, with Python, R and QGIS front ends. Useful for site analysis, drainage and earthworks studies.
   *Website: [whiteboxgeo.com](https://whiteboxgeo.com/) · GitHub: [jblindsay/whitebox_next_gen](https://github.com/jblindsay/whitebox_next_gen)*
 
+- **whitebox-wasm**
+  WebAssembly build of the Whitebox Next Gen libraries for reading and analyzing raster, vector and LiDAR data in the browser or Node.js, plus a WASI command-line runner for the terrain and hydrology tools.
+  *GitHub: [opengeos/whitebox-wasm](https://github.com/opengeos/whitebox-wasm)*
+
 ## Project Management & Scheduling
 
 - **OpenProject**

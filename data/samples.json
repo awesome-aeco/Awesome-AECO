@@ -1343,7 +1343,7 @@
     {
       "id": "digitalhub-fm-arc",
       "name": "RWTH DigitalHub Architecture v2 (IFC4)",
-      "source_entry": null,
+      "source_entry": "RWTH E3D DigitalHub Models",
       "repository": "https://github.com/RWTH-E3D/DigitalHub",
       "commit": "36565d529b4dadeca625de2b793d7e16700171e9",
       "path": "Version_2/DigitalHub_FM-ARC_v2.ifc",
@@ -1368,7 +1368,7 @@
     {
       "id": "digitalhub-fm-hzg",
       "name": "RWTH DigitalHub Heating v2 (IFC4)",
-      "source_entry": null,
+      "source_entry": "RWTH E3D DigitalHub Models",
       "repository": "https://github.com/RWTH-E3D/DigitalHub",
       "commit": "36565d529b4dadeca625de2b793d7e16700171e9",
       "path": "Version_2/DigitalHub_FM-HZG_v2.ifc",
@@ -1393,7 +1393,7 @@
     {
       "id": "digitalhub-fm-lft",
       "name": "RWTH DigitalHub Ventilation v2 (IFC4)",
-      "source_entry": null,
+      "source_entry": "RWTH E3D DigitalHub Models",
       "repository": "https://github.com/RWTH-E3D/DigitalHub",
       "commit": "36565d529b4dadeca625de2b793d7e16700171e9",
       "path": "Version_2/DigitalHub_FM-LFT_v2.ifc",
@@ -1418,7 +1418,7 @@
     {
       "id": "digitalhub-fm-san",
       "name": "RWTH DigitalHub Sanitary v2 (IFC4)",
-      "source_entry": null,
+      "source_entry": "RWTH E3D DigitalHub Models",
       "repository": "https://github.com/RWTH-E3D/DigitalHub",
       "commit": "36565d529b4dadeca625de2b793d7e16700171e9",
       "path": "Version_2/DigitalHub_FM-SAN_v2.ifc",

@@ -551,6 +551,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Exact-geometry solid modeling kernel in Rust that compiles to WebAssembly (with a 2D sketch solver crate, `brepkit-sketch`) and can back brepjs in place of Open CASCADE. Licensed under AGPL-3.0.
   *GitHub: [andymai/brepkit](https://github.com/andymai/brepkit)*
 
+- **4Lines**
+  Proprietary browser CAD and light BIM for architectural plans, with a free plan: draws to scale or imports PDF, DXF, IFC and hand sketches, and produces 3D views, AI renders and PDF/DXF sheets from one editable model. Its remote MCP server lets AI agents draw, furnish, measure and check to-scale floor plans in meters or feet and inches, with no account needed to start.
+  *Website: [4lines.ai](https://4lines.ai/) · GitHub: [4lines-ai/4lines-mcp](https://github.com/4lines-ai/4lines-mcp)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

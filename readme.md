@@ -503,6 +503,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free (closed-source) viewer and editor for DWG and DXF drawings in the browser and on iPhone, iPad and Android, with measurement, markup and PDF export. Also opens IFC, STEP and STL models, and reads files on the device without uploading them.
   *Website: [getcaddis.com](https://www.getcaddis.com/)*
 
+- **VA3CAD**
+  Portable Windows x64 CAD editor that turns short English commands into editable furniture assemblies and mechanical parts. Its built-in parametric generators work offline and the editor exports STEP solids and STL meshes.
+  *Website: [alex2823612312.github.io](https://alex2823612312.github.io/VA3CAD/) · GitHub: [ALEX2823612312/VA3CAD](https://github.com/ALEX2823612312/VA3CAD)*
+
+- **BenchUp**
+  Free, open-source (MIT) 3D modeling app in Rust for woodworking, cabinetry, and furniture design on Windows, macOS, Linux, and in the browser. Supports exact dimensions, wood joinery, cut lists, material and labor estimates, SketchUp (.skp) import, and Wavefront (.obj) export.
+  *Website: [benchup.io](https://benchup.io) · GitHub: [zerobuck3d/benchup](https://github.com/zerobuck3d/benchup)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
@@ -546,7 +554,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [Nice3point/RevitTemplates](https://github.com/Nice3point/RevitTemplates)*
 
 - **Model MCP**
-  Open-source MCP server for Autodesk Revit 2022 to 2027 with 93 tools to read, check and change live models; actions are on by default, with one Undo entry per transactional model edit and a workstation read-only lock. Reviewed C# tools can be shared as `.mcptools.json` tool packs, and the add-in windows in Revit use the Model MCP Design Kit UI.
+  Open-source MCP server for Autodesk Revit 2022 to 2027 to read, check and change live models; actions are on by default, with one Undo entry per transactional model edit and a workstation read-only lock. Reviewed C# tools can be shared as `.mcptools.json` tool packs, and the add-in windows in Revit use the Model MCP Design Kit UI.
   *GitHub: [sharafutdinovdi/revit-model-mcp](https://github.com/sharafutdinovdi/revit-model-mcp)*
 
 - **RayCAD**
@@ -1558,7 +1566,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [dnoe/xerlint](https://github.com/dnoe/xerlint)*
 
 - **SAM Scheduler**
-  Free, open-source project scheduling for construction, on Windows and macOS or in the browser. Covers the critical path, resources and costs, progress and delay analysis; opens and saves XER, MSPDI XML, MPX and Excel, and includes an MCP server for AI agents.
+  Free, open-source project scheduling for construction, on Windows and macOS or in the browser. Covers the critical path, resources and costs, progress and delay analysis; opens and saves MPP, XER, MSPDI XML, MPX and Excel, and includes an MCP server for AI agents.
   *Website: [samandsain.com](https://samandsain.com/sam-schedule) · GitHub: [SamandSain/sam-scheduler](https://github.com/SamandSain/sam-scheduler)*
 
 - **Equipment Availability Calculator**
@@ -1842,6 +1850,13 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **BidTrellis field kit**
   Free Excel workbook and fillable PDF checklist for comparing two revisions of a subcontractor quote. Estimators can record scope exclusions, price missing work and distinguish unpriced items from zero allowances before handoff.
   *Website: [bidtrellis.skippingpenny32.chatgpt.site](https://bidtrellis.skippingpenny32.chatgpt.site/) · GitHub: [Amazon-Dev12345/bidtrellis-field-kit](https://github.com/Amazon-Dev12345/bidtrellis-field-kit)*
+- **Concrete Calculator**
+  Free browser calculator for concrete quantity takeoff and cost estimation for slabs, footings, walls, columns, stairs and curbs. It reports volume in cubic yards, m³, CFT and Brass with waste allowance, pre-mix bag counts, nominal M10–M25 mix materials and ready-mix vs bagged cost, with no signup.
+  *Website: [concretecalculatorr.store](https://concretecalculatorr.store/)*
+
+- **My Building Calculators**
+  Free residential construction calculators for joist and header spans, concrete, stairs, roofing and materials. Span results name the IRC table used.
+  *Website: [mybuildingcalculators.com](https://mybuildingcalculators.com/)*
 
 ## Open-Source ERP & Business Operations
 
@@ -2118,6 +2133,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **BIM-QA Evaluation Framework (EC3 2026)**
   Supplementary materials and evaluation dataset for the EC3 2026 paper *Enabling Cross-Study Comparison: A Framework for Automated BIM-QA Evaluation*, containing BAML LLM-judge prompts, blind human and LLM ratings, and inter-criteria correlation matrices. Licensed MIT.
   *GitHub: [sylvainHellin/ec3-2026-hellin-fuchs-nousias-borrmann](https://github.com/sylvainHellin/ec3-2026-hellin-fuchs-nousias-borrmann)*
+
+- **CSI MEP Submittal Reference CSV**
+  Open reference CSV mapping Division 21, 22, 23, and 26 MEP submittal deliverables alongside a 22-column submittal register template and standard-library Python validator. Licensed CC BY 4.0.
+  *Website: [submittalprep.com](https://submittalprep.com/guides/csi-divisions-mep-submittals) · GitHub: [submittalprep-open/csi-mep-submittal-reference-csv](https://github.com/submittalprep-open/csi-mep-submittal-reference-csv)*
+
+- **Squaremetry Floor Area Norm Benchmark**
+  Open-source benchmark dataset of 3 residential floor plans with deterministic expected floor areas across 6 national measurement standards (ANSI Z765, RICS GIA, NEN 2580 / BBMI Meetinstructie, WoFlV, Loi Carrez, and Loi Boutin). Licensed CC BY 4.0.
+  *GitHub: [Squaremetry/floor-area-norm-benchmark](https://github.com/Squaremetry/floor-area-norm-benchmark)*
 
 ## FAQ
 

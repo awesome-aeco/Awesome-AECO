@@ -507,6 +507,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Portable Windows x64 CAD editor that turns short English commands into editable furniture assemblies and mechanical parts. Its built-in parametric generators work offline and the editor exports STEP solids and STL meshes.
   *Website: [alex2823612312.github.io](https://alex2823612312.github.io/VA3CAD/) · GitHub: [ALEX2823612312/VA3CAD](https://github.com/ALEX2823612312/VA3CAD)*
 
+- **BenchUp**
+  Free, open-source (MIT) 3D modeling app in Rust for woodworking, cabinetry, and furniture design on Windows, macOS, Linux, and in the browser. Supports exact dimensions, wood joinery, cut lists, material and labor estimates, SketchUp (.skp) import, and Wavefront (.obj) export.
+  *Website: [benchup.io](https://benchup.io) · GitHub: [zerobuck3d/benchup](https://github.com/zerobuck3d/benchup)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

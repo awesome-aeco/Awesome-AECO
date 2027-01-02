@@ -527,6 +527,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Exact boundary-representation (B-rep) geometry kernel in Rust with booleans, sweeps, fillets, exact measurement and STEP import and export, for building solid-modeling tools.
   *Website: [springcraft-ai.github.io](https://springcraft-ai.github.io/springrep/) · GitHub: [springcraft-ai/springrep](https://github.com/springcraft-ai/springrep)*
 
+- **brep-conformance**
+  Conformance suite that runs generated test cases against B-rep geometry kernels, including Open CASCADE and several Rust kernels, and publishes accuracy and speed results. Maintained by the developers of springrep, one of the kernels tested.
+  *Website: [springcraft-ai.github.io](https://springcraft-ai.github.io/brep-conformance/) · GitHub: [springcraft-ai/brep-conformance](https://github.com/springcraft-ai/brep-conformance)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

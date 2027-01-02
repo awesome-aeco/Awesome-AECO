@@ -281,6 +281,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source viewer for IFC, gbXML, CityGML, DWG, DXF and many other files, in the browser or as an app for macOS, Windows and Linux. Files are read on the device and not uploaded.
   *Website: [nuance-dev.github.io](https://nuance-dev.github.io/muestro/) · GitHub: [nuance-dev/muestro](https://github.com/nuance-dev/muestro)*
 
+- **TUM Open Infra Platform**
+  Open-source C++ package for viewing and checking IFC data in civil engineering and infrastructure, complete with its own EXPRESS parser and C++ class generator.
+  *GitHub: [tumcms/Open-Infra-Platform](https://github.com/tumcms/Open-Infra-Platform)*
+
+- **BIM Examiner**
+  Web application for importing, viewing and evaluating IFC models in teaching and research workflows, built with FastAPI, React/Vite and PostgreSQL.
+  *GitHub: [tumcms/BIM-Examiner](https://github.com/tumcms/BIM-Examiner)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
@@ -498,6 +506,9 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **BenchUp**
   BenchUp is a free, open-source 3D modeling app for woodworking and furniture design. Plan a shelf, table, cabinet, or workbench with exact measurements, wood joinery, and grain orientation before you build. Use it on Windows, macOS, Linux, or right in your desktop browser.
   *Website: [benchup.io](https://benchup.io) · GitHub: [zerobuck3d/benchup](https://github.com/zerobuck3d/benchup)*
+- **VA3CAD**
+  Portable Windows x64 CAD editor that turns short English commands into editable furniture assemblies and mechanical parts. Its built-in parametric generators work offline and the editor exports STEP solids and STL meshes.
+  *Website: [alex2823612312.github.io](https://alex2823612312.github.io/VA3CAD/) · GitHub: [ALEX2823612312/VA3CAD](https://github.com/ALEX2823612312/VA3CAD)*
 
 ## Revit Plugins & Extensions
 
@@ -542,7 +553,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [Nice3point/RevitTemplates](https://github.com/Nice3point/RevitTemplates)*
 
 - **Model MCP**
-  Open-source MCP server for Autodesk Revit 2022 to 2027 with 93 tools to read, check and change live models; actions are on by default, with one Undo entry per transactional model edit and a workstation read-only lock. Reviewed C# tools can be shared as `.mcptools.json` tool packs, and the add-in windows in Revit use the Model MCP Design Kit UI.
+  Open-source MCP server for Autodesk Revit 2022 to 2027 to read, check and change live models; actions are on by default, with one Undo entry per transactional model edit and a workstation read-only lock. Reviewed C# tools can be shared as `.mcptools.json` tool packs, and the add-in windows in Revit use the Model MCP Design Kit UI.
   *GitHub: [sharafutdinovdi/revit-model-mcp](https://github.com/sharafutdinovdi/revit-model-mcp)*
 
 - **RayCAD**
@@ -811,6 +822,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Python library and MCP server covering French building regulations: décret tertiaire, décret BACS, CEE déstratification (BAT-TH-142), DPE location and regulatory deadlines (MIT). Useful for French compliance energy workflows and for AI agents that need to run these calculations.
   *GitHub: [joseph262626/energie-batiment-fr](https://github.com/joseph262626/energie-batiment-fr)*
 
+- **MomenTUM**
+  Java framework for agent-based pedestrian simulation in buildings and urban spaces, developed at TU Munich's Chair of Computational Modeling and Simulation.
+  *GitHub: [tumcms/MomenTUM](https://github.com/tumcms/MomenTUM)*
+
 ## Energy & Sustainability
 
 - **Calc**
@@ -926,6 +941,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **VA3dCAD Furniture**
   Generates parametric wardrobes in a browser or Node.js and exports IFC4 files. A movable shelf lets users compare face contact with solid overlap and test how a BIM viewer imports the resulting geometry.
   *Website: [alex2823612312.github.io](https://alex2823612312.github.io/va3dcad-furniture/) · GitHub: [ALEX2823612312/va3dcad-furniture](https://github.com/ALEX2823612312/va3dcad-furniture)*
+
+- **IfcInfraToolKit**
+  Prototype Dynamo node libraries for interactively creating and modifying IFC4x3 infrastructure models.
+  *GitHub: [tumcms/IfcInfraToolKit](https://github.com/tumcms/IfcInfraToolKit)*
 
 ## IoT & Smart Buildings
 
@@ -1271,6 +1290,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Production-ready Python 3.12+ GitHub template repository with pinned `uv.lock`, Astral multi-stage non-root Docker build, and optional extras for openBIM (`IfcOpenShell`), Primavera P6 (`PyP6Xer`), and MCP servers.
   *GitHub: [awesome-aeco/awesome-aeco-template](https://github.com/awesome-aeco/awesome-aeco-template)*
 
+- **Cobbie**
+  Multi-agent LLM system for code-based BIM information extraction from IFC models, featuring dynamic Python tool creation, MLflow-tracked evaluation and companion code for the IFC-Bench benchmark. Licensed CC BY 4.0.
+  *GitHub: [sylvainHellin/cobbie](https://github.com/sylvainHellin/cobbie)*
+
+- **Querying BIM Models with LLM Agents (ECPPM 2026)**
+  Companion code for the ECPPM 2026 paper comparing how LLM agents extract information across four IFC data representations using a shared agent harness, BAML LLM-as-judge evaluation and statistical tests. Licensed MIT.
+  *GitHub: [sylvainHellin/ecppm-2026-du-hellin-fuchs-borrmann](https://github.com/sylvainHellin/ecppm-2026-du-hellin-fuchs-borrmann)*
+
 ## Digital Twins
 
 - **iTwin.js**
@@ -1538,7 +1565,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [dnoe/xerlint](https://github.com/dnoe/xerlint)*
 
 - **SAM Scheduler**
-  Free, open-source project scheduling for construction, on Windows and macOS or in the browser. Covers the critical path, resources and costs, progress and delay analysis; opens and saves XER, MSPDI XML, MPX and Excel, and includes an MCP server for AI agents.
+  Free, open-source project scheduling for construction, on Windows and macOS or in the browser. Covers the critical path, resources and costs, progress and delay analysis; opens and saves MPP, XER, MSPDI XML, MPX and Excel, and includes an MCP server for AI agents.
   *Website: [samandsain.com](https://samandsain.com/sam-schedule) · GitHub: [SamandSain/sam-scheduler](https://github.com/SamandSain/sam-scheduler)*
 
 - **Equipment Availability Calculator**
@@ -1889,7 +1916,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 
 - **IFC-Bench**
   Benchmark of 1,027 questions over 37 IFC models for evaluating LLM-based information extraction from BIM. Licensed CC BY 4.0.
-  *Website: [huggingface.co](https://huggingface.co/datasets/sylvainHellin/ifc-bench)*
+  *Website: [huggingface.co](https://huggingface.co/datasets/ifc-bench/ifc-bench)*
 
 - **BIM-Edit**
   Benchmark of 324 natural-language editing tasks on IFC models, scored on geometric, semantic and topological criteria. Licensed CC BY 4.0.
@@ -1978,6 +2005,130 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Horrd 3D Model Dataset**
   Architectural visualisers can filter GLB models of furniture, lighting and building entrances by dimensions in millimetres, triangle count and file size. The CSV and JSON tables and the models are licensed CC0 1.0.
   *Website: [horrd.com](https://horrd.com/models/data/)*
+
+- **RWTH E3D DigitalHub Models**
+  Coordinated architecture and MEP IFC models of a real building, including space-boundary-enriched and CFD variants from RWTH Aachen's Institute of Energy Efficiency and Sustainable Building. Licensed MIT.
+  *GitHub: [RWTH-E3D/DigitalHub](https://github.com/RWTH-E3D/DigitalHub)*
+
+- **BIMWise Models**
+  Fictional school gymnasium reference models across four project phases, containing 14 IFC4 and 13 Revit files for architecture and structure. Licensed CC BY 4.0.
+  *GitHub: [buildwise-be/BIMWise-Models](https://github.com/buildwise-be/BIMWise-Models)*
+
+- **IFC Infrastructure Unit Tests**
+  buildingSMART InfraRoom IFC infrastructure example files covering alignment, terrain, earthworks and drainage. Licensed CC BY 4.0.
+  *GitHub: [bSI-InfraRoom/IFC-infra-unit-test](https://github.com/bSI-InfraRoom/IFC-infra-unit-test)*
+
+- **Information Model Assurance (DfE)**
+  837 Information Delivery Specification (IDS) rules published by the UK Department for Education to check IFC models of school buildings. Licensed CC BY 4.0.
+  *GitHub: [DFE-EducationEstates/InformationModelAssurance](https://github.com/DFE-EducationEstates/InformationModelAssurance)*
+
+- **BIM4LCA BIM Files**
+  Housing and office building models, each in timber and concrete variants, provided as IFC and native authoring files for life-cycle assessment research. Licensed CC BY-SA 4.0.
+  *Website: [nordicsustainableconstruction.com](https://www.nordicsustainableconstruction.com/knowledge/2024/august/bim4lca-files)*
+
+- **Open Smart Home Data**
+  Apartment model provided as IFC, Revit and linked data, paired with three months of room sensor readings. Licensed CC BY-SA 4.0.
+  *GitHub: [TechnicalBuildingSystems/OpenSmartHomeData](https://github.com/TechnicalBuildingSystems/OpenSmartHomeData)*
+
+- **TU Wien Escape Route IFC Test Models**
+  Two IFC test buildings—one fictional and one real—prepared for automated escape-route and egress checking. Licensed CC BY 4.0.
+  *Website: [researchdata.tuwien.ac.at](https://researchdata.tuwien.ac.at/records/a185k-86v39)*
+
+- **AEC-Bench**
+  Multimodal benchmark of 196 evaluation tasks for AI agents operating on real construction drawings, specifications and submittals. Licensed Apache 2.0.
+  *GitHub: [nomic-ai/aec-bench](https://github.com/nomic-ai/aec-bench)*
+
+- **BIBIMBAP**
+  Benchmark of 100 text-to-BIM tasks covering create, read, update and delete operations with IFC models and automated test scripts. Licensed CC BY-SA 4.0.
+  *Website: [nbharathik.github.io](https://nbharathik.github.io/bibimbap/)*
+
+- **CodeIFC**
+  Dataset of 27,142 IFC questions paired with Python query code, including 8,761 questions on 35 public IFC-Bench models. Licensed CC BY 4.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/HFH0316/CodeIFC)*
+
+- **Ishigaki-IDS-Bench**
+  166 English and Japanese BIM requirements paired with reference IDS files for evaluating automated requirement-to-IDS generation. Licensed CC BY 4.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/ONESTRUCTION/Ishigaki-IDS-Bench)*
+
+- **Rohbau3D**
+  504 laser scans from 14 construction sites totalling 12.5 billion points annotated across 17 building-element classes. Licensed MIT.
+  *GitHub: [RauchLukas/Rohbau3D](https://github.com/RauchLukas/Rohbau3D)*
+
+- **ResPlan**
+  17,000 South Asian residential floorplans provided as vector geometry with room connectivity graphs. Data licensed CC BY 4.0; code licensed MIT.
+  *GitHub: [m-agour/ResPlan](https://github.com/m-agour/ResPlan)*
+
+- **Modified Swiss Dwellings (MSD)**
+  More than 5,300 floorplans of Swiss building complexes enriched with space access graphs for layout generation and analysis. Licensed CC BY 4.0 / CC BY-SA 4.0.
+  *Website: [caspervanengelenburg.github.io](https://caspervanengelenburg.github.io/msd-eccv24-page/)*
+
+- **Project PLATEAU**
+  Open CityGML 3D city models covering more than 300 Japanese cities with building use and construction-age attributes. Licensed PDL 1.0 (CC BY compatible).
+  *Website: [mlit.go.jp](https://www.mlit.go.jp/plateau/en/)*
+
+- **EUBUCCO**
+  European building-stock database covering more than 322 million buildings with footprint, height, floors, use and construction year. Licensed ODbL.
+  *Website: [eubucco.com](https://eubucco.com/)*
+
+- **Overture Maps Buildings**
+  Global dataset of roughly 2.5 billion building footprints merged from OpenStreetMap and other open sources. Licensed ODbL.
+  *Website: [docs.overturemaps.org](https://docs.overturemaps.org/guides/buildings/)*
+
+- **BDNB (Base de Données Nationale des Bâtiments)**
+  French national building database covering 32 million buildings with construction year, use, height, materials and energy ratings. Licensed Licence Ouverte 2.0.
+  *Website: [data.gouv.fr](https://www.data.gouv.fr/datasets/base-de-donnees-nationale-des-batiments)*
+
+- **Building Data Genome Project 2**
+  Hourly time-series measurements from 3,053 energy meters across 1,636 non-residential buildings for benchmarking and forecasting. Licensed CC BY-SA 4.0.
+  *GitHub: [buds-lab/building-data-genome-project-2](https://github.com/buds-lab/building-data-genome-project-2)*
+
+- **CLF Whole Building LCA Benchmark Study v2**
+  Whole-building life-cycle assessment benchmark dataset from the Carbon Leadership Forum for embodied carbon comparisons. Licensed CC BY 4.0.
+  *Website: [carbonleadershipforum.org](https://carbonleadershipforum.org/clf-wblca-v2/)*
+
+- **Archetypes for German Office Buildings (1970, 1998 and 2026)**
+  One German office building archetype modeled with three era-specific envelopes (1970, 1998 and 2026) in IFC4x3, with PDF documentation, plans and EnergyPlus/OpenStudio simulation files. Licensed CC BY 4.0.
+  *Website: [zenodo.org](https://zenodo.org/records/24497891)*
+
+- **SmartLivingEPC Public Building BIM Model and Measurements**
+  IFC BIM model (`DS3_TalTech_V4.ifc`) of an office and laboratory building in Tallinn paired with zipped CSV sensor and meter measurements. Licensed CC BY 4.0.
+  *Website: [zenodo.org](https://zenodo.org/records/15782433)*
+
+- **The Geometry of 884k Construction Products**
+  884,008 `.obj` triangular mesh files with IFC metadata extracted from 245 public IFC files, packaged with dataset statistics in CSV. Licensed CC BY 4.0.
+  *Website: [zenodo.org](https://zenodo.org/records/10730758)*
+
+- **CRASLAB Indoor Point Cloud and BIM**
+  584.7 million-point annotated indoor ASCII point cloud across 33 classes paired with an as-built IFC model (`craslabbim.ifc`). Licensed CC BY 4.0.
+  *Website: [zenodo.org](https://zenodo.org/records/7948116)*
+
+- **SUM4Re: The LiDAR dataset**
+  Five target IFC models and 20 `.laz` LiDAR point clouds captured across Spain, Norway and the Netherlands for scan-to-BIM and renovation research. Licensed CC BY 4.0.
+  *Website: [zenodo.org](https://zenodo.org/records/23808860)*
+
+- **RefSite3D**
+  Multi-phase construction-site dataset with planned 3D `.obj` models, synthetic and real point clouds, and object verification and semantic segmentation labels. Licensed CC BY 4.0.
+  *Website: [zenodo.org](https://zenodo.org/records/20285732)*
+
+- **ResBIM**
+  Over 1,000 synthetic residential Revit models paired with floorplans for BIM generation and machine learning research. Licensed MIT.
+  *GitHub: [RogerLiang0725/ResBIM](https://github.com/RogerLiang0725/ResBIM)*
+
+- **DrafterBench**
+  Benchmark of 1,920 natural-language instructions for revising civil engineering drawings, paired with reference code and evaluation scripts. Licensed MIT.
+  *GitHub: [Eason-Li-AIS/DrafterBench](https://github.com/Eason-Li-AIS/DrafterBench)*
+
+- **BIM-QA Evaluation Framework (EC3 2026)**
+  Supplementary materials and evaluation dataset for the EC3 2026 paper *Enabling Cross-Study Comparison: A Framework for Automated BIM-QA Evaluation*, containing BAML LLM-judge prompts, blind human and LLM ratings, and inter-criteria correlation matrices. Licensed MIT.
+  *GitHub: [sylvainHellin/ec3-2026-hellin-fuchs-nousias-borrmann](https://github.com/sylvainHellin/ec3-2026-hellin-fuchs-nousias-borrmann)*
+
+- **CSI MEP Submittal Reference CSV**
+  Open reference CSV mapping Division 21, 22, 23, and 26 MEP submittal deliverables alongside a 22-column submittal register template and standard-library Python validator. Licensed CC BY 4.0.
+  *Website: [submittalprep.com](https://submittalprep.com/guides/csi-divisions-mep-submittals) · GitHub: [submittalprep-open/csi-mep-submittal-reference-csv](https://github.com/submittalprep-open/csi-mep-submittal-reference-csv)*
+
+- **Squaremetry Floor Area Norm Benchmark**
+  Open-source benchmark dataset of 3 residential floor plans with deterministic expected floor areas across 6 national measurement standards (ANSI Z765, RICS GIA, NEN 2580 / BBMI Meetinstructie, WoFlV, Loi Carrez, and Loi Boutin). Licensed CC BY 4.0.
+  *GitHub: [Squaremetry/floor-area-norm-benchmark](https://github.com/Squaremetry/floor-area-norm-benchmark)*
 
 ## FAQ
 

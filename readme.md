@@ -1960,7 +1960,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *Website: [zenodo.org](https://zenodo.org/records/19722012) · GitHub: [ZijianWang-ZW/GNI-BIM-Dataset](https://github.com/ZijianWang-ZW/GNI-BIM-Dataset)*
 
 - **IFC-Bench**
-  Benchmark of 1,027 questions over 37 IFC models for evaluating LLM-based information extraction from BIM. Licensed CC BY 4.0.
+  Benchmark of 1,026 questions over 31 IFC models, from a pool of 50, for evaluating LLM-based information extraction from BIM. Questions are licensed CC BY 4.0; each model keeps its own licence, including four under GPL-3.0.
   *Website: [huggingface.co](https://huggingface.co/datasets/ifc-bench/ifc-bench)*
 
 - **BIM-Edit**

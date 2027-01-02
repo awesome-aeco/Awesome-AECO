@@ -289,6 +289,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Web application for importing, viewing and evaluating IFC models in teaching and research workflows, built with FastAPI, React/Vite and PostgreSQL.
   *GitHub: [tumcms/BIM-Examiner](https://github.com/tumcms/BIM-Examiner)*
 
+- **OpenBIM.rs IFC**
+  Rust library and command-line tool for reading, validating, editing and writing IFC data in STEP and ifcXML, keeping entities it does not recognize intact on round trip. Dual-licensed under AGPL-3.0-or-later or a commercial licence.
+  *Website: [openbimrs.github.io](https://openbimrs.github.io/ifc/) · GitHub: [openbimrs/ifc](https://github.com/openbimrs/ifc)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**

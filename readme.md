@@ -531,6 +531,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Conformance suite that runs generated test cases against B-rep geometry kernels, including Open CASCADE and several Rust kernels, and publishes accuracy and speed results. Maintained by the developers of springrep, one of the kernels tested.
   *Website: [springcraft-ai.github.io](https://springcraft-ai.github.io/brep-conformance/) · GitHub: [springcraft-ai/brep-conformance](https://github.com/springcraft-ai/brep-conformance)*
 
+- **truck**
+  Modular CAD kernel in Rust that implements B-rep solids with NURBS geometry as a set of small crates, including meshing and WebGPU rendering.
+  *GitHub: [ricosjp/truck](https://github.com/ricosjp/truck)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

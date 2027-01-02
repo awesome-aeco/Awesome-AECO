@@ -519,6 +519,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free, open-source (MIT) 3D modeling app in Rust for woodworking, cabinetry, and furniture design on Windows, macOS, Linux, and in the browser. Supports exact dimensions, wood joinery, cut lists, material and labor estimates, SketchUp (.skp) import, and Wavefront (.obj) export.
   *Website: [benchup.io](https://benchup.io) · GitHub: [zerobuck3d/benchup](https://github.com/zerobuck3d/benchup)*
 
+- **acadrust**
+  Rust library for reading and writing DXF (ASCII and binary) and native DWG files from R12 to R2018 and later, without an installed CAD application.
+  *GitHub: [hakanaktt/acadrust](https://github.com/hakanaktt/acadrust)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**

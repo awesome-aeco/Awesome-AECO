@@ -503,6 +503,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free (closed-source) viewer and editor for DWG and DXF drawings in the browser and on iPhone, iPad and Android, with measurement, markup and PDF export. Also opens IFC, STEP and STL models, and reads files on the device without uploading them.
   *Website: [getcaddis.com](https://www.getcaddis.com/)*
 
+- **VA3CAD**
+  Portable Windows x64 CAD editor that turns short English commands into editable furniture assemblies and mechanical parts. Its built-in parametric generators work offline and the editor exports STEP solids and STL meshes.
+  *Website: [alex2823612312.github.io](https://alex2823612312.github.io/VA3CAD/) · GitHub: [ALEX2823612312/VA3CAD](https://github.com/ALEX2823612312/VA3CAD)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
@@ -546,7 +550,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [Nice3point/RevitTemplates](https://github.com/Nice3point/RevitTemplates)*
 
 - **Model MCP**
-  Open-source MCP server for Autodesk Revit 2022 to 2027 with 93 tools to read, check and change live models; actions are on by default, with one Undo entry per transactional model edit and a workstation read-only lock. Reviewed C# tools can be shared as `.mcptools.json` tool packs, and the add-in windows in Revit use the Model MCP Design Kit UI.
+  Open-source MCP server for Autodesk Revit 2022 to 2027 to read, check and change live models; actions are on by default, with one Undo entry per transactional model edit and a workstation read-only lock. Reviewed C# tools can be shared as `.mcptools.json` tool packs, and the add-in windows in Revit use the Model MCP Design Kit UI.
   *GitHub: [sharafutdinovdi/revit-model-mcp](https://github.com/sharafutdinovdi/revit-model-mcp)*
 
 - **RayCAD**
@@ -1558,7 +1562,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [dnoe/xerlint](https://github.com/dnoe/xerlint)*
 
 - **SAM Scheduler**
-  Free, open-source project scheduling for construction, on Windows and macOS or in the browser. Covers the critical path, resources and costs, progress and delay analysis; opens and saves XER, MSPDI XML, MPX and Excel, and includes an MCP server for AI agents.
+  Free, open-source project scheduling for construction, on Windows and macOS or in the browser. Covers the critical path, resources and costs, progress and delay analysis; opens and saves MPP, XER, MSPDI XML, MPX and Excel, and includes an MCP server for AI agents.
   *Website: [samandsain.com](https://samandsain.com/sam-schedule) · GitHub: [SamandSain/sam-scheduler](https://github.com/SamandSain/sam-scheduler)*
 
 - **Equipment Availability Calculator**
@@ -2118,6 +2122,9 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Squaremetry Floor Area Norm Benchmark**
   Open-source benchmark dataset of 7 residential floor plans with deterministic expected floor areas across 9 international measurement standards (NEN 2580, Dutch Meetinstructie, WoFlV, DIN 277, Loi Carrez, Loi Boutin, ANSI Z765, RICS IPMS 3B, BOMA). Licensed MIT.
   *GitHub: [Squaremetry/floor-area-norm-benchmark](https://github.com/Squaremetry/floor-area-norm-benchmark)*
+- **CSI MEP Submittal Reference CSV**
+  Open reference CSV mapping Division 21, 22, 23, and 26 MEP submittal deliverables alongside a 22-column submittal register template and standard-library Python validator. Licensed CC BY 4.0.
+  *Website: [submittalprep.com](https://submittalprep.com/guides/csi-divisions-mep-submittals) · GitHub: [submittalprep-open/csi-mep-submittal-reference-csv](https://github.com/submittalprep-open/csi-mep-submittal-reference-csv)*
 
 ## FAQ
 
